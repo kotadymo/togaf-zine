@@ -6,7 +6,7 @@
 - シリーズ：馬木まきの物語で学ぶラボ 第7弾（M07）
 - 対象：`kotadymo/togaf-zine` / `main`
 - 全体制作ロードマップ：[CISSPリポジトリ ROADMAP.md](https://github.com/kotadymo/cissp-zine/blob/main/ROADMAP.md)
-- 状態：個別制作計画 v1.0。2026-12-20に逐項対応表（X2202 v4.0公開ミラー基準）、全60話の詳細アウトライン、共通ケース、設問予定台帳、構造検証スクリプトを作成。公式最新版との照合・記事本文・問題文・画像・固定ページは未完了。
+- 状態：個別制作計画 v1.0。2026-12-20に逐項対応表（X2202 v4.0公開ミラー基準）、全60話の詳細アウトライン、共通ケース、設問予定台帳、構造検証スクリプトを作成。2026-12-20にAGENTS.md、編集規約、用語辞書、HTML/CSSテンプレート、第001話・3問を試作し自己確認。公式最新版・KLP原典照合、独立校閲、002〜060の原稿と問題、アイコン・アイキャッチ、固定ページは未完了。
 
 ## 1. 企画・到達目標
 
@@ -335,3 +335,11 @@ scripts/
 - [共通ケースデータ](data/README.md)・[物語設定](docs/story-bible.md)：17 CSV、101行。
 - `python scripts/validate_planning.py`：構造・参照・件数・費用・リスク・依存関係の検証PASS。本文、原典、設問の質は未検証。
 - 次工程：公式原典の最新版確認、編集規約・用語辞書・第001話試作。
+
+## 12. 執筆準備・第001話試作（2026-12-20）
+
+- [AGENTS.md](AGENTS.md)：Codex執筆・校閲・検証・反映手順。
+- [編集規約](docs/editorial-rules.md)、[用語辞書](docs/glossary.csv)、[Blogger利用手順](blog/README.md)、[共通テンプレート](blog/templates/article-template.html)、[共通CSS](blog/css/blogger-dialogue.css)。
+- [第001話](blog/posts/001-togaf-introduction.html)・[試作レビュー](docs/review/001-pilot-review.md)・[進捗](docs/writing-progress.md)。3問を試作し、設問台帳・LO証跡を更新。
+- アイコンは登録済み画像がないため文字バッジ。画像は別工程。公式最新版・正規KLP確認、独立校閲、実Blogger表示確認は未完了。公開ゲートは開いたまま。
+- 次は原典確認、001の品質承認を経て002〜060の執筆・検証。

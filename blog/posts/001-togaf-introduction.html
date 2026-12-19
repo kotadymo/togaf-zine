@@ -1,0 +1,193 @@
+<!--
+Title: 【TOGAF】TOGAFとは？｜馬木まき、銀河全体の設計図を作ります！【001】
+Filename: 001-togaf-introduction.html
+Permalink: 001-togaf-introduction
+Description: 銀河の救援配送に挑む馬木まきとAIの物語から、エンタープライズアーキテクチャ（EA）の目的・便益、TOGAF標準と資格の位置付けを学びます。
+Labels: TOGAF,エンタープライズアーキテクチャ,物語で学ぶTOGAF,EA基礎,TOGAF Foundation,TOGAF Practitioner
+Episode: 001
+Status: draft
+LO: 主担当 F1.2;F1.3;P1.1 / 補助 F1.4;F8.1
+Data: SITE-01;SITE-02;SITE-03;ST-01;ST-03;ST-04;ST-05;ST-06;ST-07;ST-09;ST-11;OBJ-01;OBJ-02;OBJ-03;OBJ-04
+Eyecatch: pending（星域地図・遅延貨物・まき。画像作成後に最初のh2直前へ挿入）
+Icon status: fallback（TOGAF専用画像未確認）
+Review status: self-reviewed; official KLP / independent review / Blogger preview pending
+-->
+<div class="togaf-series-article">
+
+<h2 id="story">救援物資が届かない銀河</h2>
+<p>アステラ星域連携局の管制室に、青白い星域地図が浮かぶ。アステル中枢星は救援活動を調整し、ルーメン医療星は医療物資を受け取り、オルビス辺境星は通信が不安定な遠隔地域を支えている。独立した三つの星系が共同で救援するには、情報と仕事をつなぐ必要がある。</p>
+<p>新任のエンタープライズアーキテクト、馬木まきが着任した朝、ルーメンから救援物資の配送状況を問い合わせる連絡が入った。中枢星の受付記録には「確認済み」と表示されている。輸送担当の記録では「引当待ち」。医療側には、どの積荷がいつ発送されるのか分からない。</p>
+<p>まきは急いで倉庫の担当者に確認した。必要な物資は保管されているという。ただし、星系ごとに配送番号の付け方が異なるため、依頼と在庫をその場で結び付けられない。担当者は別の画面を見て番号を照合し、承認を待っていた。辺境星からの連絡が途切れる時間もあり、関係者の確認がさらに必要になる。</p>
+<p>初期調査の報告には、緊急受付から発送までの時間の中央値が12時間、配送レコードの重複率が8％と記されていた。まきは地図に映る星々を見上げた。</p>
+<p>「新しい配送アプリを導入して、通信設備も一新すれば解決できるかもしれません！」</p>
+<p>購入候補を開くと、支援ナビゲーターが投影したのは性能表ではなく、「何を成功とするか」という問いだった。</p>
+
+<h2 id="dialogue">まきと支援ナビゲーターの会話</h2>
+<div class="dialogue">
+  <div class="dialogue-line dialogue-line--maki">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">三つの星系でアプリが分かれているから、確認に時間がかかるんですよね。同じアプリにすれば、かなり改善すると思います！</p></div>
+  </div>
+  <div class="dialogue-line dialogue-line--ai">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">あり得る対策だね、まき。でも、同じアプリを使えば配送番号の意味も同じになるのかな。承認の責任者も決まるだろうか。</p></div>
+  </div>
+  <div class="dialogue-line dialogue-line--maki">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">あっ、番号のルールや承認の仕方が今のままなら、新しい画面で同じ確認作業を繰り返すことになりますね。</p></div>
+  </div>
+  <div class="dialogue-line dialogue-line--ai">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">そう。医療担当は早く物資を受け取りたい。輸送担当は正しい物資を発送したい。財務担当は継続できる費用を求めている。立場が違えば、必要と考える改善も異なる。まず何を実現したいかを明らかにしよう。</p></div>
+  </div>
+  <div class="dialogue-line dialogue-line--maki">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">救援の時間を短くし、間違った情報を減らし、通信が使いづらい地域でも仕事を続けられること。そのために業務の流れ、データ、アプリ、通信基盤の関係を調べる必要がありそうです。</p></div>
+  </div>
+  <div class="dialogue-line dialogue-line--ai">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">その全体を捉え、事業目的の達成に向けて設計と変革を導くのがEAの考え方だ。TOGAFは、その活動を組織の状況に合わせて進めるための共通の方法と用語を提供してくれる。</p></div>
+  </div>
+  <div class="dialogue-line dialogue-line--maki">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">では、いきなり購入を決めるのでなく、今の配送の仕組みと各担当者の困りごとを調査して、評議会に改善の方向を提案します。設計図を作ること自体がゴールではないんですね。</p></div>
+  </div>
+</div>
+
+<h2 id="explanation">専門解説：TOGAFとEAの目的</h2>
+<h3 id="concept-1">1. エンタープライズアーキテクチャとは何か</h3>
+<p>エンタープライズアーキテクチャ（Enterprise Architecture：EA）とは、企業や組織の目的を達成するために、事業の構造・仕事・情報・システム・技術と、それらの関係を全体として捉える考え方である。その全体像を使い、現在どのような仕組みで働いているのか、何を変えるべきか、どのような順序で変革するのかという意思決定を支援する。ここでいうエンタープライズは、必ずしも一つの法人や営利企業だけを指すわけではない。救援という共通目的を持つ星系の連携も、対象範囲を定めて考えることができる。</p>
+<p>建物の設計図で壁や配管の変更の影響を調べるように、EAはある部門の変更が別の部門の仕事や情報、システムへ及ぼす影響を見えるようにする。ただし、組織の人・環境・需要は変化する。EAは固定的な図面ではなく、変化に合わせて設計を見直す活動にも用いられる。</p>
+<p>連携局のケースでは、配送担当者が使うアプリだけでなく、配送の承認、配送番号の意味、拠点間での情報の受渡し、接続が途切れた場合の対応が関係する。各部門がそれぞれ合理的に判断しても、部門をまたぐ仕事がつながらなければ、全体として救援が遅れることがある。このような局所最適と全体の成果のずれを捉えることがEAの役割の一つである。</p>
+<p>EAから期待できる便益には、事業目的とIT投資の整合、不要な重複の把握、相互運用性の改善、変更による影響の把握、関係者間の共通理解などがある。便益は実装・運用・評価を通じて確認する。例えば重複アプリの統合で地域特有の機能や障害時の代替手段を失えば、費用が下がっても救援の目的に反しかねない。</p>
+
+<h3 id="concept-2">2. TOGAFはEAを進めるための標準</h3>
+<p>TOGAF標準（TOGAF Standard）は、The Open Groupが維持するEAの標準である。EAが「組織全体の設計と変革をどう考えるか」という活動の対象・考え方だとすれば、TOGAFはその活動を進めるための共通用語、方法、技法、ガイダンスを提供する。EAとTOGAFは同じ意味ではなく、TOGAF以外の方法でEAに取り組むことも可能である。</p>
+<p>本シリーズが扱うTOGAF Standard, 10th Editionには、基本コンテンツ（Fundamental Content）とTOGAFシリーズガイド（TOGAF Series Guides）がある。中核には、アーキテクチャ開発方法（Architecture Development Method：ADM）、その支援技法、適用方法、アーキテクチャの記述内容やガバナンスなどが含まれる。シリーズガイドは、組織の事情や個別のテーマに沿ってこれらを活用するための助けとなる。第005話で標準の構造を、第009話以降でADMを詳しく扱う。</p>
+<p>TOGAFは、購入すれば自動的に整合した業務が実現するソフトウェアではない。また、すべての組織が同じ種類・量の設計書を、同じ順序で一度だけ作ることを求める固定の工程表でもない。対象の規模やリスク、既存の仕組み、必要な判断に応じて方法を調整することが重要だ。例えば小規模な変更なら簡潔な記述が役立つこともあり、複数星系の改革なら関係者の合意や依存関係をより丁寧に扱う必要がある。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="EAとTOGAFの違い">
+<table>
+<caption>EAとTOGAFの関係（独自の整理）</caption>
+<thead><tr><th scope="col">項目</th><th scope="col">何を扱うか</th><th scope="col">連携局の例</th></tr></thead>
+<tbody>
+<tr><th scope="row">EA</th><td>事業目的と構造・関係、変革</td><td>救援の目的と業務、情報、システム、通信基盤をつなぐ。</td></tr>
+<tr><th scope="row">TOGAF</th><td>EA活動を進める標準的な方法・技法・用語</td><td>関係者の特定、現状・目標の比較、実現・移行計画などを目的に合わせて用いる。</td></tr>
+<tr><th scope="row">個別の製品・システム</th><td>決められた能力や機能の具体的な実現</td><td>配送アプリや通信装置の候補を要求と制約から評価する。</td></tr>
+</tbody>
+</table>
+</div>
+<p>このシリーズの学習対象は、TOGAF Enterprise Architecture Foundation（基礎概念・用語・方法の知識と理解）とTOGAF Enterprise Architecture Practitioner（その知識を使った分析・適用）である。Foundationで知識の土台を作り、Practitionerでは文脈に合う方法を選び、複数の案から根拠ある判断をする力へ進む。資格取得や合格を保証するものではなく、受験する場合は公式のシラバスと受験条件を確認してほしい。</p>
+
+<h3 id="concept-3">3. 効果的な変革を導くということ</h3>
+<p>設計案が優れているかは、使っている技術が新しいかだけでは決まらない。事業の目的に合い、関係者が実行でき、変更による負担やリスクも考慮されているかが重要になる。そこで最初に、何が問題でどのような結果を求めるのか、現状をどのような尺度で評価できるのかを整理する。その上で改善案の実現可能性を調べる。緊急対処と中長期の構造改革は区別する。</p>
+<p>ここで「新しいアプリを導入する」というのは解決策の候補であり、事業目標ではない。目標は例えば「救援を必要とする拠点へ物資を迅速かつ正確に発送すること」であり、受付から発送までの時間はその成果を確認する指標になる。配送IDの共通化や承認責任の整理、相互運用性の改善、通信断時の継続方法などは、目的を達成する手段の候補である。必要な対策がどれかは、調査と合意を経て決める。</p>
+
+<h2 id="practice">実務例：事業目的から設計の論点を導く</h2>
+<p>まきは調査開始時点の四つの指標を整理した。この連載の値はすべて架空であり、まだ目標値や改善策は承認されていない。緊急受付から発送までの時間は配送完了までの時間とは異なる点にも注意しよう。</p>
+<figure class="togaf-figure">
+  <ol class="togaf-flow">
+    <li><strong>事業目的</strong>必要な救援物資を迅速・正確に発送し、継続して届けられるようにする。</li>
+    <li><strong>測定指標</strong>緊急受付から発送までの時間の中央値。現状は12時間。</li>
+    <li><strong>変革の論点</strong>受付・承認・情報連携・接続断への対応を調査し、解決策を比較する。</li>
+  </ol>
+  <figcaption>目的→成果を測る指標→検討する変革の論点。製品購入から逆算せず、便益とのつながりを確かめるための独自図解。</figcaption>
+</figure>
+<div class="table-scroll" tabindex="0" role="region" aria-label="連携局の初期測定指標">
+<table>
+<caption>初期調査の指標（架空の共通ケース）</caption>
+<thead><tr><th scope="col">事業上の関心事</th><th scope="col">初期値</th><th scope="col">測定方法・主な確認先</th></tr></thead>
+<tbody>
+<tr><th scope="row">緊急配送の迅速化</th><td>12時間</td><td>緊急受付全件の受付から発送までの時間の中央値。医療配送責任者。</td></tr>
+<tr><th scope="row">情報品質</th><td>8%</td><td>重複と判定された余剰レコード数÷全レコード数×100。データ責任者。</td></tr>
+<tr><th scope="row">運用効率</th><td>120 KC/月</td><td>共通対象範囲の直接運用費の月次合計。財務責任者。KCは架空の費用単位。</td></tr>
+<tr><th scope="row">遠隔地域の継続性</th><td>97%</td><td>オルビス辺境星の接続可用性（計画停止を含む利用可能時間÷対象時間×100）。運用リーダー。遠隔地域代表にも確認する。</td></tr>
+</tbody>
+</table>
+</div>
+<p>この段階では、12時間のうちどれだけを入力・照合・承認の待ち時間が占めるのか、重複の原因は何か、どの地域・サービスを変更対象にするのかが未確定である。各指標の初期値だけで原因や最適な解決策は断定できない。まきは、関係者に対して現在の業務・情報の流れを確認する調査を提案した。予算や対象範囲の承認はスポンサーである連携評議会が行う。まきもナビも独断で導入を決めない。実際の職場でも、複数拠点でシステムの入替えを構想するときに同様の整理が役立つ。</p>
+
+<h2 id="quiz">理解度チェック（独自問題）</h2>
+<p>各問の最も適切な選択肢を一つ選んでから、正答・解説を開こう。</p>
+
+<div class="quiz-question" id="TOGAF-001-Q01">
+  <h3>第1問　EAの目的と便益</h3>
+  <p>組織がEAに取り組む目的を最も適切に説明しているものはどれか。</p>
+  <ol class="quiz-options" type="A">
+  <li>IT資産の構成と購入費用を整理し、機器の管理を効率化する。</li>
+  <li>事業目的と組織・情報・システム等の関係を捉え、変革の判断を支援する。</li>
+  <li>個別システムの品質と開発効率を改善するため、実装仕様を統一する。</li>
+  <li>各部門の業務手順を文書化し、それぞれの運用上の問題を分析する。</li>
+  </ol>
+  <details class="quiz-answer" data-correct="B"><summary>正答・解説</summary>
+    <p><strong>正答：B</strong>。組織の目的と構造、構成要素の関係を把握し、全体として効果的な変革へつなげる点がEAの中心である。</p>
+    <ol class="quiz-reasons" type="A">
+    <li><strong>不正解：</strong>IT資産管理は有用だが、目的と業務、情報、技術の関係や変革全体の判断までは扱っていない。</li>
+    <li><strong>正解：</strong>個別のIT構成に限定せず、事業と構造を関連付けて判断を支援する。結果として重複や投資の不整合を把握しやすくなる。</li>
+    <li><strong>不正解：</strong>個別システムの設計・品質も関係するが、実装仕様の統一自体はEA活動全体の目的ではない。</li>
+    <li><strong>不正解：</strong>現状調査の一部として有用だが、各部門内だけでなく部門間の依存、将来像、組織目的との整合も扱う必要がある。</li>
+    </ol>
+  </details>
+</div>
+
+<div class="quiz-question" id="TOGAF-001-Q02">
+  <h3>第2問　TOGAFの位置付け</h3>
+  <p>連携局は規模や既存の仕組みが異なる星系を対象にEA活動を始める。TOGAF標準の活用方法として最も適切なものはどれか。</p>
+  <ol class="quiz-options" type="A">
+    <li>他組織と同一の成果物一式を選び、各星系の設計書を比較可能にする。</li>
+    <li>標準に沿った製品を先に採用し、その具体的な設定に合わせて業務を整理する。</li>
+    <li>個々の星系で設計方法を別々に決め、実装後に相違点を比較する。</li>
+    <li>共通の方法や用語を用い、目的や制約に合わせて設計活動を調整する。</li>
+  </ol>
+  <details class="quiz-answer" data-correct="D"><summary>正答・解説</summary>
+    <p><strong>正答：D</strong>。TOGAFはEA活動の共通の枠組みを提供し、組織の文脈に合わせて適用する。</p>
+    <ol class="quiz-reasons" type="A">
+      <li><strong>不正解：</strong>共通記述は役立つが、他組織と同じ成果物をそろえることを優先すると当組織の目的や必要な詳細度が反映されない。</li>
+      <li><strong>不正解：</strong>標準・製品の適合は評価項目になり得るが、製品の先行採用では事業上の要求から選択肢を比較する手順が逆になる。</li>
+      <li><strong>不正解：</strong>地域の自律性を尊重することは重要でも、事前に共通の考え方や連携条件を持たないと、実装後の調整が難しくなる。</li>
+      <li><strong>正解：</strong>共通の考え方を維持しつつ適用を調整することで、組織の事情と領域間の整合の両方を扱える。</li>
+    </ol>
+  </details>
+</div>
+
+<div class="quiz-question" id="TOGAF-001-Q03">
+  <h3>第3問　効果的な変革に向けた初動</h3>
+  <p>緊急受付から発送までの中央値が12時間で、配送番号と承認の不一致が疑われる。長期的な改善案の選定を頼まれたまきが、最初に行うべき対応として最も適切なものはどれか。なお、購入や移行範囲はまだ承認されていない。</p>
+  <ol class="quiz-options" type="A">
+    <li>関係者と目的・指標を整理し、現在の業務と情報の流れを調べて候補案の評価につなげる。</li>
+    <li>遅延が大きい星系の受付アプリを先行導入する案をまとめ、導入費用を財務担当に確認する。</li>
+    <li>各星系の通信性能を計測して設備更新案を作り、その後で承認手順の変更を検討する。</li>
+    <li>既存の配送記録を統合する案を作り、システム担当者が必要とする機能を先に絞り込む。</li>
+  </ol>
+  <details class="quiz-answer" data-correct="A"><summary>正答・解説</summary>
+    <p><strong>正答：A</strong>。目的と現状を把握してから、影響範囲や制約に照らして対策を比較する。未承認の購入を決める必要はない。</p>
+    <ol class="quiz-reasons" type="A">
+      <li><strong>正解：</strong>複数の原因が疑われる段階で事業目標、測定方法、業務・情報の関係を押さえるため、後の比較・合意・成果確認の根拠になる。</li>
+      <li><strong>不正解：</strong>先行導入は有力候補になり得るが、遅延の主因や地域要件が分かる前にアプリを優先してしまう。</li>
+      <li><strong>不正解：</strong>通信の調査も必要だが、承認の待ち時間や情報の不一致を含む全体の原因を設備の側から先に絞り込んでいる。</li>
+      <li><strong>不正解：</strong>記録の統合は候補だが、医療・輸送・地域などの関係者の必要性を把握せず機能を決めると、事業目的との整合を確認できない。</li>
+    </ol>
+  </details>
+</div>
+
+<h2 id="recap">まきと支援ナビゲーターの振り返り</h2>
+<div class="dialogue">
+  <div class="dialogue-line dialogue-line--maki">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">EAはシステムを並べた地図ではなく、組織の目的と仕事、情報、技術をつないで、変革の判断に役立てるものなんですね。今は初期値をつかみましたが、まだ調査と合意が必要です。</p></div>
+  </div>
+  <div class="dialogue-line dialogue-line--ai">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">そうだね。TOGAFはそのための共通の方法を提供する。次は、誰の仕事や仕組みを設計の対象とするのか。独立した星系が共同で救援する場合、組織の境界をどう捉えるか考えてみよう。</p></div>
+  </div>
+</div>
+<p>次回、第002話「企業・エンタープライズの境界」では、連携局と各星系の関係から、EAで扱う範囲の考え方を学ぶ。</p>
+
+<h2 id="sources">参考資料</h2>
+<ul class="source-list">
+  <li>The Open Group, <a href="https://help.opengroup.org/hc/en-us/articles/32726995273362-Understanding-the-TOGAF-Standard">Understanding the TOGAF Standard</a>（10th Editionの構成、枠組み、便益。2026-12-20参照）。</li>
+  <li>The Open Group, <a href="https://help.opengroup.org/hc/en-us/articles/32127409055378-TOGAF-Enterprise-Architecture-Foundation-Certification-Overview">Foundation Certification Overview</a>（認定の目的、2026-12-20参照）。</li>
+  <li>The Open Group, <a href="https://help.opengroup.org/hc/en-us/articles/32127464135698-TOGAF-Enterprise-Architecture-Practitioner-Certification-Overview">Practitioner Certification Overview</a>（認定の目的、EAの変革・適用、2026-12-20参照）。</li>
+  <li>The Open Group, <a href="https://help.opengroup.org/hc/en-us/articles/32110062987154-Where-Can-I-Find-the-Syllabus-for-TOGAF-Certifications">公式シラバス案内（X2202）</a>（2026-12-20参照）。本試作の対応は公開案内とX2202 v4.0公開ミラーの割当に基づき、公式最新版・KLP本文との逐項確認は未完了。</li>
+</ul>
+<p class="togaf-note">本記事は非公式の独自学習教材であり、The Open Groupの公式教材・公認研修ではありません。TOGAFはThe Open Groupの商標です。登場人物、星系、ケース値、図解、問題は独自の架空例です。</p>
+</div>

@@ -26,6 +26,6 @@
 
 - [逐項対応表](syllabus-mapping.csv)：番号付き131 LO。primary_episode は主担当、supporting_episodes は補助。Level 2の学習にはLevel 1も含む。
 - [内訳表](syllabus-subitems.csv)：指定21用語、16成果物、7リポジトリ分類などの列挙項目を別行で管理。親LOの網羅判定には子項目も必要。その他の項目の例示・詳細も原典と照合して追記する。
-- [詳細アウトライン](article-outline.md)：各話の専門解説・図表・演習方針、[設問台帳](question-ledger.csv) は予定IDとテーマ。実際の設問文・根拠・正答は未制作。
-- status=planned（全行）：学習枠への割当済み、原稿未執筆。planned_evidence は予定節、actual_evidence は空欄。執筆後、記事ファイルと節・設問/成果物IDを記入し、原典と逐項照合後にverifiedへ変更。原典未確認のままverifiedにしない。
+- [詳細アウトライン](article-outline.md)：各話の専門解説・図表・演習方針、[設問台帳](question-ledger.csv) は予定IDとテーマ。第001話の3問は試作・根拠等を記録済み、残り219問は未制作。
+- status=planned：学習枠への割当済み、主担当原稿未執筆（補助記事の証跡は記録可能）。drafted：主担当原稿の試作・証跡あり、原典確認・独立レビュー待ち。planned_evidence は予定節、actual_evidence は実際の原稿・節・設問の参照。現在はF1.2/F1.3/P1.1がdrafted、F1.4/F8.1は001補助、verifiedは0。執筆後、記事ファイルと節・設問/成果物IDを記入し、原典と逐項照合後にverifiedへ変更。原典未確認のままverifiedにしない。
 - 公式資格・公式教材ではない。試験機密や実際の試験問題の再現は行わない。

@@ -1,0 +1,121 @@
+english,abbreviation,preferred_ja,first_episode,definition_ja,distinction,related_lo,source_or_klp,verification
+Enterprise Architecture,EA,エンタープライズアーキテクチャ,001,事業目的と組織の構造・情報・システム・技術を関係付けて変革を導くための全体設計とその実践。,IT構成図と同一視しない,F1.2;P1.1,S0 1.1;G186 3.1,overview_checked
+TOGAF Standard,TOGAF,TOGAF標準,001,The Open Groupが維持するEAの考え方・方法・技法の標準。状況に応じて適用する。,単なる製品・ソフトウェア・資格名ではない,F1.4;F5.1,S0 1.1;公式標準概要,overview_checked
+Enterprise Architecture Foundation,,TOGAF Enterprise Architecture Foundation,001,EAとTOGAFの基礎概念・用語・方法の知識と理解を対象とする認定。,旧TOGAF 9 Foundationと区別,F8.1,公式Foundation概要,overview_checked
+Enterprise Architecture Practitioner,,TOGAF Enterprise Architecture Practitioner,001,TOGAFをEAの開発・維持・活用や変革に適用・分析する能力を対象とする認定。,旧TOGAF 9 Certifiedと区別,F8.1,公式Practitioner概要,overview_checked
+Enterprise,,エンタープライズ,002,共通の目的に関わる組織のまとまり。対象範囲の定義次第で複数組織を含む。,法人や営利企業だけに限定しない,F1.1,S0 1.1,klp_pending
+Architecture,,アーキテクチャ,002,対象の構造、構成要素と関係、設計・進化を支える考え方を記述するもの。,単一の絵や製品選定ではない,F1.2,S0 1.1,klp_pending
+Architecture Domain,,アーキテクチャ領域,003,業務、データ、アプリケーション、技術など設計対象を理解する切り口。,独立した四つのプロジェクトではない,F1.5,S0 3.3,klp_pending
+Business Architecture,,ビジネスアーキテクチャ,003,事業の目的、能力、価値の提供、業務、組織などの構造を表す。,業務フローだけに限定しない,F1.5;F2.1;F3.12,"S0 3.3,4.27;S1 4.1",klp_pending
+Data Architecture,,データアーキテクチャ,003,データの構造、資産、関係および管理のあり方を設計する領域。,データベース製品の選定と区別,F1.5;F2.1;F3.13,"S0 3.3,4.39",klp_pending
+Application Architecture,,アプリケーションアーキテクチャ,003,アプリケーションの構造・相互作用・業務との関係を扱う領域。,単一アプリの詳細設計だけではない,F1.5;F2.1;F3.13,"S0 3.3,4.3",klp_pending
+Technology Architecture,,テクノロジーアーキテクチャ,003,データ・アプリケーションの提供を支える技術サービス、基盤と標準などを扱う領域。,製品リストと同一視しない,F1.5;F2.1;F3.14,"S0 3.3,4.80",klp_pending
+Baseline Architecture,,現状アーキテクチャ,004,対象範囲と時点を明確にした現状の構造・関係。,最新の全実績と自動的に一致するとは限らない,P1.7,"G186 5.4,13",klp_pending
+Target Architecture,,目標アーキテクチャ,004,合意した目的を実現するために目指す構造・関係。,目標値と既に実現した現状を分ける,P1.7,"G186 5.4,13",klp_pending
+Candidate Architecture,,候補アーキテクチャ,004,比較・評価の対象となる暫定的なアーキテクチャ案。,承認・実装済みとは限らない,P1.7,"G186 5.4,13",klp_pending
+Transition Architecture,,移行アーキテクチャ,004,目標へ向かう途中で運用可能な中間のアーキテクチャ状態。,単なる工程表ではない,F2.1;P5.5,S0 4.83;S1 9.3.10,klp_pending
+Gap,,ギャップ,004,比較するアーキテクチャの間の差。,欠陥だけでなく新設・変更・廃止も扱う,F1.12;F2.1,S0 4.47;S2 5.1,klp_pending
+Fundamental Content,,基本コンテンツ,005,TOGAF標準の基本概念・方法・支援技法・適用・コンテンツ・能力およびガバナンスを扱う中核文書群。,Series Guidesと区別,F5.1;P8.1,公式標準概要,overview_checked
+TOGAF Series Guides,,TOGAFシリーズガイド,005,中核の方法を特定領域・状況に応じて適用する助けとなるガイド群。,一律の必須手順と断定しない,F5.1;P8.1,公式標準概要,overview_checked
+Body of Knowledge,BoK,知識体系,005,認定で対象となる知識の体系。シラバスで範囲を確認する。,試験問題そのものではない,F5.1;F8.1,X2202;公式シラバス案内,overview_checked
+TOGAF Library,,TOGAFライブラリ,005,The Open Groupが提供するTOGAF関連の標準、ガイドや参考資料の参照先。,組織内のArchitecture Repositoryとは別,P8.1,S0 2,klp_pending
+Abstraction,,抽象化,006,目的に合わせて必要な情報に絞り、詳細の一部を省くこと。,単なる情報欠落と区別,F1.6,S0 3.7,klp_pending
+Architecture Landscape,,アーキテクチャランドスケープ,006,企業のアーキテクチャ資産・状態を複数の粒度で把握するための構成。,単一の構成図ではない,F2.1;P8.5;P8.7,S0 4.15;S3 3.1–3.4,klp_pending
+Strategic Architecture,,戦略アーキテクチャ,006,広い範囲で組織の将来方向・主要な変革を示すアーキテクチャ。,具体的な実装項目に限定しない,F2.1;F5.3,S0 4.77;S3 3.2,klp_pending
+Segment Architecture,,セグメントアーキテクチャ,006,対象を事業領域やまとまりに絞り、戦略と能力の実現をつなぐアーキテクチャ。,物理ネットワークのセグメントではない,F2.1;F5.3,S0 4.67;S3 3.2,klp_pending
+Capability Architecture,,ケイパビリティアーキテクチャ,006,特定の能力を実現するためのより具体的なアーキテクチャ。,能力一覧そのものではない,F2.1;F5.3,S0 4.34;S3 3.2,klp_pending
+Enterprise Continuum,,エンタープライズコンティニュアム,007,一般的なものから組織固有のものまでアーキテクチャやソリューション資産を分類して考える仕組み。,保存場所そのものではない,F1.7,S0 3.10;S4 6.2,klp_pending
+Architecture Repository,,アーキテクチャリポジトリ,007,設計資産、参照情報、標準、要求、ガバナンスなどを管理・利用する保管の仕組み。,ファイルの無秩序な共有と区別,F1.8;P8.5;P8.6,S0 3.11;S4 7,klp_pending
+Reference Library,,参照ライブラリ,007,再利用可能な参照情報やガイダンス等を管理する分類。,組織の承認済み設計と区別,P8.5,S4 7,klp_pending
+Standards Library,,標準ライブラリ,007,組織が利用・適用する標準情報を管理する分類。,製品一覧だけではない,P8.5,S4 7,klp_pending
+Governance Repository,,ガバナンスリポジトリ,007,審査、判断、適合性、例外などに関わる情報を管理する分類。,承認権限自体を与えるものではない,P8.5,S4 7,klp_pending
+Architecture Requirements Repository,,アーキテクチャ要求リポジトリ,007,アーキテクチャに関する要求と関連情報を管理する分類。,一時的な議事メモと区別,P8.5,S4 7,klp_pending
+Solutions Landscape,,ソリューションランドスケープ,007,実装された、または具体化されるソリューション資産を把握する分類。,アーキテクチャランドスケープと区別,P8.5,S4 7,klp_pending
+Enterprise Repository,,エンタープライズリポジトリ,007,EAに関連するより広い企業情報・資産を参照する分類。,各分類を全く同じとしない,P8.5,S4 7,klp_pending
+Deliverable,,成果物,008,作業の結果として提出され、関係者のレビューや合意に用いられる文書等。,Artifactと常に1対1ではない,F2.1;F7.3,S0 4.40;S4 4.2,klp_pending
+Artifact,,アーティファクト,008,アーキテクチャのある側面を記述するカタログ、マトリクス、図など。,成果物全体と区別,F2.1;P8.17;P8.18,S0 4.23;S4 2.2,klp_pending
+Building Block,,ビルディングブロック,008,アーキテクチャまたはソリューションを構成し、組み合わせて使える単位。,単なる図形ではない,F7.2;P8.10,S4 5,klp_pending
+Architecture Building Block,ABB,アーキテクチャビルディングブロック,008,必要な能力や機能をアーキテクチャの観点から表現する構成要素。,具体製品の決定と区別,F7.2;P8.10,S4 5.2,klp_pending
+Solution Building Block,SBB,ソリューションビルディングブロック,008,必要な能力・機能を具体的に実現するソリューションの構成要素。,一つのABBに一製品とは限らない,F7.2,S4 5.3,klp_pending
+Architecture Content Framework,ACF,アーキテクチャコンテンツフレームワーク,008,成果物・アーティファクト・構成要素を整理する枠組み。,ADMの活動手順と区別,F1.9;P8.15,S0 3.12;S4 1.2,klp_pending
+Metamodel,,メタモデル,008,モデルで使用する概念の種類と関係を定義するモデル。,個別対象のモデルと区別,F1.9;F2.1;P8.15,S0 4.54;S4 1.2,klp_pending
+Architecture Model,,アーキテクチャモデル,008,特定の目的・観点に応じてアーキテクチャを表現したモデル。,実物そのものではない,F2.1,S0 4.17,klp_pending
+Modeling,,モデリング,008,対象を表現するためにモデルを作成・利用する活動。,モデル作成自体を目的化しない,F2.1,S0 4.56,klp_pending
+Architecture Development Method,ADM,アーキテクチャ開発方法,009,アーキテクチャの開発・実現・維持を反復的に進める方法。,固定的なウォーターフォールではない,F3.1;F3.3;F5.2,S1 1.2,klp_pending
+Preliminary Phase,,準備フェーズ,009,アーキテクチャ活動の文脈や能力、原則、適用方法等を整えるフェーズ。,Phase Aと区別,F3.7;F3.8,S1 2.1;G184 13.1,klp_pending
+Phase A: Architecture Vision,,フェーズA：アーキテクチャビジョン,009,対象の方向、価値、範囲や主要関係者を整理し、作業を進める合意を形成する。,詳細設計完了と区別,F3.9;F3.10;P3.1,S1 3,klp_pending
+Phase B: Business Architecture,,フェーズB：ビジネスアーキテクチャ,009,事業目的を支える現状・目標の業務アーキテクチャ等を開発する。,技術製品の選定から始めない,F3.12;P4.4,S1 4,klp_pending
+Phase C: Information Systems Architectures,,フェーズC：情報システムアーキテクチャ,009,データとアプリケーションのアーキテクチャを扱う。,技術基盤を担当するDと区別,F3.13;P4.6,S1 5–7,klp_pending
+Phase D: Technology Architecture,,フェーズD：テクノロジーアーキテクチャ,009,対象の技術アーキテクチャを開発する。,単なる購入手続きではない,F3.14;P4.8,S1 8,klp_pending
+Phase E: Opportunities and Solutions,,フェーズE：機会と解決策,009,設計のギャップを実現可能な解決策・作業・移行状態へつなげる。,設計だけで導入完了としない,F3.15;F3.16;P5.2,S1 9,klp_pending
+Phase F: Migration Planning,,フェーズF：移行計画,009,費用、価値、リスクと依存関係等を考慮し実装・移行計画を具体化する。,設計フェーズと区別,F3.17;F3.18;P5.6,S1 10,klp_pending
+Phase G: Implementation Governance,,フェーズG：実装ガバナンス,009,実装がアーキテクチャの意図に沿うよう監督・適合確認を行う。,アーキテクト自身が全実装を行うことではない,F3.19;F3.20;P5.12,S1 11,klp_pending
+Phase H: Architecture Change Management,,フェーズH：アーキテクチャ変更管理,009,変化を監視・評価し、適切なレベルの変更活動につなげる。,すべての変更が新サイクルになるとは限らない,F3.21;F3.22;P6.1,S1 12,klp_pending
+Requirements Management,,要求管理,009,ADM全体を通じて要求を特定・記録・変更管理し、設計活動と情報を交換する。,単独の最後のフェーズではない,F3.23;F3.24;P7.1,S1 13,klp_pending
+Iteration,,反復,010,目的に応じて活動やフェーズ、ADMサイクルを再検討すること。,機械的に全フェーズをやり直すことではない,F3.3;F5.2;P8.13,S3 2,klp_pending
+Tailoring,,テーラリング,010,組織・目的・制約に合わせて方法、成果や詳細度等を調整する。,根拠なしに省略することではない,F5.1;P1.6,S0 2.2;G186 12,klp_pending
+Architecture Capability,,アーキテクチャ能力,011,EA活動を継続的に実施できるよう人・組織・プロセス・資源等を整える能力。,事業のCapability全般とは区別,F1.10;P1.3,S0 3.13;G184 3.3,klp_pending
+Architecture Principles,,アーキテクチャ原則,012,アーキテクチャに関する判断を一貫させるための指針。,製品指定・要求と区別,F4.2;F4.3;F4.4;F7.3,S2 2;S4 4.2.4,klp_pending
+Architecture Governance,,アーキテクチャガバナンス,013,アーキテクチャ活動と判断を適切に統制し組織目的と整合させる仕組み。,IT部門の管理だけではない,F3.4;F6.1;P1.4,S5 3;G186 15.1,klp_pending
+Architecture Board,,アーキテクチャ委員会,013,委任された権限でアーキテクチャ方針・整合性・例外等を審査する組織。,投資承認を自動的に有するとは限らない,F6.3;P1.4,S5 4,klp_pending
+Architecture Partitioning,,アーキテクチャの分割,014,大きなアーキテクチャ活動を扱いやすく分け、分割間の整合・関係を管理する。,単に組織図で切ることではない,F5.4,S3 4.1,klp_pending
+Interoperability,,相互運用性,014,異なる構成要素や組織が意味ある情報交換・連携を行える性質。,同じ製品であることを必須としない,F4.7,S0 3.9,klp_pending
+Request for Architecture Work,,アーキテクチャ作業依頼書,015,アーキテクチャ作業の依頼を示す成果物。,作業合意書と区別,F7.3,S4 4.2.17,klp_pending
+Stakeholder,,ステークホルダー,016,アーキテクチャやその変更に関心・影響・利害を持つ人、集団、組織など。,承認者だけに限定しない,F2.1;F7.1;P2.1,S0 4.75;S4 3.1,klp_pending
+Concern,,関心事,016,ステークホルダーがアーキテクチャに関して重要と考える疑問・問題・関心。,要求と完全に同じではない,F7.1;P2.1,S4 3.1,klp_pending
+Architecture View,,アーキテクチャビュー,017,選んだ観点から特定の関心事に答えるアーキテクチャの表現。,ビューポイントと区別,F7.1;P2.2,S4 3,klp_pending
+Architecture Viewpoint,,アーキテクチャビューポイント,017,特定の関心事に対応するビューの作り方・表現・解釈の取り決め。,実際に作った個別ビューではない,F7.1;P2.2,S4 3,klp_pending
+Business Scenario,,ビジネスシナリオ,018,事業上の問題、環境、関係者、目指す結果等を具体化する技法。,物語のあらすじだけではない,F4.5;P8.2,"G176 1,3.1",klp_pending
+Architecture Vision,,アーキテクチャビジョン,019,対象の方向、価値、主要な将来像を関係者に伝える成果物。,詳細なArchitecture Definition Documentとは別,F7.3;P3.4,S4 4.2.8,klp_pending
+Driver,,推進要因,019,変革を必要とする背景や要因。,目的や測定指標と区別,P3.2;P4.3,S1 3.3;S4 4.2.9,klp_pending
+Goal,,目標,019,組織が目指す結果や方向。,具体的な測定指標と区別,P3.2;P4.3,S1 3.3;S4 4.2.9,klp_pending
+Constraint,,制約,019,設計・判断・変更の選択肢を制限する条件。,希望や推測と区別,P3.2,S1 3.3,klp_pending
+Capability Assessment,,能力評価,020,現状の能力と望ましい能力、改善の必要性を把握する成果物・評価活動。,単一の成熟度スコアに限定しない,F7.3,S4 4.2.10,klp_pending
+Business Transformation Readiness Assessment,,ビジネス変革準備度評価,020,組織が変革を受け入れ実行する準備状況を評価する。,単なるIT能力評価ではない,F4.8,S2 8.1,klp_pending
+Risk Management,,リスク管理,020,不確実性が目的に与える影響を把握し、評価・対応・監視を行う。,リスク排除を保証するものではない,F1.11;F4.9;P8.19,S2 9;G152 3,klp_pending
+Residual Risk,,残余リスク,020,統制や対応を行った後にも残るリスク。,ゼロであることを前提にしない,P8.19,S2 9;G152 3,klp_pending
+Statement of Architecture Work,,アーキテクチャ作業合意書,021,対象、作業・成果・進め方などを合意するための成果物。,依頼書と区別,F7.3;P3.4,S4 4.2.20,klp_pending
+Communications Plan,,コミュニケーション計画,021,関係者ごとの情報、方法、頻度などを整理する成果物。,単なるメール送信リストではない,F7.3;P3.4,S4 4.2.12,klp_pending
+Requirement,,要求,022,事業・関係者等の必要性を満たすための条件や能力等。,実装案そのものと区別,F2.1;P7.1,S0 4.64;S1 13,klp_pending
+Trade-off,,トレードオフ,022,一方の価値や条件を優先すると他の条件へ影響する選択関係。,常に妥協で半分にすることではない,F3.6;P2.4,S2 10.2;G186 6.2,klp_pending
+Architecture Requirements Specification,ARS,アーキテクチャ要求仕様書,022,設計が満たすべき要求・評価可能な条件を記述する成果物。,設計の構造を表すADDと区別,F7.3;P7.3,S4 4.2.6,klp_pending
+Requirements Impact Assessment,,要求影響評価,022,要求の変更等が既存の設計・作業・関連要求に与える影響の評価。,承認済み変更そのものではない,F7.3;P7.3,S4 4.2.18,klp_pending
+"Business Principles, Business Goals, and Business Drivers",,事業原則・事業目標・事業推進要因,023,事業上の判断指針、到達点、変革理由を整理する成果物。,アーキテクチャ原則だけではない,F7.3;P4.3,S4 4.2.9,klp_pending
+Business Model,,ビジネスモデル,024,組織が価値を創出し提供し維持する仕組みを表現する。,営利モデルだけではない,F2.1,S0 4.31,klp_pending
+Capability,,ケイパビリティ,025,組織・人・システム等が何を実現できるかを表す能力。,部門名・業務フローと区別,F2.1;P8.11,S0 4.33;S1 4.5,klp_pending
+Business Capability Mapping,,ビジネスケイパビリティマッピング,025,事業能力を整理し、目的・能力間の関係や状態を可視化する技法。,組織図と区別,P8.11,S1 4.5.3–4.5.7,klp_pending
+Value Stream,,バリューストリーム,026,ステークホルダーが価値を得るための一連の価値提供の段階。,作業手順の全詳細ではない,P8.11,S1 4.5.3–4.5.7,klp_pending
+Value Stream Mapping,,バリューストリームマッピング,026,価値提供の段階とその価値、関連能力などを整理する技法。,単なる業務手順図と区別,P8.11,S1 4.5.3–4.5.7,klp_pending
+Role,,役割,027,ある活動で求められる責任・機能に関する位置付け。,職位・個人名とは別,F2.1,S0 4.66,klp_pending
+Organization Mapping,,組織マッピング,027,組織単位や関係、能力・関係者との対応を把握する技法。,組織図だけに限定しない,P8.11,S1 4.5.3–4.5.7,klp_pending
+Information Mapping,,情報マッピング,028,業務上必要な情報概念・関係を整理し、能力や価値提供と結び付ける技法。,物理DB設計と区別,P8.11,S1 4.5.3–4.5.7,klp_pending
+Gap Analysis,,ギャップ分析,029,現状と目標等を比較し、維持・追加・変更・廃止すべき要素を明らかにする技法。,問題の列挙だけではない,F1.12;F4.6;P8.12,S2 5,klp_pending
+Architecture Definition Document,ADD,アーキテクチャ定義書,030,アーキテクチャの構造・関係・設計の選択を記述する成果物。,ARSと区別,F7.3;P4.9,S4 4.2.3,klp_pending
+Architecture Roadmap,,アーキテクチャロードマップ,030,目標への変革の方向・作業パッケージ・移行状態等を関連付けた成果物。,詳細WBSや日付表だけではない,F7.3;P5.9,S4 4.2.7,klp_pending
+Data Asset,,データ資産,031,組織に価値があり管理されるデータのまとまり。,データベースの実装と区別,P4.5,S1 6,klp_pending
+Conceptual Data Model,,概念データモデル,032,対象領域の主要な情報概念と意味・関係の表現。,物理DBのテーブルとは区別,P4.6,S1 6,klp_pending
+Logical Data Model,,論理データモデル,032,データの構造と関係を実装方式に依存しない形でより詳細に表すモデル。,物理データモデルと区別,P4.6,S1 6,klp_pending
+Data Lifecycle,,データライフサイクル,032,データの作成、利用、保管、廃棄等の一連の状態・活動。,技術のライフサイクルだけではない,P4.6,S1 6,klp_pending
+Application Portfolio,,アプリケーションポートフォリオ,034,組織が保有・利用するアプリケーションのまとまりと管理対象。,個別アプリの詳細設計と区別,P4.5,S1 7,klp_pending
+Interface,,インターフェース,035,構成要素間で相互作用する接点や取り決め。,GUIだけではない,F4.7;P4.6,S0 3.9;S1 7,klp_pending
+Technology Service,,技術サービス,037,アプリケーションや業務を支える技術的な機能の提供。,特定製品名と区別,P4.7,S1 8,klp_pending
+Reference Model,,参照モデル,038,再利用できる共通の概念や関係の表現。,組織の完成した目標設計ではない,F1.7;P8.1,S4 6;S0 2,klp_pending
+Enterprise Security Architecture,,エンタープライズセキュリティアーキテクチャ,039,組織目的とリスクに沿って保護の考え方・構造を各領域に統合する。,Dだけの対策ではない,P1.8;P1.9,"G152 1,4",klp_pending
+Resilience,,レジリエンス,039,障害や変化があっても重要な機能を維持・回復し適応する性質。,可用性一指標だけではない,P4.2,G152 5.3–5.5,klp_pending
+Implementation Factor Catalog,,実装要因カタログ,043,実装に影響する要因を整理し、移行計画の検討に反映する。,関連する分析表と原典の呼称・利用法を照合する,P8.14,S2 6.1,klp_pending
+"Consolidated Gaps, Solutions, and Dependencies Matrix",,統合ギャップ・解決策・依存関係マトリクス,043,各領域の差と解決策、依存関係をまとめて比較・統合する表。,個別ギャップ一覧だけではない,P8.14,S2 6.1,klp_pending
+Architecture Definition Increments Table,,アーキテクチャ定義増分表,043,移行の各増分に必要なアーキテクチャの状態や内容を整理する表。,日程だけの表ではない,P8.14,S2 6.1,klp_pending
+Work Package,,ワークパッケージ,044,目的や成果、依存関係を明らかにしてまとめた実施作業の単位。,必ず一つのプロジェクトという意味ではない,F2.1;P5.4,S0 4.88;S1 9.3.9,klp_pending
+Greenfield,,グリーンフィールド,044,既存の実装の制約を大きく受けない新規導入のアプローチ。,無条件に低リスクとは限らない,P5.3,S1 9.3.8,klp_pending
+Revolutionary,,抜本的移行,044,大きな変更をまとまった切替で行う実装アプローチ。,常に最善とは限らない,P5.3,S1 9.3.8,klp_pending
+Evolutionary,,段階的移行,044,変化を段階的に実施し、移行状態を経る実装アプローチ。,常に最安とは限らない,P5.3,S1 9.3.8,klp_pending
+Business Value,,事業価値,046,組織目的や関係者への成果に対する有益性。,金銭的ROIだけに限定しない,P5.7,S1 10.3.2,klp_pending
+Implementation and Migration Plan,,実装・移行計画,048,実装と移行を管理するために作業・資源・順序・リスク等を具体化する成果物。,Architecture Roadmapと役割が異なる,F7.3;P5.10,S4 4.2.14,klp_pending
+Implementation Governance Model,,実装ガバナンスモデル,048,実装が設計と整合するよう統制・責任・審査方法等を整理した成果物。,実装作業の計画とは別,F7.3;P5.12,S4 4.2.15,klp_pending
+Architecture Contract,,アーキテクチャ契約,050,設計・実装等の関係者間の合意、責任、適合に関わる取り決め。,必ず外部企業と法的売買契約する意味ではない,F6.4;F7.3;P5.14,S4 4.2.2;S5 5,klp_pending
+Architecture Compliance,,アーキテクチャ適合性,051,実装・設計が定めたアーキテクチャや原則・基準に整合する程度。,無条件の二択だけではない,F6.5;P1.5,S5 6,klp_pending
+Compliance Assessment,,適合性評価,051,設計・実装が合意したアーキテクチャ等に適合しているか評価する成果物・活動。,期限付き例外を無条件適合としない,F7.3;P8.3,S4 4.2.13;S5 6.3,klp_pending
+Change Request,,変更要求,052,既存のアーキテクチャやその他成果物に対する変更を提案する記録。,変更承認・実施完了ではない,F7.3;P6.1,S4 4.2.11,klp_pending
+Agile,,アジャイル,054,短い反復とフィードバックによって価値と変化への対応を重視する考え方。,ガバナンス不要を意味しない,F3.26;P1.6;P8.13,G186 12.1,klp_pending
+Digital Practitioner Body of Knowledge,DPBoK,デジタルプラクティショナー知識体系,054,デジタル実務に関する知識体系。TOGAFの適用文脈の学習と関連付ける。,TOGAF標準の別名ではない,P1.11,G217 4.2,klp_pending
+Taxonomy,,分類体系,055,アーキテクチャコンテンツなどを整理し検索・共有する分類の仕組み。,メタモデルの全関係定義と同じではない,P8.18,S4 2.2,klp_pending

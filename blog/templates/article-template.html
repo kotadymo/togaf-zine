@@ -1,0 +1,62 @@
+<!--
+Title: 【TOGAF】{{学習タイトル}}｜{{物語風サブタイトル}}【NNN】
+Filename: NNN-togaf-{{slug}}.html
+Permalink: NNN-togaf-{{slug}}
+Description: {{記事固有の検索向け説明}}
+Labels: TOGAF,エンタープライズアーキテクチャ,物語で学ぶTOGAF,{{個別テーマ}}
+Episode: NNN
+Status: draft
+LO: {{主担当・補助を区別}}
+Data: {{関連IDをセミコロン区切り}}
+Eyecatch: pending
+Icon status: fallback
+Review status: pending
+-->
+<div class="togaf-series-article">
+  <!-- 画像工程完了後、確認済みのアイキャッチを最初のh2直前に追加する。 -->
+  <h2 id="story">{{物語の見出し}}</h2>
+  <p>{{具体的な物語}}</p>
+  <h2 id="dialogue">まきと支援ナビゲーターの会話</h2>
+  <div class="dialogue">
+    <div class="dialogue-line dialogue-line--maki">
+      <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span>
+      <div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">{{台詞}}</p></div>
+    </div>
+    <div class="dialogue-line dialogue-line--ai">
+      <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span>
+      <div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">{{台詞}}</p></div>
+    </div>
+  </div>
+  <h2 id="explanation">専門解説：{{学習主題}}</h2>
+  <h3 id="concept-1">{{学習目標1}}</h3><p>{{解説}}</p>
+  <h3 id="concept-2">{{学習目標2}}</h3><p>{{解説}}</p>
+  <h3 id="concept-3">{{学習目標3}}</h3><p>{{解説}}</p>
+  <h2 id="practice">実務例・図解</h2>
+  <p>{{データの定義・根拠・結果}}</p>
+  <figure class="togaf-figure">
+    <ol class="togaf-flow"><li><strong>{{項目1}}</strong>{{具体例}}</li><li><strong>{{項目2}}</strong>{{具体例}}</li><li><strong>{{項目3}}</strong>{{具体例}}</li></ol>
+    <figcaption>{{図の読み方・独自例}}</figcaption>
+  </figure>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="{{表の内容}}"><table>
+    <caption>{{表の説明}}</caption><thead><tr><th scope="col">{{項目}}</th><th scope="col">{{内容}}</th></tr></thead>
+    <tbody><tr><th scope="row">{{行見出し}}</th><td>{{項目値}}</td></tr></tbody>
+  </table></div>
+  <h2 id="quiz">理解度チェック</h2>
+  <!-- 通常3問。次のブロックをQ02/Q03にも複製し、ID・設問・正答・全肢の理由を置換。 -->
+  <div class="quiz-question" id="TOGAF-NNN-Q01">
+    <h3>第1問</h3><p>{{問題文}}</p>
+    <ol class="quiz-options" type="A"><li>{{選択肢A}}</li><li>{{選択肢B}}</li><li>{{選択肢C}}</li><li>{{選択肢D}}</li></ol>
+    <details class="quiz-answer" data-correct="{{A/B/C/D}}"><summary>正答・解説</summary>
+      <p><strong>正答：{{英字}}</strong></p><ol class="quiz-reasons" type="A"><li>{{Aの理由}}</li><li>{{Bの理由}}</li><li>{{Cの理由}}</li><li>{{Dの理由}}</li></ol>
+    </details>
+  </div>
+  <h2 id="recap">まきと支援ナビゲーターの振り返り</h2>
+  <div class="dialogue">
+    <div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">{{学び}}</p></div></div>
+    <div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">{{次の課題}}</p></div></div>
+  </div>
+  <p>{{次回への接続}}</p>
+  <h2 id="sources">参考資料</h2>
+  <ul class="source-list"><li>{{公式文書名・URL・版・章節・確認日}}</li></ul>
+  <p class="togaf-note">本記事は非公式の独自学習教材です。TOGAFはThe Open Groupの商標です。物語・ケース・問題は架空の教材用例です。</p>
+</div>

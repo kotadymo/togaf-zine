@@ -14,7 +14,8 @@ unique([r['lo_id'] for r in lo])
 for r in lo:
     assert r['primary_episode'] in eps
     assert not r['supporting_episodes'] or set(r['supporting_episodes'].split(';'))<=eps
-    assert r['klp'] and r['planned_evidence'] and r['status']=='planned' and not r['actual_evidence']
+    assert r['klp'] and r['planned_evidence'] and r['status'] in {'planned','drafted','verified'}
+    if r['status'] != 'planned': assert r['actual_evidence'], r['lo_id']
 subs=read('docs/syllabus-subitems.csv')
 unique([r['subitem_id'] for r in subs])
 for r in subs:
