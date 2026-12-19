@@ -1,0 +1,48 @@
+<!--
+Title: 【TOGAF】情報システム設計の統合｜データとアプリの設計図を重ねよう！【036】
+Filename: 036-togaf-information-systems-review.html
+Permalink: 036-togaf-information-systems-review
+Description: TOGAFフェーズCのデータ・アプリ設計を横断して照合し、CRUD責任、要求トレース、アーキテクチャ成果物と候補ギャップの関係を学びます。
+Labels: TOGAF,エンタープライズアーキテクチャ,物語で学ぶTOGAF,情報システムアーキテクチャ
+Episode: 036
+Status: draft
+LO: 主担当 P4.6
+Data: APP-03;APP-04;APP-05;APP-06;ART-07;ART-09;ART-10;DAT-01;DAT-02;DAT-03;DAT-04;DAT-05;DAT-06;GAP-02;GAP-03;GAP-05;OBJ-02;OBJ-03;REQ-01;REQ-05;REQ-06
+Eyecatch: pending
+Icon status: fallback
+Review status: independent review complete; local Chromium 320/600/1024 passed; X2202/KLP and Blogger theme unverified
+-->
+<div class="togaf-series-article">
+<h2 id="story">データの持ち主と、更新するアプリが違う</h2>
+<p>データモデルとアプリの一覧がそろい、まきは二つの図を重ねた。配送先情報は医療配送責任者が意味を管理する一方、現行の受付アプリは輸送部門の運用担当が保守している。試作の共通救援調整アプリは配送依頼を更新できるが、誰がその値を承認するかは図にない。監査証跡を作るAPP-06の記録範囲も、配送先を表示するAPP-04のアクセス条件と結び付いていなかった。</p>
+<p>まきは、データ定義とアプリ所有者を一致させようと考えた。しかし、業務上の意味を決める責任と、アプリを運用する責任は異なる場合がある。必要なのは同じ人に名義をそろえることではなく、作成、参照、更新、削除の権限と承認、品質確認、監査を矛盾なくつなぐことだった。</p>
+<p>アーキテクチャ要求仕様書（ART-07）にはREQ-01〜07が記録されているが、この仕様書自体はまだ設計全体と照合されていない。アーキテクチャ定義書（ART-09）もドラフトである。まきは各要求がデータ、アプリ、能力、ギャップのどこに現れるかをたどり、B/C/Dのレビューを準備することにした。</p>
+<h2 id="dialogue">まきと支援ナビゲーターの会話</h2>
+<div class="dialogue"><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">配送先情報の所有者は医療側ですが、共通アプリは運用側が担当しています。所有者とアプリ管理者を同じ人に変えた方が、責任が明確になるでしょうか。</p></div></div><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">まき、責任の種類が違う。業務上の定義・利用可否と、システムの稼働・変更は分けて記録し、更新時に誰が承認するかを対応付けよう。</p></div></div><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">配送先の更新は医療側の承認が必要で、運用チームは技術的に反映する。その操作をAPP-04が行い、APP-06が記録する関係を図にします。</p></div></div><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">要求から責任、アプリ、データ、試験まで追えるか確かめるんだ。ART-07は要求を記述し、ART-09は設計構造と関係を記述する。それぞれの役目を保とう。</p></div></div><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">これで二つの文書を照合できます。まだ承認前なので、候補ギャップやロードマップを確定案のように扱わず、レビュー事項として示します。</p></div></div></div>
+<h2 id="explanation">専門解説：フェーズCの設計を統合する</h2>
+<h3 id="concept-1">1. DataとApplicationを反復しながら具体化する</h3>
+<p>フェーズCではデータアーキテクチャとアプリケーションアーキテクチャを扱う。どちらも同じ業務要求を支え、相互に関係する。データの意味や品質が変われば、アプリの処理や連携が変わる。アプリが変われば、データの生成、利用、複製、更新の責任が変わる。そのため、Cの設計を二つの独立した成果として一度ずつ作って終えるのではなく、必要に応じて相互に見直す。</p>
+<p>作業では対象範囲、関係者の関心事、要求、ビジネスアーキテクチャ、現行資産、原則などを使う。要求が曖昧なら確認を戻し、現行の記録が正確でないなら運用調査へ戻る。各フェーズの成果物は、目的と意思決定に必要なものを作成・更新すればよく、全案件で同じ形式・詳細度が必須という意味ではない。</p>
+<p>現状と目標の比較から候補ギャップを導くときも、アプリの名称を並べるだけでなく、業務能力、データの意味、インターフェース、責任分担を確認する。記述の目的は、後続設計・投資・実装に必要な判断を支えることだ。</p>
+<h3 id="concept-2">2. データ×アプリの責任とCRUDを照合する</h3>
+<p>作成（Create）、参照（Read）、更新（Update）、削除（Delete）は、データに対する代表的な操作を整理する観点である。CRUD表を使うと、どのアプリや役割がどのデータに触れるかを確認できる。ただし、CRUDだけで業務の承認や目的、機密性、監査要件を全て表せるわけではない。必要なら、データ所有者、利用者、承認者、条件、ログ対象などを別に示す。</p>
+<p>例えば、配送先の住所を新規作成・変更する権限と、その変更を実際の配送へ使うアプリの機能は別である。医療配送責任者が定義・品質を担い、運用担当がアプリを保守し、セキュリティ責任者が認可や監査を確認する構成があり得る。責任が分かれていること自体は問題ではないが、更新時の引き継ぎと承認が抜けていれば不整合や不正変更につながる。</p>
+<p>データの複製も追跡する。アプリが複製を持つとき、どれが正本か、同期の遅れをどう扱うか、誤り訂正をどこへ反映するかが必要になる。制限情報の複製が増えればアクセス統制と削除の範囲も広がる。データモデルとアプリ構造を重ねることで、こうした依存を検討できる。</p>
+<h3 id="concept-3">3. 要求、設計、候補ギャップを追跡する</h3>
+<p>要求仕様書は設計が満たす必要のある条件を管理し、アーキテクチャ定義書は業務・データ・アプリケーションなどの構造と関係を記述する成果物である。名前が似た文書でも目的は異なる。要求の受入条件がどの設計要素で実現され、何の確認で適合を示すかを相互参照すると、要求の抜けや二重計上を見つけやすい。</p>
+<p>REQ-05なら、制限情報を扱うデータ、参照・更新するアプリ、認証認可のサービス、監査記録、許可・拒否テストが連鎖する。REQ-06なら、配送状態イベントの共有、対象3拠点、試験の条件を設計へ写す。要求が記載されたというだけで、実装要件が満たされたことにはならない。</p>
+<p>候補ギャップとロードマップも設計の一部として関係付けられるが、候補段階と承認済みの移行計画を区別する。本ケースのART-09は第030話で起草され、第041話で承認予定である。ART-10のロードマップも現在は候補で、実装の確定日程や承認予算ではない。設計レビューでは不整合を洗い出し、承認者に判断材料を示す。</p>
+<h2 id="practice">実務例・図解</h2>
+<p>次は配送先情報の操作責任を示す簡易マトリクスである。CRUDの記号はアプリの機能を仮に整理するものであり、承認権限そのものを示すものではない。役割と変更記録を別列に置いて混同を防ぐ。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="配送先情報の操作と責任（設計レビュー用の例）"><table><caption>配送先情報の操作と責任（設計レビュー用の例）</caption><thead><tr><th scope="col">データ</th><th scope="col">アプリ・操作</th><th scope="col">業務責任</th><th scope="col">統制・確認</th></tr></thead><tbody><tr><th scope="row">配送先（DAT-04）</th><td>APP-04が参照・更新を支援</td><td>医療配送責任者が定義・更新を承認</td><td>APP-06で操作を記録、役割別の許可・拒否を試験</td></tr><tr><th scope="row">配送イベント（DAT-05）</th><td>APP-05が交換、APP-03が地域で連携</td><td>輸送運用責任者が状態の意味を管理</td><td>再送・重複処理と受信確認を検証</td></tr></tbody></table></div>
+<p>この図では、技術上の処理主体と業務上の責任者を別々に明記した。レビューで見つかった不足は、要求ID、対象データ、アプリ、統制、検証方法を結ぶ課題として記録する。直ちに新しいアプリを買う判断にはしない。</p>
+<p>REQ-05を一例にすると、受入条件から機密配送先DAT-04、参照・更新を支援するAPP-04、操作を記録するAPP-06、許可・拒否試験へ順に参照を引く。各リンクに状態と責任者を持たせれば、要求の記録だけで実装済みと誤解したり、運用担当を業務上の承認者とみなしたりすることを防げる。</p>
+<h2 id="quiz">理解度チェック</h2>
+<div class="quiz-question" id="TOGAF-036-Q01"><h3>第1問：フェーズCの適用</h3><p>配送イベントの定義を変えたところ、共通交換アプリの処理とデータ責任者の品質ルールにも影響することが分かった。最も適切な進め方はどれか。</p><ol class="quiz-options" type="A"><li>データ設計は完了済みなので、次フェーズでのみ変更を扱う。</li><li>変更を記録から外し、アプリ担当者だけで互換性を決める。</li><li>データ・アプリ両領域のモデルと要求への影響を照合する</li><li>フェーズCを全面的に破棄し、全成果物を最初から作り直す。</li></ol><details class="quiz-answer" data-correct="C"><summary>正答・解説</summary><p><strong>正答：C</strong>。Cの二領域は関連し、発見に応じて必要な範囲を反復する。</p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>後続に渡すことはできるが、影響が判明した設計の不整合を放置する理由にはならない。</li><li><strong>不正解：</strong>アプリ担当だけではデータ意味の責任者を欠き、要求の変更記録も失われる。</li><li><strong>正解：</strong>影響を受けるデータ・アプリ・要求を追跡し、必要な設計部分を共同で見直せる。</li><li><strong>不正解：</strong>一部の変更が全成果物の全面再作成を必要とするとは限らず、影響に応じて反復する。</li></ol></details></div>
+<div class="quiz-question" id="TOGAF-036-Q02"><h3>第2問：データとアプリの責任</h3><p>APP-04が配送先情報を更新する場合、業務上の定義責任を明確にする方法として最も適切なものはどれか。</p><ol class="quiz-options" type="A"><li>アプリの運用チームを自動的にデータ所有者とする。</li><li>更新機能を実装した後、利用部門から異議が出たときだけ決める。</li><li>アプリの設計書からデータ責任者の記載を削除する。</li><li>データ所有者・承認責任とアプリ運用・権限を分けて記録する</li></ol><details class="quiz-answer" data-correct="D"><summary>正答・解説</summary><p><strong>正答：D</strong>。責任の種類を分けたうえで、更新・承認の接点を明確にする。</p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>アプリ運用者が業務定義や品質の責任を持つとは限らない。</li><li><strong>不正解：</strong>事後対応では誤った情報更新や責任の空白が発生する可能性がある。</li><li><strong>不正解：</strong>責任の記載をなくすと、意味や品質の判断主体が不明確になる。</li><li><strong>正解：</strong>業務上の責任、技術運用、操作、承認を区別して連携させられる。</li></ol></details></div>
+<div class="quiz-question" id="TOGAF-036-Q03"><h3>第3問：成果物と候補ギャップ</h3><p>ART-07にはREQ-01〜07が記録されているが、ART-09はドラフトのまま。次の設計レビューで最も妥当な判断はどれか。</p><ol class="quiz-options" type="A"><li>要求が記録済みなので、すべての設計が承認・実装済みとみなす。</li><li>要求を設計・ギャップ・試験へ追跡し、未承認状態も明示する</li><li>ART-09を公開済みの最終計画と見なし、導入日を確定する。</li><li>要求仕様書を削除し、アプリ台帳だけから目標を決め直す。</li></ol><details class="quiz-answer" data-correct="B"><summary>正答・解説</summary><p><strong>正答：B</strong>。要求の存在と設計の承認・実現を区別する。要求から要素・試験へ追跡し、未承認の箇所は課題としてBoardへ提示する。</p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>要求が記録されても、設計・実装・受入の完了は証明されない。</li><li><strong>正解：</strong>要求の存在と設計の承認・実現を区別する。要求から要素・試験へ追跡し、未承認の箇所は課題としてBoardへ提示する。</li><li><strong>不正解：</strong>ART-09はドラフトであり、ロードマップや移行日程を承認済みとして扱えない。</li><li><strong>不正解：</strong>アプリ台帳だけでは事業要求や他領域の制約を代替できず、追跡性を失う。</li></ol></details></div>
+<h2 id="recap">まきと支援ナビゲーターの振り返り</h2>
+<div class="dialogue"><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">所有者と運用者を無理に一人へまとめず、データ操作と業務承認のつながりを明記しました。要求、設計、確認方法も追跡します。</p></div></div><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">これでCの設計は候補ギャップを含めて整理できる。次はデータとアプリを支える基盤を、要求と制約から設計する。</p></div></div></div>
+<p>Cの統合レビュー項目を保持し、第037話でフェーズDのテクノロジーアーキテクチャへ進む。</p>
+<h2 id="sources">参考資料</h2><ul class="source-list"><li>The Open Group, TOGAF Standard, 10th Edition, Fundamental Content, “Applying the ADM” (Phase C). 正規KLP本文は未確認、逐項照合未実施。</li><li>The Open Group, <a href="https://help.opengroup.org/hc/en-us/articles/32726995273362-Understanding-the-TOGAF-Standard">Understanding the TOGAF Standard</a>（公開概要、2026-12-19参照）。</li><li><a href="https://www.opengroup.org/library/x2202">X2202公式配布案内</a>（最新版の本文は未確認）。</li></ul><p class="togaf-note">本記事は非公式の独自学習教材です。TOGAFはThe Open Groupの商標です。ケース・設問は独自の架空例です。</p>
+</div>

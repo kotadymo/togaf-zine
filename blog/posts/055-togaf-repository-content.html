@@ -1,0 +1,124 @@
+<!--
+Title: 【TOGAF】メタモデル・コンテンツとリポジトリの実践｜膨大な設計資料を迷子にしません！【055】
+Filename: 055-togaf-repository-content.html
+Permalink: 055-togaf-repository-content
+Description: 馬木まきと学ぶTOGAF。メタモデル、アーキテクチャコンテンツ、成果物の分類と作成時期、版を保つリポジトリ運営を、承認状態の混在という事例から解説します。
+Labels: TOGAF,エンタープライズアーキテクチャ,物語で学ぶTOGAF,TOGAF Foundation,TOGAF Practitioner
+Episode: 055
+Status: draft
+LO: F1.9;P8.6;P8.15;P8.16;P8.17;P8.18
+Data: ART-07;ART-09;ART-10;ART-16;CR-01;DEC-06;REQ-01;REQ-05;REQ-08;SITE-04;ST-02
+Eyecatch: pending（別工程）
+Icon status: fallback（TOGAF専用画像未確認）
+Review status: independent review complete; local Chromium 320/600/1024 passed; X2202/KLP and Blogger theme unverified
+-->
+<div class="togaf-series-article">
+<h2 id="story">設計資料が語る状態が食い違う</h2>
+<p>アステラ星域連携局の設計アーカイブには、同じ「配送要件」と書かれた三つのファイルが並んでいた。ひとつは第022話で合意したREQ-01〜07の要求台帳、もうひとつは第041話でArchitecture Boardが設計仕様として承認したART-07、最後の一つはSITE-04向けに追加が提案されたREQ-08を含む第053話の影響評価ART-16だ。ファイル名だけでは、どれが要件で、どれが設計の記述で、何がまだ提案なのか見分けにくい。</p><p>まきが一覧を並べ替えると、アーキテクチャ定義書ART-09の草案と承認版、目標ロードマップART-10、そして新加盟星の変更依頼も一つのフォルダに混在していた。若い担当者が最新版らしい文書を開き、REQ-08を既に承認済みの要件として実装者へ送ろうとしている。新加盟星は別の同意制度を持つため、既存の三拠点の合意だけでは実装に進めない。</p>
+<h2 id="dialogue">まきと支援ナビゲーターの会話</h2>
+<div class="dialogue">
+  <div class="dialogue-line dialogue-line--maki">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">ファイルに版番号を付けて、更新日が新しいものを採用すればよさそうです。</p></div>
+  </div>
+  <div class="dialogue-line dialogue-line--ai">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">まき、更新が新しいことと承認済みであることは別だ。何を記録すれば、要素どうしの意味と状態を区別できるだろう。</p></div>
+  </div>
+  <div class="dialogue-line dialogue-line--maki">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">要件、アーキテクチャ記述、成果物の種類と関係を共通の項目で表す必要があります。</p></div>
+  </div>
+  <div class="dialogue-line dialogue-line--ai">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">その構造を表すメタモデルと、成果物をどの時点で作るかの規則が助けになる。だが、モデルは承認そのものではない。</p></div>
+  </div>
+  <div class="dialogue-line dialogue-line--maki">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">ではART-16からART-07へ案を上書きせず、REQ-08を「提案」として関連付けます。承認者と状態も記録し、評議会の範囲判断とBoardの設計審査を得るまでは現行の合意済み版を参照します。</p></div>
+  </div>
+</div>
+<h2 id="explanation">専門解説：アーキテクチャコンテンツとリポジトリ</h2>
+
+<h3 id="concept-1">1. 意味と種類を揃える</h3>
+<p>アーキテクチャコンテンツ枠組み（Architecture Content Framework）は、アーキテクチャ作業で扱う情報や、それを表現する成果物を整理する考え方である。文書をたくさん作るための一覧表ではない。目的は、意思決定に必要な情報を識別し、関係を追跡し、同じ概念を異なる場面で一貫して扱うことにある。</p><p>メタモデル（metamodel）は、モデルを記述するためのモデルであり、「どんな種類の要素が存在し、どう関係するか」を定める。例えば、要求が一つ以上の目的を支え、設計要素が要求に対応し、成果物がその設計を表し、承認記録が特定の版に結び付く、といった関係を表現できる。個々の配送要求やアプリケーションはモデルの実体であり、「要求」「アプリケーション」という型や関係の定義がメタモデルである。</p>
+<h3 id="concept-2">2. 作成時期と版を設計する</h3>
+<p>この区別がないと、同じ文字列の要求が「事業上の要望」なのか「承認済みのアーキテクチャ要求」なのか判断できない。メタモデルに状態、所有者、根拠、版、承認者、適用範囲などを含めれば、各レコードの意味を明確にできる。ただし、どの属性を必須にするかは目的と統治に合わせて調整する。ここで示す台帳項目は連携局の運用例で、すべての組織に必須の公式様式という意味ではない。</p><p>成果物（deliverable）は、作業契約などで合意される正式な作業成果である。アーティファクト（artifact）は、アーキテクチャを記述する特定のカタログ、マトリクス、図などを指す。成果物は一つまたは複数のアーティファクトを含み得る。構成要素（building block）は、能力や解決策を記述する再利用可能な単位で、抽象的な候補と具体的な実装候補を区別する場面がある。これらは同義語ではない。何を納め、どの判断に使うのかを分けて考える。</p>
+<h3 id="concept-3">3. 運営と継続更新</h3>
+<p>成果物を作る時期も重要だ。初期のビジョンでは境界や成功基準を合意し、領域別設計では業務・データ・アプリケーション・技術の関係を具体化する。移行計画では作業パッケージと依存を示す。全てのアーティファクトを全案件で同じ深さまで作る必要はない。リスク、規模、関係者の関心、次に必要な判断に合わせて選ぶ。早すぎる詳細化は仮定を事実のように固定し、遅すぎる作成は意思決定や移行に必要な情報を欠かせる。</p><p>リポジトリは承認済み文書の倉庫だけでなく、再利用可能な資産、要求、標準、参照モデル、実装知識などを管理し、検索・更新・統制を助ける仕組みとして設計できる。運営では、登録責任者、状態遷移、承認権限、改訂と廃止、関連要素への影響、アクセス権、検索性を定める。新しい版を追加しても古い版を消さず、どの判断がどの版に基づいたかを再現できるようにする。</p><p>リポジトリは意思決定者ではない。状態ラベルを機械的に更新して承認を推定するのではなく、承認権限のある人の判断記録と結び付ける。アーキテクチャの整合性を高める仕組みであり、台帳が充実しているだけで設計品質や便益が保証されるわけではない。</p>
+<h2 id="practice">実務例・図解</h2>
+<p>連携局ではART-07の版1を、REQ-01〜07の合意台帳と設計仕様の承認状態が区別されるよう記録する。ART-16はREQ-08の追加案と、REQ-05・06への影響を整理した評価である。DEC-06に従い新しいADMサイクルで再評価するまでは、ART-07の既存合意を改変しない。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="成果物と状態を区別する運用例"><table><caption>成果物と状態を区別する運用例</caption><thead><tr><th scope="col">記録</th><th scope="col">意味・状態</th><th scope="col">扱い</th></tr></thead><tbody>
+<tr><th scope="row">REQ-01〜07</th><td>第022話で合意された要求</td><td>個別要求の正本として参照する</td></tr>
+<tr><th scope="row">ART-07 v1</th><td>要求仕様の草案は第022話、設計仕様として第041話に承認</td><td>承認者ST-02と版を保持する</td></tr>
+<tr><th scope="row">ART-16</th><td>REQ-08追加提案の影響評価</td><td>提案を関連付け、意思決定前に現行版を上書きしない</td></tr>
+</tbody></table></div>
+<div class="table-scroll" tabindex="0" role="region" aria-label="REQ-08提案の状態遷移例"><table><caption>REQ-08提案を既存版へ混ぜない状態遷移の例</caption><thead><tr><th scope="col">段階</th><th scope="col">記録する根拠</th><th scope="col">次に必要な判断</th></tr></thead><tbody>
+<tr><th scope="row">提案受領</th><td>CR-01とREQ-08の出所・提案状態</td><td>既存の要求・設計版を保持する</td></tr>
+<tr><th scope="row">影響評価</th><td>ART-16と関連REQ・ギャップ</td><td>未確定条件と必要な追加作業を示す</td></tr>
+<tr><th scope="row">範囲・設計審査</th><td>評議会の範囲判断、委任範囲のBoard審査</td><td>決定前に提案版を有効化しない</td></tr>
+<tr><th scope="row">承認後の改訂</th><td>新版の承認者・理由・旧版参照</td><td>影響先を知らせ、旧版の参照を保つ</td></tr>
+</tbody></table></div>
+<p>チームは「状態」「版」「所有者」「承認者」「関連要求」「変更理由」を検索可能にする。必要なら旧版を置換済みとして残し、参照元を追跡する。これで「最新版」という曖昧な言葉を、適用対象と承認根拠が分かる記録に置き換えられる。</p><p>変更依頼を受けたら、まず提案元・要求文・状態を保持し、関連する目的、データ、アプリ、承認済み成果物を検索する。影響を受ける担当者へ確認を依頼し、分析記録と承認記録を別々に結び付ける。置換後も旧版が根拠になった判断や実装への参照を残す。こうすると、誤った最新版だけを見て実装に進む事故を防ぎ、後から「当時どの要求・制約に基づいたか」を再現できる。必須属性と状態遷移は組織の統治・目的に合わせて定める。</p>
+<h2 id="quiz">理解度チェック（独自問題）</h2><p>各問の最も適切な選択肢を一つ選んでから、解説を開こう。</p>
+<div class="quiz-question" id="TOGAF-055-Q01">
+<h3>第1問　メタモデルの役割</h3><p>「要求」「成果物」「承認記録」の関係を一貫して管理するため、最も適切な説明はどれか。</p>
+<ol class="quiz-options" type="A">
+<li>各要求の文章を一つの正式文書にまとめたもの</li>
+<li>完成済みの図表を保存する共通フォルダ</li>
+<li>記述対象の種類と関係を定めるモデル</li>
+<li>個別設計に対する委員会の承認結果</li>
+</ol>
+<details class="quiz-answer" data-correct="C"><summary>正答・解説</summary>
+<p><strong>正答：C</strong>。メタモデルはどの種類の要素と関係を使って記述するかを定義し、個別の記述を揃える。</p><ol class="quiz-reasons" type="A">
+<li><strong>不正解：</strong>これは個々の要求レコードを収める文書に当たり、記録構造の定義とは異なる。</li>
+<li><strong>不正解：</strong>保管場所はリポジトリの一部になり得るが、要素の意味や関係を定義しない。</li>
+<li><strong>正解：</strong>メタモデルはどの種類の要素と関係を使って記述するかを定義し、個別の記述を揃える。</li>
+<li><strong>不正解：</strong>承認記録はモデルで定義される要素の一つになり得るが、設計を承認する個別判断そのものとは別である。</li>
+</ol></details>
+</div>
+<div class="quiz-question" id="TOGAF-055-Q02">
+<h3>第2問　成果物とアーティファクト</h3><p>作業の納品物と、その中に含まれる設計表や図の関係として適切なのはどれか。</p>
+<ol class="quiz-options" type="A">
+<li>成果物は作業合意の成果で、複数のアーティファクトを含むことがある</li>
+<li>成果物は納品単位、アーティファクトは設計記述で、常に一対一で対応する</li>
+<li>両者は常に同じ意味なので案件内で一方だけを定義する</li>
+<li>成果物は図表だけを指し、アーティファクトは承認議事録を指す</li>
+</ol>
+<details class="quiz-answer" data-correct="A"><summary>正答・解説</summary>
+<p><strong>正答：A</strong>。合意した成果物に複数のカタログ・マトリクス・図などを含める関係を表している。</p><ol class="quiz-reasons" type="A">
+<li><strong>正解：</strong>合意した成果物に複数のカタログ・マトリクス・図などを含める関係を表している。</li>
+<li><strong>不正解：</strong>納品単位と記述単位は異なり、一つの成果物に複数のアーティファクトを含むこともある。</li>
+<li><strong>不正解：</strong>概念を一つに潰すと、納品責任と記述内容の粒度を追跡しづらくなる。</li>
+<li><strong>不正解：</strong>図表はアーティファクトの例だが、成果物は図表だけとは限らず、議事録も承認記録として別途扱う。</li>
+</ol></details>
+</div>
+<div class="quiz-question" id="TOGAF-055-Q03">
+<h3>第3問　版と承認状態</h3><p>REQ-08が未承認の提案としてART-16に記録された。実装者へ渡す情報管理として適切なのはどれか。</p>
+<ol class="quiz-options" type="A">
+<li>更新日時が新しいART-16を現行版に差し替え、承認記録は後のレビューで補う</li>
+<li>REQ-08案を現行版へ追記し、レビュー後に承認状態と影響を記録する</li>
+<li>要件台帳からREQ-08を削除して、設計書だけに残す</li>
+<li>承認版を保ち、ART-16とREQ-08案の関連・影響・承認待ちを記録する</li>
+</ol>
+<details class="quiz-answer" data-correct="D"><summary>正答・解説</summary>
+<p><strong>正答：D</strong>。既存版と提案を分けたまま関連・影響・承認状態を示せば、実装者が確定事項を誤認しにくい。</p><ol class="quiz-reasons" type="A">
+<li><strong>不正解：</strong>更新日時は承認の証拠にならず、未承認の提案で承認版を置き換えることになる。</li>
+<li><strong>不正解：</strong>レビュー前に現行版を変更すると、提案と合意済み範囲の境界が失われる。</li>
+<li><strong>不正解：</strong>要求の追跡元を消して設計だけ残すと、提案の起点と状態をたどれない。</li>
+<li><strong>正解：</strong>承認版を保ち、提案との関連・影響・承認待ちを示せば、実装者が確定事項を誤認しにくい。</li>
+</ol></details>
+</div>
+<h2 id="recap">まきと支援ナビゲーターの振り返り</h2>
+<div class="dialogue">
+  <div class="dialogue-line dialogue-line--maki">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">資料の新しさではなく、型・版・承認者・関連する要求で状態を見分けられるようになりました。</p></div>
+  </div>
+  <div class="dialogue-line dialogue-line--ai">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">その記録を使えば、次の変更でも何を維持し何を評価するか追いやすい。</p></div>
+  </div>
+</div>
+<p><strong>次回への接続：</strong>次は全体の要求・費用・ガバナンスを組み合わせた統合判断演習へ進む。</p>
+<h2 id="sources">参考資料</h2><ol class="source-list"><li>The Open Group, <cite>TOGAF Standard, 10th Edition</cite>, <a href="https://www.opengroup.org/togaf">公式TOGAF案内</a>（公開概要を参照。標準本文の該当箇所は未確認）。</li></ol><p class="togaf-note">本記事はTOGAF学習用の独自教材です。公式試験問題は使用していません。標準本文・KLPの該当箇所と最新版の逐項照合は別途確認が必要です。</p></div>

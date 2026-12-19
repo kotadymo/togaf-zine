@@ -1,0 +1,53 @@
+<!--
+Title: 【TOGAF】ビューとビューポイント｜同じ銀河を違う視点から見よう！【017】
+Filename: 017-togaf-views-viewpoints.html
+Permalink: 017-togaf-views-viewpoints
+Description: ステークホルダーの関心事に応えるアーキテクチャビューとビューポイントの違いを学びます。
+Labels: TOGAF,エンタープライズアーキテクチャ,物語で学ぶTOGAF,ビュー
+Episode: 017
+Status: draft
+LO: 主担当 F7.1;P2.2
+Data: ST-01;ST-08;OBJ-01;DAT-04
+Eyecatch: pending
+Icon status: fallback
+Review status: independent review complete; local Chromium 320/600/1024 passed; X2202/KLP and Blogger theme unverified
+-->
+<div class="togaf-series-article">
+<h2 id="story">一枚の図では答えきれない</h2>
+<p>まきが関係者マップを持って次の設計会議へ進むと、評議会から依頼が来た。「配送の遅れをどのように減らすか、投資の判断に必要な説明をしてほしい」。同じ時間帯、セキュリティ責任者からは「機密配送先の情報が、どの役割から閲覧できるのか確認したい」と問い合わせが届いた。</p>
+<p>まきは一枚の大きな図に、配送時間、データ項目、認可、監査ログ、通信経路をすべて描こうとした。資料は細かな線と略号で埋まり、評議会はどこを見れば投資判断の材料が分かるのか迷った。保護担当も、データの流れを追うために業務手順や予算の情報を読み解かなければならなかった。</p>
+<p>同じアーキテクチャを扱っていても、知りたいことは相手によって違う。まきは、図を増やすだけでなく、誰のどの関心に答える表現なのか、その表現を作るルールは何かを整理し始めた。</p>
+
+<h2 id="dialogue">まきと支援ナビゲーターの会話</h2>
+<div class="dialogue"><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">ひとつの図で全員に説明できれば効率的だと思ったのですが、かえって読みづらくなりました。相手ごとに別の設計を作る必要がありますか。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">設計を分裂させるのではなく、同じ設計を異なる問いに答える形で表現する。実際に作った表現がビューで、そのビューを作るための視点や規則がビューポイントだ。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message dialogue-message">評議会には配送目標、費用、段階移行の関係を示す。保護担当には機密データ、利用者の役割、記録と制御を示す。元になる設計要素は共有できますね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">そう。どの関心に答えるかを明示し、記号や用語の意味、必要な詳細度、読み方をそろえよう。図に描かれていないことまで保証する資料ではない点も伝える。</p></div></div></div>
+
+<h2 id="explanation">専門解説：関心事からビューを設計する</h2>
+<h3 id="concept-1">1. ビューは特定の関心に向けた表現</h3>
+<p>アーキテクチャビュー（architecture view）とは、ある関心事に答えるよう選んだアーキテクチャの表現である。関係者が判断できるよう、構成要素、関係、情報、前提などを選び、図、表、文章、モデル等で示す。ビューは対象システムそのものではない。また、複雑な設計の全てを一つの絵に押し込める必要もない。</p>
+<p>例えば、投資の検討に使うビューでは、配送時間の目標、主な変革候補、費用や段階移行の関係を中心にする。セキュリティの確認では、機密情報を扱う要素、役割別認可、監査、復旧などが重要になる。二つのビューは別の関心に答えるが、相互に矛盾してよいわけではない。基礎となる設計情報の整合を保つ。</p>
+<h3 id="concept-2">2. ビューポイントはビューの作り方を定める</h3>
+<p>アーキテクチャビューポイント（architecture viewpoint）は、ビューを作成・利用・解釈するための約束事である。対象とする関心事、想定する読み手、表現方法、使う概念や記号、必要な詳細度などを定める。ビューポイントが再利用可能な枠組みなら、ビューはその枠組みに沿って特定の対象を記述した個別の成果となる。</p>
+<p>「図のテンプレートを用意した」だけでは、読む人が意味を共有できるとは限らない。矢印がデータの流れか指示の流れか、色や記号が何を意味するか、どの時点の状態かを説明する。ビューの範囲や未確定事項も示す。読み手にとって必要な情報が欠けていないかを確認し、余計な詳細で判断が妨げられていないかも見る。</p>
+<h3 id="concept-3">3. 関心事とビューの対応を評価する</h3>
+<p>ビューを選ぶ前に、関係者とその関心事を特定し、何を理解・判断できればよいかを明確にする。複数の関係者が同じ関心を持つ場合、同じビューを共有できることがある。逆に一人の関係者が予算、リスク、運用など複数の関心を持つなら、別々のビューを組み合わせることもある。</p>
+<p>ビューの品質は見た目だけで決まらない。関心事への適合、正確さ、必要な詳細度、他のビューとの整合、更新のしやすさ、読み手の理解可能性を考える。異なるビューで異なる指標の定義や対象期間を使えば比較を誤るので、指標の定義と範囲を共有する。正式な承認は、ビューの作成者ではなく、定められた役割とガバナンスの手順に従う。</p><p>レビュー時には「想定した読み手が自分の問いに答えられるか」「前提・時点・範囲が読み取れるか」「図にない情報を誤って推測させないか」を確かめる。複数の図に同じ要素が出る場合は、名称、識別子、状態が食い違わないかも照合する。ビューは関心事に焦点を当てる表現であり、ビューに載らない設計要素が存在しないことを証明するものではない。</p>
+
+<h2 id="practice">実務例・図解</h2>
+<p>二つのビューは別々のアーキテクチャを表すのではなく、共通の設計情報を関心に応じて見せる。ここでは評議会の投資判断とセキュリティ責任者の確認を例にする。</p>
+<figure class="togaf-figure"><ol class="togaf-flow"><li><strong>読み手と問い</strong>誰が何を判断するかを特定</li><li><strong>ビューポイント</strong>項目・記号・詳細度を取り決める</li><li><strong>ビュー</strong>今回の対象について表現し説明する</li></ol><figcaption>ビューポイントが表現の約束を定め、ビューが個別の設計情報を示す。</figcaption></figure>
+<div class="table-scroll" tabindex="0" role="region" aria-label="ビューとビューポイントの対応例"><table><caption>二つの関心に対するビュー設計の教材用例</caption><thead><tr><th scope="col">読み手・関心</th><th scope="col">ビューに含める情報</th><th scope="col">ビューポイントの約束</th></tr></thead><tbody><tr><th scope="row">評議会：救援目標と投資の関係</th><td>配送時間、月次運用費、段階移行、主な選択肢</td><td>指標の範囲・単位・基準時点、投資判断に必要な詳細度</td></tr><tr><th scope="row">セキュリティ責任者：機密情報の保護</th><td>データ資産、利用役割、アクセス制御、監査の関係</td><td>信頼境界、役割記号、制御状態、未確定箇所の表示</td></tr></tbody></table></div>
+<p>評議会向けにセキュリティ情報を全て省くのではなく、判断に必要なリスクと統制の要約は含める。保護担当のビューにも事業上の目的を添え、なぜそのデータを扱うのか分かるようにする。例えば機微な配送先情報は、投資判断用の資料では集計したリスクとして示し、セキュリティ用の資料では、利用役割とアクセス制御の関係を確認できるようにする。どちらの表現も同じ設計上の制御を指すよう用語を合わせる。異なる目的を保ちながら共通の設計要素を参照すれば、説明の違いが設計の食い違いになることを防ぎやすい。</p><p>ビューを作る前に、共通の設計要素を識別できる名前で管理し、各資料が何を示し、何を省略するかを明記する。評議会向けなら、配送時間・運用費・段階移行・候補を示し、対象は初期三拠点、時間は受付から発送まで、基準値と目標値を区別する。セキュリティ責任者向けなら、配送先情報がどの役割から使われ、認可や監査がどの状態か、未確定の境界はどこかを示す。更新時は双方の指標定義と共通要素を照合する。簡潔なビューで省いた情報と、設計に存在しない要素を取り違えないよう、範囲・時点・省略の前提も読み手が確認できる形で添える。</p><p>二つの表現をレビューする時は、同じ関心に答える項目が同じ定義を使うか、片方だけ更新されていないかを比較する。例えば配送時間のグラフに期間や受付範囲がなければ、評議会は異なる母集団の値を比較するかもしれない。保護担当向けの詳細図に未確定の制御が残る場合は、その状態を明記し、承認済みの統制として扱わない。ビューを複数用意する目的は説明を分断することではなく、各自の判断に必要な角度を与えつつ、共通の設計を一貫して参照できるようにすることである。</p>
+
+<h2 id="quiz">理解度チェック</h2>
+<div class="quiz-question" id="TOGAF-017-Q01"><h3>第1問</h3><p>アーキテクチャビューとビューポイントの関係として適切な説明はどれか。</p><ol class="quiz-options" type="A"><li>ビューは個別の表現で、ビューポイントは関心や表現の約束を定める</li><li>ビューは関心や記号・表現の規則を定め、ビューポイントは規則に沿って対象を描いた個別の図である</li><li>両者は同じ意味であり、どちらか一方の名前を使えばよい</li><li>ビューポイントは設計承認者の役職名を示す</li></ol><details class="quiz-answer" data-correct="A"><summary>正答・解説</summary><p><strong>正答：A</strong></p><ol class="quiz-reasons" type="A"><li>個別対象を表したビューと、それを作る・読む約束であるビューポイントを区別している。</li><li>説明が逆である。規則がビューポイント、個別の表現がビューである。</li><li>関連はするが役割が異なり、同義語として扱えない。</li><li>決定権はガバナンス上の役割であり、ビューポイントの定義ではない。</li></ol></details></div>
+<div class="quiz-question" id="TOGAF-017-Q02"><h3>第2問</h3><p>評議会とセキュリティ責任者に資料を用意する。関心事への対応として最も適切な考え方はどれか。</p><ol class="quiz-options" type="A"><li>一つの共通ビューに目標・費用・アクセス制御をすべて載せ、同じ詳細度で両者に配る</li><li>読み手別に図を分けるが、各担当が用語や指標を使いやすい定義で個別に設定する</li><li>機密情報の保護を優先し、セキュリティ詳細だけでなくリスク要約も評議会には示さない</li><li>読み手と判断に合わせて表現を選び、指標の定義や設計要素の整合は共有する</li></ol><details class="quiz-answer" data-correct="D"><summary>正答・解説</summary><p><strong>正答：D</strong></p><ol class="quiz-reasons" type="A"><li>共通の設計要素は必要だが、詳細を一律にすると読み手の判断に不要な情報が混ざり、要点をつかみにくい。</li><li>ビューを分けても用語や指標が異なると、同じ設計要素を別のものと解釈するおそれがある。</li><li>機密情報の詳細を制限することはできるが、投資判断に必要なリスクと統制の概要まで伏せると判断材料が不足する。</li><li>各読み手に必要な表現を用意しながら、共通する設計の意味と指標を照合できる。</li></ol></details></div>
+<div class="quiz-question" id="TOGAF-017-Q03"><h3>第3問</h3><p>ある図で記号の意味が読者によって異なって解釈された。まきが改善する方法として最も適切なのはどれか。</p><ol class="quiz-options" type="A"><li>既存の色分け凡例を流用し、今回の関心に関する記号の定義や適用範囲は各読者の慣例に任せる</li><li>一枚の図に全関係者の関心事と記号を詰め込み、個別のビューは作らない</li><li>表現の約束を明記し、関心事、記号、範囲、未確定事項を読者と確認する</li><li>読み手ごとに図と記号を変え、図どうしの対応は必要になった時に口頭で補う</li></ol><details class="quiz-answer" data-correct="C"><summary>正答・解説</summary><p><strong>正答：C</strong></p><ol class="quiz-reasons" type="A"><li>今回の関心に関する記号の定義や適用範囲を読者の慣例に任せるため、解釈の不一致が残る。</li><li>一枚に情報を詰めると関心に必要な部分が埋もれ、判断に必要な詳細度を調整できない。</li><li>表現の約束と境界を読者と確認し、誤読や未確定内容の推測を減らせる。</li><li>個別の表現は可能だが、対応関係を口頭に頼ると版をまたいだ一貫性と追跡性が保ちにくい。</li></ol></details></div>
+
+<h2 id="recap">まきと支援ナビゲーターの振り返り</h2>
+<div class="dialogue"><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">一枚に全部描くのではなく、関心に答えるビューを用意し、ビューポイントで読み方を合わせるのですね。</p></div></div><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">そう。次は個別の図を作る前に、業務の困りごとと望む結果を一つのシナリオとして掘り下げる。</p></div></div></div>
+<p>評議会向けとセキュリティ向けのビュー案を関心事マップに結び付けた。次回は配送が遅れる状況を、関係者と測定できる成功条件を含むビジネスシナリオとして整理する。</p>
+<h2 id="sources">参考資料</h2><ul class="source-list"><li>The Open Group, TOGAF Standard, 10th Edition, Fundamental Content: Architecture Content（Architecture View / Viewpointの詳細参照先。正規本文/KLP未確認）。</li><li>The Open Group, <a href="https://help.opengroup.org/hc/en-us/articles/32726995273362-Understanding-the-TOGAF-Standard">Understanding the TOGAF Standard</a>（公開概要。2026-12-19確認。詳細定義の逐項照合ではない）。</li><li>The Open Group Publications, <em>TOGAF Certification Program Conformance Requirements (X2202), Version 4.0</em>, <a href="https://publications.opengroup.org/x2202">公式配布ページ</a>（書誌情報と配布条件を2026-12-19に確認。無料PDFは表示されるが取得操作はログイン画面へ遷移したため、本文・KLPの逐項照合は未実施）。</li></ul><p class="togaf-note">本記事は非公式の独自学習教材です。TOGAFはThe Open Groupの商標です。物語、ケース、問題は架空の例です。</p>
+</div>

@@ -115,6 +115,10 @@ for p in posts:
     verify(all(meta[f].strip() for f in required),"empty metadata")
     verify(set(re.findall(r"\b(?:F|P)\d+\.\d+\b",meta["LO"]))<=lo_ids,"invalid metadata LO")
     verify(set(filter(None,re.split(r";\s*",meta["Data"])))<=case_ids,f"data IDs: {p.name}")
+    declared_data_ids=set(filter(None,re.split(r";\s*",meta["Data"])))
+    case_ref_pattern=r"(?<![A-Z0-9])(?:"+"|".join(map(re.escape,sorted(case_ids,key=len,reverse=True)))+r")(?![A-Z0-9])"
+    body_data_ids=set(re.findall(case_ref_pattern,text.split("-->",1)[1]))
+    verify(body_data_ids<=declared_data_ids,f"case IDs used in article body missing from Data metadata: {p.name}: {sorted(body_data_ids-declared_data_ids)}")
     wrappers=[x for x in parser.root.children if isinstance(x,Node)]
     verify(len(wrappers)==1 and wrappers[0].has("togaf-series-article"),"article wrapper")
     root=wrappers[0]; nodes=list(root.nodes())
@@ -140,6 +144,12 @@ for p in posts:
     for table in (x for x in nodes if x.tag=="table"):
         verify(any(x.tag=="caption" for x in table.nodes()),"missing table caption")
         verify(all(x.attrs.get("scope") in {"row","col","rowgroup","colgroup"} for x in table.nodes() if x.tag=="th"),"missing table header scope")
+        verify(any(x.has("table-scroll") and table in list(x.nodes()) for x in nodes),f"table must have a local mobile-scroll wrapper: {p.name}")
+    for source_list in (x for x in nodes if x.has("source-list")):
+        verify(source_list.tag in {"ul","ol"},f"source list must be ul/ol: {p.name}")
+        verify(any(ch.tag=="li" for ch in source_list.children if isinstance(ch,Node)),f"empty source list: {p.name}")
+    for li in (x for x in nodes if x.tag=="li"):
+        verify(not any(ch.tag=="li" for ch in li.children if isinstance(ch,Node)),f"invalid direct li nesting: {p.name}")
     for img in (x for x in nodes if x.tag=="img"):
         verify("alt" in img.attrs and img.attrs.get("src","").startswith("https://"),"image alt/src")
         verify(meta["Eyecatch"].lower()!="pending" or img.has("dialogue-avatar"),"image pending")
@@ -182,4 +192,4 @@ for r in los:
 for r in questions:
     check_evidence(r["evidence"]+";"+r["explanation_ref"],r["question_id"])
 print(f"PASS: {len(posts)}/60 articles; {total_q}/222 drafted questions; {len(glossary)} glossary terms; metadata, anchor links and HTML structure checked.")
-print("NOTE: content, official KLP, independent review, and actual Blogger theme require separate verification.")
+print("NOTE: structural validation does not establish article technical accuracy or official KLP coverage; the actual Blogger theme remains unverified.")

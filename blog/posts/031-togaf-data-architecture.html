@@ -1,0 +1,56 @@
+<!--
+Title: 【TOGAF】データアーキテクチャの進め方｜星系ごとにデータが違っています！【031】
+Filename: 031-togaf-data-architecture.html
+Permalink: 031-togaf-data-architecture
+Description: 配送IDや在庫の意味が拠点ごとに異なる課題から、TOGAFフェーズCのデータアーキテクチャ、データ資産の責任、現状と目標の比較を学びます。
+Labels: TOGAF,エンタープライズアーキテクチャ,物語で学ぶTOGAF,データアーキテクチャ
+Episode: 031
+Status: draft
+LO: 主担当 F3.13;P4.5 / 補助 F2.1（Data Architecture, Data Asset）
+Data: DAT-01;DAT-02;DAT-03;DAT-04;DAT-05;DAT-06;REQ-02;OBJ-02;GAP-02;ART-07;ART-09
+Eyecatch: pending
+Icon status: fallback
+Review status: independent review complete; local Chromium 320/600/1024 passed; X2202/KLP and Blogger theme unverified
+-->
+<div class="togaf-series-article">
+<h2 id="story">同じ配送IDが二つの荷物を指していた</h2>
+<p>三拠点の現状業務を照合する作業が始まった。まきはデータ責任者から届いた表を開き、配送ID「L-204」を検索する。ところが、アステル星の台帳では救援薬品の便、ルーメン星の台帳では医療器具の便に同じ番号が付いていた。いずれも記録自体は正しく入力されたが、地域ごとに採番規則が違い、別の情報を同じ識別子で結び付けていたのだ。</p>
+<p>「画面を一つにすれば、同じ番号は作られなくなるでしょうか」とまきは言いかけて、端末を閉じた。先週、まきは業務の二重承認や現場の能力差を調べ、関係者の要求を記録したばかりだ。今回は、その業務が使う情報の意味と関係を確かめる必要がある。だが、全てのデータを一つの巨大なデータベースへ移す案はまだ承認されていない。</p>
+<p>データ責任者の説明では、配送依頼、配送ID、在庫、配送先、配送イベント、監査証跡は、それぞれ異なる目的と管理者を持つ。現在の記録では、配送IDの意味は共通化されておらず、在庫の更新時刻も拠点間でそろっていない。目標は、配送IDを対象範囲内で一意にし、重複配送レコード率を1％以下にすることだ。ただし、実現方法や保管場所は設計作業の途中にある。</p>
+<p>まきは、データベース製品の候補を並べる前に、どの情報が事業上重要か、誰が意味や品質に責任を持つか、現在と目標の差は何かを一覧にすることにした。</p>
+<h2 id="dialogue">まきと支援ナビゲーターの会話</h2>
+<div class="dialogue">
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">番号の重複が原因なら、中央のデータベースを一つにして採番機能を統一すればよさそうです。でも、同じデータベースにするだけで意味までそろうのでしょうか。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">まき、格納場所とデータの定義は別の論点だ。各拠点で「配送完了」や「在庫あり」を何と数えるのか、まず所有者と利用場面を確認しよう。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">では、依頼・ID・在庫・イベントを業務上の資産として整理し、現行の採番と更新の流れを記録します。目標との差を出してから、共有方法や保存先を比べます。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">よい進め方だ。データアーキテクチャは、情報の構造、意味、関係、管理を設計する。特定の製品や物理データベースを先に選ぶ活動ではない。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">配送先の連絡先は機微情報なので、どの担当者も見られる共有表には載せられません。データごとに利用目的と保護条件も分けて書きます。</p></div></div>
+</div>
+<h2 id="explanation">専門解説：データアーキテクチャの進め方</h2>
+<h3 id="concept-1">1. フェーズCのDataでは何を設計するか</h3>
+<p>フェーズCは情報システムアーキテクチャを扱い、Data ArchitectureとApplication Architectureを含む。データの側では、組織が扱う情報のまとまり、その意味と関係、データを作成・利用・共有・保管する責任や要件を明らかにする。目標は、データを図にすること自体ではない。事業の目標や承認済み要求を、情報の構造と扱い方へ結び付けることである。</p>
+<p>設計の入力には、アーキテクチャビジョン、範囲、関係者の関心事、要求、事業アーキテクチャ、原則、既存システムやデータに関する情報などがあり得る。具体的な入力や出力は組織の状況・テーラリングで変わる。先行フェーズで作った文書を機械的に全て受け取るわけではない。必要な情報が不足すれば、調査や関係者との確認に戻る。ADMのフェーズや領域は一度通過したら閉じる箱ではなく、発見した課題に応じて反復する。</p>
+<p>データ資産とは、組織に価値があり管理されるデータのまとまりをいう。資産カタログでは、名称だけでなく意味、責任者、機密区分、利用する能力、ライフサイクルを記録できる。業務上の「配送依頼」は、物理ファイル一つと同じではない。複数のシステムや記録に表れる場合でも、どの情報が同じ概念を指すのかを整理する。</p>
+<h3 id="concept-2">2. 資産の意味・所有者・利用を結び付ける</h3>
+<p>所有者は、必ずしもファイルを保存する技術担当者ではない。業務上の意味、品質基準、利用可否や変更を決める責任を持つ人・役割である。アステラのケースでは、配送IDと共通情報の定義はデータ責任者、配送先情報の業務上の管理は医療配送責任者、アクセスと監査証跡はセキュリティ責任者が担う。運用担当や実装担当は、保存・処理・復旧を支援するが、業務データの意味を単独で決めるわけではない。</p>
+<p>資産ごとに責任者が違うのは不自然ではない。むしろ、役割を混同すると、品質事故の際に「誰が定義を決めるのか」「誰が修正を承認するのか」が曖昧になる。データアーキテクチャでは、事業能力やアプリケーションとの関係も見えるようにする。例えば配送イベントは配送調整・追跡能力を支え、共通IDと同じ交換機構を使っても、イベント発行の責任や履歴保持のルールは別に定義する必要がある。</p>
+<p>共通化は、すべてのデータを中央に集めることと同義ではない。意味、識別、共有条件を合意したうえで、地域に残すべきデータや業務上の自律性を検討できる。保存場所や配置は、可用性、機密性、接続環境、運用責任などを含めた設計判断になる。</p>
+<h3 id="concept-3">3. 現状と目標を比べてギャップを特定する</h3>
+<p>現状アーキテクチャは、決めた対象範囲と時点における構造・関係を示す。目標アーキテクチャは、目的や要求を満たすために目指す姿を記述する。ギャップは両者の差で、欠けているものだけではない。新設、変更、統合、維持、廃止が候補になる。差を見つけても、直ちに特定製品を導入すべきだとは言えない。原因、制約、利害、実現可能性を調べてから選択肢に結び付ける。</p>
+<p>このケースの要求REQ-02は、共通配送IDと重複抑制を求め、受入条件を重複率1％以下としている。初期値8％は過去の全域統合済みの実績ではなく、初期調査で定義した同じ母集団に対する基準値である。計測の分母や重複判定ルールが変われば、率の比較は意味を失う。データ責任者と測定方法をそろえ、データの識別ルール・品質・運用を一緒に検討することが必要だ。</p>
+<p>フェーズCでのモデルやカタログは、アーキテクチャ記述の目的に合わせて必要な範囲を作る。物理スキーマまでこの段階で決める場合もあるが、常に必要とは限らない。設計の詳細度を、関係者の判断、要求の検証、後続設計に必要な情報に合わせる。</p>
+<h2 id="practice">実務例・図解</h2>
+<p>次のカタログは、現行と目標の差を議論するための独自整理である。本文中のIDはケース管理用で、すべて架空の情報だ。ART-07（アーキテクチャ要求仕様書）は第022話で起草済みだが、全設計の確定・承認はまだ先である。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="データ資産カタログの抜粋（設計候補）"><table><caption>データ資産カタログの抜粋（設計候補）</caption><thead><tr><th scope="col">資産</th><th scope="col">意味・現状</th><th scope="col">責任と分類</th><th scope="col">目標検討事項</th></tr></thead><tbody><tr><th scope="row">配送ID</th><td>地域別の採番。別の便に同じ値が付くことがある。</td><td>データ責任者。内部情報。</td><td>対象範囲で一意な識別と重複照合。</td></tr><tr><th scope="row">在庫</th><td>地域別に数量と引当可能数を管理。</td><td>輸送運用責任者。内部情報。</td><td>更新時刻、数量の意味、失効条件を明示。</td></tr><tr><th scope="row">配送先</th><td>連絡先や医療拠点の情報。</td><td>医療配送責任者。制限情報。</td><td>利用者と目的を制限し、アクセスを監査。</td></tr><tr><th scope="row">配送イベント</th><td>状態変化と発生時刻を記録。</td><td>輸送運用責任者。内部情報。</td><td>再送・重複処理と時刻の基準を定義。</td></tr></tbody></table></div>
+<p>表では、IDの重複と配送先の保護を一つの「データベース統合」課題へまとめず、責任・条件・目標を分けている。次の設計では、共通識別子の発行主体、地域で接続が切れた時の暫定受付、再接続後の照合などを比較する。これらは候補であり、まだ実装方式や製品の承認ではない。</p>
+<figure class="togaf-figure"><ol class="togaf-flow"><li><strong>要求</strong>REQ-02の重複率1％以下を確認する。</li><li><strong>資産</strong>配送ID DAT-02の意味と発行責任を記録する。</li><li><strong>比較</strong>同じ母集団・判定基準で現状と目標を照合する。</li><li><strong>検証</strong>重複照合と、異なる配送便を誤結合しない試験を定める。</li></ol><figcaption>目標値だけで解決策を決めず、意味・責任・測定・受入を一続きで確認する。</figcaption></figure>
+<h2 id="quiz">理解度チェック</h2>
+<div class="quiz-question" id="TOGAF-031-Q01"><h3>第1問：フェーズCのData</h3><p>フェーズCのData Architectureで最初に整理する内容として最も適切なものはどれか。</p><ol class="quiz-options" type="A"><li>情報資産の意味・責任と要求との関係を整理する</li><li>全ての情報を一つの物理データベース製品へ移す。</li><li>配送画面の色と入力欄を統一して操作性をそろえる。</li><li>ネットワーク経路とサーバー容量の仕様を確定する。</li></ol><details class="quiz-answer" data-correct="A"><summary>正答・解説</summary><p><strong>正答：A</strong>。まず情報資産とその意味を要求に結び付ける。</p><ol class="quiz-reasons" type="A"><li><strong>正解：</strong>Dataでは情報の構造・意味・関係や管理を扱う。要求から必要なデータを明らかにする。</li><li><strong>不正解：</strong>物理配置は選択肢だが、全データを一製品へ移すことがData設計の目的ではない。</li><li><strong>不正解：</strong>画面操作は主にアプリケーション設計の論点であり、データ定義や責任を代替しない。</li><li><strong>不正解：</strong>ネットワークや実行基盤は主にTechnology Architectureで扱う。</li></ol></details></div>
+<div class="quiz-question" id="TOGAF-031-Q02"><h3>第2問：データ資産の所有者</h3><p>配送IDの定義と重複率の判定基準を決める責任者を決めるとき、最も適切な考え方はどれか。</p><ol class="quiz-options" type="A"><li>データを保存するサーバーを管理する技術者が単独で決める。</li><li>データの業務上の意味と品質に責任を持つ役割を明確にする。</li><li>データを最後に更新した担当者へ全ての判断を任せる。</li><li>利用者が多いアプリケーションの製品責任者に集約する。</li></ol><details class="quiz-answer" data-correct="B"><summary>正答・解説</summary><p><strong>正答：B</strong>。技術的保管と業務上の意味・品質の責任を分ける。</p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>技術者は保管や運用を担うが、業務定義を決める権限があるとは限らない。</li><li><strong>正解：</strong>意味と品質に責任を持つデータ所有者を置けば、定義変更や品質判定の説明責任が明確になる。</li><li><strong>不正解：</strong>最終更新者は一時的な作業者であり、継続的な業務責任者とは限らない。</li><li><strong>不正解：</strong>アプリの責任者は重要な協議相手だが、システム利用者数だけでデータの業務責任者を決められない。</li></ol></details></div>
+<div class="quiz-question" id="TOGAF-031-Q03"><h3>第3問：現状と目標の比較</h3><p>配送レコードの重複率は初期調査で8％、REQ-02の受入条件は1％以下である。次の設計作業として最も適切なものはどれか。</p><ol class="quiz-options" type="A"><li>率の差を埋める製品を直ちに選び、測定定義は導入後に調整する。</li><li>初期値を目標値として扱い、当面はデータ責任者への報告だけを続ける。</li><li>同じ母集団と判定基準を確認し、現状の原因と目標との差を整理する。</li><li>重複がある全レコードを削除し、削除件数を目標の達成率とする。</li></ol><details class="quiz-answer" data-correct="C"><summary>正答・解説</summary><p><strong>正答：C</strong>。比較可能な測定を確保してから解決策を導く。地域ごとの採番原因を調べ、責任者と受入試験を決めてから候補を比べる。</p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>測定の意味が不明なままでは改善を評価できず、製品を先に選ぶ根拠も不足する。</li><li><strong>不正解：</strong>8％は基準となる現状値で、REQ-02の受入条件である1％以下を置き換えない。</li><li><strong>正解：</strong>比較可能な測定を確保してから解決策を導く。地域ごとの採番原因を調べ、責任者と受入試験を決めてから候補を比べる。</li><li><strong>不正解：</strong>削除だけでは正当な記録まで失う恐れがあり、削除件数は重複率の同じ指標ではない。</li></ol></details></div>
+<h2 id="recap">まきと支援ナビゲーターの振り返り</h2>
+<div class="dialogue"><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">同じ場所に保存することより、情報の意味、責任者、共有条件をそろえることが先でした。現状と目標を同じ測り方で比べてから、実現案を検討します。</p></div></div><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">次は概念と関係をモデルにしよう。配送依頼、ID、イベント、監査記録がどの時点で作られ、誰が管理するかを明らかにする。</p></div></div></div>
+<p>この話で作った資産カタログは設計の入力として保持し、第032話ではデータモデルとライフサイクルを整理する。</p>
+<h2 id="sources">参考資料</h2><ul class="source-list"><li>The Open Group, TOGAF Standard, 10th Edition, Fundamental Content, “Phase C: Information Systems Architectures” (Data Architecture). 本文は正規KLP本文を未取得のため逐項照合未実施。</li><li>The Open Group, <a href="https://help.opengroup.org/hc/en-us/articles/32726995273362-Understanding-the-TOGAF-Standard">Understanding the TOGAF Standard</a>（公開概要。2026-12-19参照）。</li><li><a href="https://www.opengroup.org/library/x2202">X2202公式配布案内</a>（シラバスの最新版・本文は未確認）。</li></ul>
+<p class="togaf-note">本記事は非公式の独自学習教材です。TOGAFはThe Open Groupの商標です。登場人物・ケース・図解・設問は架空です。</p>
+</div>

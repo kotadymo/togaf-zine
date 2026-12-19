@@ -1,0 +1,53 @@
+<!--
+Title: 【TOGAF】Architecture Visionと作業範囲｜どんな銀河を目指しますか？【019】
+Filename: 019-togaf-vision-scope.html
+Permalink: 019-togaf-vision-scope
+Description: Phase Aの目的、Architecture Vision、推進要因と制約、作業範囲の決め方を三拠点のケースで学びます。
+Labels: TOGAF,エンタープライズアーキテクチャ,物語で学ぶTOGAF,Architecture Vision
+Episode: 019
+Status: draft
+LO: 主担当 F3.9;F3.10;P3.1;P3.2;補助 F7.3（内訳）
+Data: ART-03;DEC-01;OBJ-01;OBJ-02;OBJ-03;OBJ-04;SITE-01;SITE-02;SITE-03;ST-01
+Eyecatch: pending
+Icon status: fallback
+Review status: independent review complete; local Chromium 320/600/1024 passed; X2202/KLP and Blogger theme unverified
+-->
+<div class="togaf-series-article">
+<h2 id="story">銀河全体を変える案を、三拠点から考える</h2>
+<p>ビジネスシナリオを読んだ連携評議会は、救援配送の遅れを減らすため、初期作業の方向を決めるようまきに依頼した。まきは当初、星域の全ての加盟先を一度に対象にすれば、共通の仕組みを早く作れると考えた。しかし、規模も接続条件も異なる地域を一括して変えるには、広い合意と予算が要る。既存三拠点の外にある地域については、個別の条件もまだ十分に分かっていない。</p>
+<p>評議会のスポンサーは、既存のアステル中枢星、ルーメン医療星、オルビス辺境星に初期範囲を限定し、成果と費用を確認したいと述べた。医療物資の遅延を減らすこと、情報品質を上げること、運用費と遠隔サービスを守ることが重要だ。目標の具体値は関係者間で調整中で、原因の全体像もまだ調査段階にある。</p>
+<p>まきは、将来像を説明するArchitecture Visionの草案を作ることにした。そこには製品選定の結論ではなく、変革を必要とする理由、期待する価値、対象の境界、成功の見方、残る前提を示す。作業範囲の決定と、Vision成果物の正式承認は同じ時点とは限らない。</p>
+
+<h2 id="dialogue">まきと支援ナビゲーターの会話</h2>
+<div class="dialogue"><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">全域共通の配送アプリを先に決めれば、統一感のあるビジョンになりませんか。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">それは選択肢の一つだが、ビジョンは製品名から作らない。変革が必要な理由と価値、制約、誰を対象にするのかを先に示そう。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">既存三拠点を初期範囲にすれば、受付から発送までの指標と遠隔拠点の制約を確かめられます。ほかの地域は必要性と条件を把握してから検討します。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">評議会はその範囲を決められる。君が作るVisionの草案は、合意のために提示するもので、承認済みと表示するのは責任者の決定後だ。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">では、目指す価値と境界を説明し、設計候補はこれから比較すると明記します。制約や未確認事項も隠しません。</p></div></div></div>
+
+<h2 id="explanation">専門解説：Phase Aで変革の方向を合意する</h2>
+<h3 id="concept-1">1. Phase Aは方向と作業の土台をつくる</h3>
+<p>Phase Aは、対象アーキテクチャの大まかな方向、目的、価値、対象範囲を関係者と検討し、後続の作業につなぐADMの段階である。Architecture Visionは、その検討で整える将来像を高いレベルで伝える成果物で、変革の理由や期待価値、初期範囲、主な前提を示す。詳細設計を終わらせるものではない。どんな変革を検討するのか、なぜ今行うのか、どの関係者が影響を受けるかを共有し、後続の設計や判断を始められる状態にする。</p>
+<p>通常は、既存の原則、組織の方針、作業依頼、能力や関係者に関する情報を手掛かりに、ビジョンや初期の範囲を考える。具体的な入力と成果は採用する方法や組織の文脈で異なるので、列挙を固定的な必須チェックリストと解釈しない。ビジョンの合意を得て、より詳細な分析へ進む際には作業の依頼と進め方を確認する。</p>
+<h3 id="concept-2">2. 推進要因・目標・制約を分ける</h3>
+<p>推進要因（driver）は変化を必要とする背景や圧力、目標（goal）は組織が達成したい状態や方向、制約（constraint）は選択肢を制限する条件を表す。「配送遅延が続いている」は変革の理由につながり、「救援物資を迅速かつ正確に届ける」は目的となる。「対象はまず既存三拠点」「投資判断は評議会が行う」は範囲や権限の制約である。</p>
+<p>目標を測定指標へ結び付けると、候補案の比較や成果確認がしやすくなる。ただし、指標の数値だけをVisionに並べても、どの価値を目指すのか、どんなトレードオフを扱うのかは伝わらない。測定定義、基準値、対象範囲を明示し、未合意の目標は提案として示す。</p>
+<h3 id="concept-3">3. ビジョンと境界は反復で整える</h3>
+<p>Architecture Visionは後続作業の前提を整えるが、詳細設計や投資決定の代わりではない。高レベルの候補や便益、リスクを伝え、関係者の意思決定に必要な未解決事項も示す。後続フェーズで実態や依存関係が分かれば、範囲や優先順位に戻って見直すことがある。ADMは一度決めた初期案を無条件に固定する直線工程ではない。</p>
+<p>作業範囲は組織範囲、対象能力、地理、時間軸、詳細度など複数の軸で考える。大きすぎれば意思決定と実行が難しくなり、小さすぎれば必要な依存関係を見落とす。スポンサーが範囲や投資を承認し、アーキテクトは根拠と影響を提示する。対象外にした内容も明記し、次の判断機会を残しておく。</p>
+
+<h2 id="practice">実務例・図解</h2>
+<p>ART-03はまきが作るArchitecture Vision v1の草案である。DEC-01はスポンサーが初期範囲を既存三拠点に決めた記録を表す。範囲の決定があっても、Vision文書自体は承認前の草案として扱い、承認状態を混同しない。</p>
+<figure class="togaf-figure"><ol class="togaf-flow"><li><strong>なぜ変えるか</strong>配送遅延と情報の不一致</li><li><strong>何を目指すか</strong>迅速・正確・継続的な救援</li><li><strong>どこまで扱うか</strong>既存三拠点を初期範囲にする</li></ol><figcaption>Vision草案の骨子。製品・詳細設計・未承認要求を確定事項にしない。</figcaption></figure>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Architecture Visionカード"><table><caption>ART-03 Architecture Vision v1（草案）</caption><thead><tr><th scope="col">要素</th><th scope="col">教材ケースの内容</th><th scope="col">状態</th></tr></thead><tbody><tr><th scope="row">推進要因</th><td>救援配送の遅れ、情報品質、遠隔継続への懸念</td><td>現状調査で確認中</td></tr><tr><th scope="row">期待価値</th><td>迅速・正確・持続可能で、遠隔地でも続く救援業務</td><td>方向案</td></tr><tr><th scope="row">初期範囲</th><td>アステル、ルーメン、オルビスの三拠点</td><td>評議会が範囲を決定。詳細作業は継続</td></tr><tr><th scope="row">対象外</th><td>初期三拠点以外の地域の個別設計</td><td>将来の範囲判断に残す</td></tr><tr><th scope="row">解決策</th><td>複数候補を比較</td><td>未選定</td></tr></tbody></table></div>
+<p>目標値として受付から発送までの中央値6時間以下、重複レコード率1％以下、月次運用費100 KC以下、遠隔接続可用性99％以上が候補になる。全て同じ三拠点の範囲に適用する定義や受入手順を整え、正式な合意は作業計画とともに行う。</p><p>この関係をたどると、配送遅延という推進要因が「緊急物資を迅速に届ける」という目標につながり、受付から発送までの中央値が進捗を見る指標になる。初期値12時間は測定された基準で、6時間以下は後続の作業範囲合意に向けた候補である。解決策が未選定の段階では、Visionに製品名を書くより、指標の対象と成功の意味、費用・情報品質・遠隔継続という両立条件を示す方が、設計案を比較しやすい。</p><p>Visionカードをレビューする際は、目的と範囲、目標値の根拠と測定方法、主要な依存、対象外の扱い、未決事項を並べる。遠隔継続を期待価値に含めるなら、可用性の対象時間と通信断中の受付条件を要求候補に結び付け、現地受入を担う役割に確認する。条件が未確認なら仮定または保留と示し、全地域への展開や特定製品を約束する表現にしない。後続調査で実現困難な制約が見つかった場合は、その影響と代替範囲をスポンサーに示して見直しを求める。Visionは一度書いて固定する宣伝文句ではなく、関係者の判断と後続設計を導きながら、根拠に応じて更新する高レベルの共有物である。</p><p>範囲外に置くものも理由と再検討の機会を記録する。例えば初期三拠点以外を対象外にした場合、将来追加すると測定母集団、関係者、運用能力、費用が変わるため、既存目標をそのまま適用できるとは限らない。範囲変更の提案には、指標や合意済み作業への影響を添え、決定権を持つ評議会に確認する。Visionの境界が明確なら、後続の設計で未調査地域を既定の対象と誤認しにくくなる。</p>
+
+<h2 id="quiz">理解度チェック</h2>
+<div class="quiz-question" id="TOGAF-019-Q01"><h3>第1問</h3><p>Phase AのArchitecture Visionの役割として最も適切なものはどれか。</p><ol class="quiz-options" type="A"><li>比較候補を一つ選び、製品と詳細日程をスポンサーに承認してもらってからVisionを記述する</li><li>既存三拠点の作業範囲と週次会議日程を決め、Visionでは参加者一覧を共有する</li><li>目的、価値、対象の方向と範囲を伝え、後続の合意と設計を導く</li><li>全関係者の関心を一つの数値目標へ統合し、対象範囲や例外は後続の設計で扱う</li></ol><details class="quiz-answer" data-correct="C"><summary>正答・解説</summary><p><strong>正答：C</strong></p><ol class="quiz-reasons" type="A"><li>製品や詳細日程を先に承認してもらうと、高レベルの目的と範囲を検討する前に解決策を固定してしまう。</li><li>作業日程や参加者の整理は計画に役立つが、目指す価値と変革の方向を伝えるVisionの役割を満たさない。</li><li>目的と価値、対象の境界を共有し、後続の作業合意や設計を導く。</li><li>共通方向は必要でも、異なる関心を一つの数値に圧縮すると、制約や対象範囲の判断根拠が失われる。</li></ol></details></div>
+<div class="quiz-question" id="TOGAF-019-Q02"><h3>第2問</h3><p>後続の調査で、初期の範囲では通信制約を評価できないことが分かった。ADMの扱い方として適切なものはどれか。</p><ol class="quiz-options" type="A"><li>スポンサーと関係者に影響を示し、範囲や進め方の見直しを検討する</li><li>初期合意があれば、その範囲を最後まで変更できないものとする</li><li>アーキテクトが承認なしで対象地域を追加し、投資を始める</li><li>前の検討を破棄して、必ず全フェーズを最初から同じ順番でやり直す</li></ol><details class="quiz-answer" data-correct="A"><summary>正答・解説</summary><p><strong>正答：A</strong></p><ol class="quiz-reasons" type="A"><li>新情報に応じて影響と選択肢を伝え、適切な責任者に見直しを求められる。</li><li>初期合意は後続の証拠による再検討を排除しない。</li><li>作業範囲や投資の承認を持つのはスポンサー側の責任者である。</li><li>反復は状況に合わせるものであり、全工程の機械的な再実行とは限らない。</li></ol></details></div>
+<div class="quiz-question" id="TOGAF-019-Q03"><h3>第3問</h3><p>初期範囲のVision案を作成する。初期三拠点の外にある地域の要件は未確認で、既存三拠点の配送遅延が課題となっている。適切な案はどれか。</p><ol class="quiz-options" type="A"><li>星域全体に同一の仕組みを導入する前提を置く</li><li>遅延の原因を特定製品の不足と決め、導入を目標にする</li><li>範囲外地域の条件を想定で補い、既存三拠点と同じ仕組み・目標値・受入条件を正式に約束する</li><li>既存三拠点の救援価値を中心に方向を示し、候補地域や製品は未決事項として残す</li></ol><details class="quiz-answer" data-correct="D"><summary>正答・解説</summary><p><strong>正答：D</strong></p><ol class="quiz-reasons" type="A"><li>範囲の根拠と利用可能な合意を越えて全域を前提にしている。</li><li>事業目的より先に解決策を固定し、原因の確認を省いている。</li><li>未確認条件を事実として扱い、スポンサーや地域の合意を先取りする。</li><li>確定した初期範囲に集中し、未確認の地域や設計候補を明確に保留する。</li></ol></details></div>
+
+<h2 id="recap">まきと支援ナビゲーターの振り返り</h2><div class="dialogue"><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">将来像は、採用製品を宣言することではなく、なぜ・どこを・何の価値のために変えるのかを伝えるものだと分かりました。</p></div></div><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">次は、実現する能力と組織の準備を見て、進め方のリスクを評価しよう。目標を置くだけでは実行できるとは限らない。</p></div></div></div>
+<p>DEC-01の初期三拠点という境界を保持し、ART-03は次回の合意に向けた草案として進める。次回は変革への準備とリスクを扱う。</p>
+<h2 id="sources">参考資料</h2><ul class="source-list"><li>The Open Group, TOGAF Standard, 10th Edition, Fundamental Content: ADM, Phase A（詳細本文・KLP未確認）。</li><li>The Open Group, TOGAF Standard, 10th Edition, Fundamental Content: Architecture Content（Architecture Visionの参照先。正規本文未確認）。</li><li>The Open Group Publications, <em>TOGAF Certification Program Conformance Requirements (X2202), Version 4.0</em>, <a href="https://publications.opengroup.org/x2202">公式配布ページ</a>（書誌情報と配布条件を2026-12-19に確認。無料PDFは表示されるが取得操作はログイン画面へ遷移したため、本文・KLPの逐項照合は未実施）。</li><li>The Open Group, <a href="https://help.opengroup.org/hc/en-us/articles/32726995273362-Understanding-the-TOGAF-Standard">Understanding the TOGAF Standard</a>（TOGAF Standard, 10th Editionの公開概要。2026-12-19確認。個別章節・KLP本文の逐項照合ではない）。</li></ul><p class="togaf-note">本記事は非公式の独自学習教材です。TOGAFはThe Open Groupの商標です。ケース、設計案、問題は架空の例です。</p>
+</div>

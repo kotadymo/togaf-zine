@@ -80,5 +80,5 @@ for r in tables['artifacts']:
     if r['approval_episode']: assert r['approval_episode'] in eps and r['draft_episode']<=r['approval_episode']
 assert len(tables['artifacts'])==16
 assert tables['requirements'][-1]['state']=='proposed' and tables['requirements'][-1]['first_episode']=='052'
-print(f'PASS: {len(lo)} numbered LOs, {len(subs)} subitems, {len(eps)} episodes, {len(questions)} planned questions; {len(tables)} case CSVs, {sum(len(v) for v in tables.values())} rows; foreign keys, WP cycles, transition costs, indicators and risk arithmetic checked.')
-print('NOTE: official current edition, full KLP content, article accuracy, questions and visual quality have NOT been verified.')
+print(f'PASS: {len(lo)} numbered LOs, {len(subs)} subitems, {len(eps)} episodes, {len(questions)} tracked questions; {len(tables)} case CSVs, {sum(len(v) for v in tables.values())} rows; foreign keys, WP cycles, transition costs, indicators and risk arithmetic checked.')
+print('NOTE: official current syllabus text/KLP, article technical accuracy and actual Blogger appearance require separate verification.')

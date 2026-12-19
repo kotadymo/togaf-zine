@@ -1,0 +1,48 @@
+<!--
+Title: 【TOGAF】テクノロジーアーキテクチャ｜宇宙の通信基盤を設計します！【037】
+Filename: 037-togaf-technology-architecture.html
+Permalink: 037-togaf-technology-architecture
+Description: TOGAFフェーズDを題材に、データ・アプリを支える技術サービス、現状と目標の差、通信やメッセージ基盤の要件・制約を整理します。
+Labels: TOGAF,エンタープライズアーキテクチャ,物語で学ぶTOGAF,テクノロジーアーキテクチャ
+Episode: 037
+Status: draft
+LO: 主担当 F3.14;P4.7 / 補助 F2.1（Technology Architecture）
+Data: APP-03;APP-04;APP-05;APP-06;OBJ-04;REQ-04;REQ-05;REQ-06;SITE-03;ST-06;ST-08;ST-11;TEC-01;TEC-02;TEC-03;TEC-04
+Eyecatch: pending
+Icon status: fallback
+Review status: independent review complete; local Chromium 320/600/1024 passed; X2202/KLP and Blogger theme unverified
+-->
+<div class="togaf-series-article">
+<h2 id="story">辺境拠点の通信は一本の経路に頼っている</h2>
+<p>アプリとイベントの関係を整理したまきは、オルビスの運用室から連絡を受けた。恒星風の影響が強い時間帯には、唯一の通信経路が数分から数時間使えなくなることがある。その間、現地担当は紙の帳票に受付を記録し、復旧後にシステムへ入力し直していた。二重登録や更新順の逆転も起き、配送状態を正しく共有できない。</p>
+<p>通信装置の営業担当は、最新型の中継器を各拠点へ置けば解決すると提案した。だが、地域代表は通信路が二つになっても、上位の交換基盤が受信イベントを保存しなければ、断線中のデータは届かないと指摘した。まきは、回線の数だけでなく、アプリケーションが必要とする技術サービス、障害時の切替、認証、監視、運用責任を見渡す必要があると気付いた。</p>
+<p>REQ-04には、可用性99％以上と、接続が途切れても受付し再接続後に同期できることが記載されている。これは目指す条件であり、既に達成した値ではない。まきは技術製品の仕様を先に決めず、現状と目標の技術サービスを比較して設計することにした。</p>
+<h2 id="dialogue">まきと支援ナビゲーターの会話</h2>
+<div class="dialogue"><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">中継器を二台設置すれば通信断が減りそうです。でも、経路を増やしても受付内容やイベントの同期が保証されるわけではありませんね。</p></div></div><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">そのとおりだ、まき。Technology Architectureでは、業務・データ・アプリの要求を支えるサービスと技術の構造を明らかにする。</p></div></div><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">現状は単一路線で、メッセージ基盤はありません。目標候補は二経路と永続キューですが、切替や再送の運用も含めて必要性を確認します。</p></div></div><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">可用性の目標と製品指定は別だ。各アプリの依存、地域の制約、復旧方法、セキュリティ条件を比べ、必要なサービスの構造を描こう。</p></div></div><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">試験条件も考えます。二経路に切り替わるかだけでなく、データが欠落・重複せず、現地で安全に受付できるか確認します。</p></div></div></div>
+<h2 id="explanation">専門解説：テクノロジーアーキテクチャ</h2>
+<h3 id="concept-1">1. フェーズDの目的と入力</h3>
+<p>フェーズDはテクノロジーアーキテクチャを扱い、アプリケーションやデータサービスを実行・連携させる技術サービス、基盤、標準、配置上の制約を設計する。機器の購入一覧を作るだけではない。どの技術的能力が必要か、それが業務の継続、データ品質、アプリケーションの相互運用やセキュリティへどう寄与するかを示す。</p>
+<p>入力には、アーキテクチャビジョンと作業範囲、要求、関係者の関心事、ビジネス・データ・アプリケーションの設計、原則、既存技術の情報などが使われる。例えばREQ-04の可用性やオフライン受付は、アプリの動作だけでなく通信、保存、再送、監視、復旧に関係する。設計の途中で技術が要求を満たさないと分かった場合、要求側や他領域へ確認を戻す。</p>
+<p>技術アーキテクチャには、ネットワーク、実行基盤、ミドルウェア、認証基盤、運用サービスなどが関係する。どの分類をどこまで記述するかは、決定に必要な範囲と粒度による。個別機器の型番や構成パラメータは、選択や実装の段階まで保留することもできる。</p>
+<h3 id="concept-2">2. 現状と目標を同じ観点で比べる</h3>
+<p>現状技術は、決められた対象範囲と基準日時点のサービスや制約を示す。目標技術は、要求を満たすために必要な能力と構造を表す。両者の差には、新設、拡張、置換、統合、廃止だけでなく、設定や運用責任の変更も含まれ得る。単に「古い装置がある」と記録するだけでなく、どの要求の達成を妨げるかを示す。</p>
+<p>例えば単一路線という現状は、代替経路がないという構造を示す。二経路という目標候補は、回線を二つ契約すればすぐ99％になるという意味ではない。経路の独立性、障害時の切替、監視、復旧手順、現地の電源・機器、測定の対象時間などを検証しなければ目標値の達成は判断できない。</p>
+<p>技術要素はアプリとの関係も示す。永続キューはAPP-03/APP-05と関わる候補で、メッセージの蓄積や再送を支える。共通認証・監査サービスはAPP-06を通じて複数アプリに影響する。依存を明示すると、変更範囲と試験の必要性が見える。</p>
+<h3 id="concept-3">3. サービス・制約・品質条件を設計する</h3>
+<p>技術サービスの定義は、利用する業務やアプリの必要性を踏まえる。接続サービスなら、対象地点、経路の冗長性、帯域・遅延、切替、監視、障害受付などを検討する。メッセージサービスなら、耐久性、再送、順序、重複排除、滞留監視や復旧を検討できる。認証・認可は身元確認と操作許可、監査記録に関係する。</p>
+<p>制約には地域の通信状況、機器の設置条件、相互運用仕様、運用要員、費用や安全要件などがある。製品仕様に合わせて業務要求を弱めるのではなく、要求への適合性と制約を一緒に評価する。制約が解消できない場合は代替策や残余リスクを示し、権限を持つ責任者の判断へ渡す。</p>
+<p>技術候補の評価には、可用性・回復性、性能、相互運用性、運用のしやすさ、情報保護、コスト、既存環境との適合などを使える。重みや評価尺度はこのケース固有の判断材料であり、TOGAFが一律の点数計算を指定するという意味ではない。計算だけで決めず、重大な制約や関係者の受入条件も明示する。</p>
+<h2 id="practice">実務例・図解</h2>
+<p>TEC-01〜02は目標候補の技術サービスを表し、現時点で導入済みではない。APP-03はオルビス受付、APP-05はID・イベント交換候補である。表は製品の選定結果ではなく、依存と制約の整理に使う。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="アプリケーションと技術サービスの対応"><table><caption>アプリケーションと技術サービスの対応</caption><thead><tr><th scope="col">技術サービス</th><th scope="col">現状→目標候補</th><th scope="col">支援対象</th><th scope="col">制約・検証</th></tr></thead><tbody><tr><th scope="row">遠隔接続（TEC-01）</th><td>単一路線→二経路</td><td>APP-03、APP-05</td><td>独立経路・切替とSITE-03可用性を測定。</td></tr><tr><th scope="row">メッセージ基盤（TEC-02）</th><td>なし→永続キュー・再送</td><td>APP-03、APP-05</td><td>重複排除、断時蓄積、復旧後の同期を確認。</td></tr><tr><th scope="row">認証基盤（TEC-03）</th><td>地域別→共通連携</td><td>APP-06</td><td>役割認可と監査、否定テストの成立を確認。</td></tr></tbody></table></div>
+<p>設計案を検証するシナリオには、経路一つの障害、全経路の一時断、メッセージの再送、認可拒否、監査ログの保存失敗などがある。何が起きたら受入可能かをREQ-04/05/06と関連付け、運用責任者や地域代表の受入を確認する。</p>
+<p>冗長化のレビューでは、経路が二本あるかだけでなく、同じ中継設備・電源・上位局・保守窓に依存していないかを確認する。単一路線の障害、経路切替、全経路停止、復旧後の同期を同じ対象範囲と測定期間で試す。結果が可用性目標に届かない場合は、数字を書き換えるのでなく、残る制約と代替策を権限者へ示す。</p>
+<h2 id="quiz">理解度チェック</h2>
+<div class="quiz-question" id="TOGAF-037-Q01"><h3>第1問：フェーズD</h3><p>データ・アプリケーション設計で必要な技術サービスが明らかになった。フェーズDの設計目的として最も適切なものはどれか。</p><ol class="quiz-options" type="A"><li>すべての拠点の機器を同じベンダー製にする。</li><li>実装チームが使う個々の設定値を先にすべて確定する。</li><li>技術サービスと基盤の構造・標準・制約を記述する</li><li>事業目標とデータ定義を技術部門へ移管して再決定する。</li></ol><details class="quiz-answer" data-correct="C"><summary>正答・解説</summary><p><strong>正答：C</strong>。要求や他領域との関係から技術の構造を設計する。</p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>ベンダー統一は選択肢の一つであり、技術アーキテクチャの目的そのものではない。</li><li><strong>不正解：</strong>詳細設定は実装に近く、技術サービスや全体の制約を検討せずに先行している。</li><li><strong>正解：</strong>技術を上位の要求・アプリ・データ設計と結び、実行に必要な能力と制約を示せる。</li><li><strong>不正解：</strong>技術設計は事業目標やデータ定義の責任を移すものではない。</li></ol></details></div>
+<div class="quiz-question" id="TOGAF-037-Q02"><h3>第2問：現状と目標</h3><p>現状が単一路線、目標候補が二経路で、可用性目標は99％以上である。目標の妥当性を確かめるために必要な対応はどれか。</p><ol class="quiz-options" type="A"><li>二経路の独立性と切替・復旧を試し、可用性目標を測定する</li><li>契約上二つの回線を購入できれば、目標を満たしたと記録する。</li><li>現状の単一路線があるため、可用性目標を見直さず同じ値を転記する。</li><li>利用者へ接続断の頻度を尋ね、回答だけでシステム値を確定する。</li></ol><details class="quiz-answer" data-correct="A"><summary>正答・解説</summary><p><strong>正答：A</strong>。構造だけでなく、故障時の実効性と測定条件を確認する。</p><ol class="quiz-reasons" type="A"><li><strong>正解：</strong>独立性や切替・復旧、測定方法まで確かめれば二経路と指標の関係を検証できる。</li><li><strong>不正解：</strong>回線数だけでは障害の独立性や切替成功、実績値を証明しない。</li><li><strong>不正解：</strong>現状値を複写するだけではREQ-04の目標との差や改善条件を示せない。</li><li><strong>不正解：</strong>利用者の経験は有用だが、測定定義を持つ可用性指標の代替にはならない。</li></ol></details></div>
+<div class="quiz-question" id="TOGAF-037-Q03"><h3>第3問：サービスと制約</h3><p>オルビスが断線中も受付を続け、復旧後に配送イベントを送る必要がある。技術要件を表す案として最も適切なものはどれか。</p><ol class="quiz-options" type="A"><li>最新型中継器を導入し、アプリやデータの変更は行わない。</li><li>回線契約の帯域だけを決め、復旧後のイベント処理は現場判断とする。</li><li>地域の利用者数を増やすため、受付端末の台数だけを計画する。</li><li>接続・再送の要件をアプリと要求へ結び、障害時処理を定める</li></ol><details class="quiz-answer" data-correct="D"><summary>正答・解説</summary><p><strong>正答：D</strong>。接続断の前後でサービスが継続する技術的振る舞いを定める。経路の冗長性・蓄積・再送と重複処理を組み合わせて試験する。</p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>中継器は候補だが、断線時の受付・データ保持・同期を解決したとは限らない。</li><li><strong>不正解：</strong>帯域は一要件にすぎず、運用判断に任せると再送や重複の一貫性がない。</li><li><strong>不正解：</strong>端末数は利用能力の一部で、通信断・イベント連携の条件を扱わない。</li><li><strong>正解：</strong>接続断の前後でサービスが継続する技術的振る舞いを定める。経路の冗長性・蓄積・再送と重複処理を組み合わせて試験する。</li></ol></details></div>
+<h2 id="recap">まきと支援ナビゲーターの振り返り</h2>
+<div class="dialogue"><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">通信の装置だけでなく、経路・メッセージ・認証と、アプリや運用の依存関係まで設計します。目標値を実現する条件を試験で確かめます。</p></div></div><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">次は製品名ではなく標準と再利用の視点で候補を比べる。共通仕様を守ることと同一の装置を選ぶことは別の判断だ。</p></div></div></div>
+<p>技術サービスと制約の表を引き継ぎ、第038話で参照アーキテクチャ、技術標準、再利用可能な資産を検討する。</p>
+<h2 id="sources">参考資料</h2><ul class="source-list"><li>The Open Group, TOGAF Standard, 10th Edition, Fundamental Content, “Phase D: Technology Architecture”. 正規KLP本文は未取得、逐項照合未実施。</li><li>The Open Group, <a href="https://help.opengroup.org/hc/en-us/articles/32726995273362-Understanding-the-TOGAF-Standard">Understanding the TOGAF Standard</a>（公開概要、2026-12-19参照）。</li><li><a href="https://www.opengroup.org/library/x2202">X2202公式配布案内</a>（最新版本文未確認）。</li></ul><p class="togaf-note">本記事は非公式の独自学習教材です。TOGAFはThe Open Groupの商標です。ケース・設問は架空です。</p>
+</div>

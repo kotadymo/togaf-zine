@@ -20,10 +20,12 @@ with tempfile.TemporaryDirectory() as d:
         browser=p.chromium.launch(executable_path=args.chromium,headless=True)
         for width in (320,600,1024):
             page=browser.new_page(viewport={"width":width,"height":900})
-            page.goto(path.as_uri())
+            # The managed browser blocks file:// URLs. Feed the generated local
+            # preview directly to Chromium instead.
+            page.set_content(path.read_text(encoding="utf-8"))
             result=page.evaluate("""() => ({
                 viewport: innerWidth, document: document.documentElement.scrollWidth,
-                content: [...document.querySelectorAll('.dialogue-bubble, .togaf-figure')]
+                content: [...document.querySelectorAll('.dialogue-message, .togaf-figure')]
                   .map(x => ({client:x.clientWidth, scroll:x.scrollWidth})),
                 tables: [...document.querySelectorAll('.table-scroll')]
                   .map(x => ({client:x.clientWidth, scroll:x.scrollWidth}))

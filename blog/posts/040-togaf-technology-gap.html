@@ -1,0 +1,48 @@
+<!--
+Title: 【TOGAF】技術ギャップと選択肢比較｜古い基地をどうつなげますか？【040】
+Filename: 040-togaf-technology-gap.html
+Permalink: 040-togaf-technology-gap
+Description: 通信基盤の一斉更改と段階対応を比較し、フェーズDの設計、現状・目標のギャップ、関係者の利害と制約に沿った技術選択を学びます。
+Labels: TOGAF,エンタープライズアーキテクチャ,物語で学ぶTOGAF,技術ギャップ分析
+Episode: 040
+Status: draft
+LO: 主担当 P2.4;P4.8
+Data: APP-03;DEC-03;GAP-03;GAP-04;OBJ-04;REQ-04;REQ-06;REQ-07;RISK-02;RISK-04;ST-02;ST-06;ST-08;ST-09;ST-10;ST-11;TEC-01;TEC-02;TEC-03;TEC-04
+Eyecatch: pending
+Icon status: fallback
+Review status: independent review complete; local Chromium 320/600/1024 passed; X2202/KLP and Blogger theme unverified
+-->
+<div class="togaf-series-article">
+<h2 id="story">古い通信設備を一斉に置き換える案</h2>
+<p>オルビスの通信基盤をどう変えるか、設計チームの会議が紛糾した。実装リーダーは、三拠点の通信設備を同じ新型へ一度に置き換える方が、運用と保守を統一できると説明した。運用リーダーは、遠隔地で試験せず切り替えると、救援受付が長時間止まる恐れがあると反論する。地域代表は、現地で交換部品を確保できるかも問題だと指摘した。</p>
+<p>まきは初め、全域統一を最も分かりやすい解決策だと考えた。しかし、通信経路だけを一新しても、イベント蓄積・再送の仕組みや共通仕様との接続がなければ、切断時の受付を改善できない。さらに、全拠点一斉に変えると、一つの不具合が全サービスへ及ぶ。逆に既存の設備を全て残す案では、REQ-04の可用性と継続性へ届かない。</p>
+<p>会議では、技術要求、相互運用、運用制約、リスク、費用を比較し、公開連携仕様に沿いながら地域差を許容する案が選ばれた。DEC-03はArchitecture Board（委任範囲内）の判断である。これは具体製品の調達や最終移行予算の承認ではない。まきは決定の根拠と次に検証する条件を記録する。</p>
+<h2 id="dialogue">まきと支援ナビゲーターの会話</h2>
+<div class="dialogue"><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">統一製品なら、保守方式も揃って分かりやすそうです。一斉に変える方が段階対応より早いのではないでしょうか。</p></div></div><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">まき、速さだけでなく、失敗時の影響、現地保守、切戻し、イベント連携も比べよう。二経路とメッセージ再送は別のギャップを解く要素だ。</p></div></div><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">では、全域一斉置換、既存維持、共通仕様に沿った段階的な接続案を同じ要求から評価します。失敗した場合の業務影響と切戻しも項目にします。</p></div></div><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">候補の利点と弱点を明らかにし、満たせない条件や残るリスクを示そう。私は比較を助けられるが、設計判断は委任されたBoardが行う。</p></div></div><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">決定は仕様と相互運用性の原則に沿い、地域で異なる製品を許容する方向になりました。実装段階の詳しい合意はまだ必要ですね。</p></div></div></div>
+<h2 id="explanation">専門解説：ギャップと技術選択肢の比較</h2>
+<h3 id="concept-1">1. Dの設計から選択肢を導く</h3>
+<p>フェーズDはデータ・アプリケーション設計を支える技術アーキテクチャを具体化する。上位要求とアプリケーションや情報の関係に照らし、必要な技術サービス、構成要素、依存、制約を記述する。候補製品を並べる前に、何の能力が不足し、どの条件を満たさねばならないかを定義する。</p>
+<p>要求・現状・目標を基に、維持、追加、変更、置換、廃止などの候補を整理する。技術の名前が古いか新しいかだけで評価せず、実際の目的に対する適合を確認する。通信断時の受付、共通イベント交換、アクセス統制、復旧可能性などに対して、候補のどの特性が効くのかを説明する。</p>
+<p>候補案は単一の装置を選ぶ問題とは限らない。ネットワーク経路、メッセージング、地域側アダプタ、運用監視、認証基盤を組み合わせた案になることがある。各構成要素の依存と導入順序を示し、後続の実現計画に渡せる形にする。</p>
+<h3 id="concept-2">2. ギャップ比較ではベースラインと目標をそろえる</h3>
+<p>ギャップ分析は、同じ対象範囲・観点で現状と目標を比べ、維持・新設・変更などの必要性を導く。アステラのGAP-04は、単一経路で再送がない現状から、二経路と断時の蓄積・再送を含む目標への差を扱う。これを無線装置一つの交換と解釈すると、メッセージ処理や運用の不足が残る。</p>
+<p>技術案の評価では、必須要求への適合性を先に確認する。満たせない案は、それを緩和できる根拠や承認がない限り、比較上の重大な欠点を持つ。その上で可用性、地域での保守、相互運用、移行負担、費用、技能、運用複雑性などを比べる。異なる尺度を一つの点数へまとめる場合は、重み付けの根拠と限界を開示する。</p>
+<p>費用は総保有費用、保守契約、移行時の二重運用などを含む場合がある。数字を比較するときは範囲と期間を合わせる。財務責任者は予算案を確認するが、投資承認は連携評議会が行う。Boardは委任範囲内の設計整合・例外を審査し、まきは分析・提案する。</p>
+<h3 id="concept-3">3. 利害と制約のトレードオフを明示する</h3>
+<p>トレードオフとは、ある価値や条件を改善すると別の条件に負荷がかかる選択関係である。「妥協して全項目を少しだけ満たす」ことを必ず意味しない。たとえば地域固有製品を残せば現地保守を保ちやすい一方、共通アダプタや適合試験が増えるかもしれない。全製品を統一すると管理のばらつきを減らせるが、交換部品の入手性や移行リスクが増える可能性がある。</p>
+<p>比較表には、各案の利点だけでなく、満たせない要求、依存、リスク、残る作業を記載する。関係者が重視するものも同じとは限らない。地域代表は継続性、実装責任者は実現可能性、運用責任者は復旧と保守、セキュリティ責任者は情報保護を重視する。判断材料を示しても、利害の最終的な優先順位は権限ある人が決める。</p>
+<p>設計判断の記録は、代替案、判断、根拠、責任者、要求との関係、見直し条件を残す。前提が変われば、過去の決定も再評価する。今回のDEC-03は公開連携仕様を選ぶ判断で、製品や導入時期、移行費用を最終確定するものではない。</p>
+<h2 id="practice">実務例・図解</h2>
+<p>三案を要求から比較する。評価の記述はケース用で、公式の点数方式や標準テンプレートを示すものではない。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="通信・連携方式の選択肢比較（設計判断用）"><table><caption>通信・連携方式の選択肢比較（設計判断用）</caption><thead><tr><th scope="col">案</th><th scope="col">主な利点</th><th scope="col">課題・リスク</th><th scope="col">REQとの関係</th></tr></thead><tbody><tr><th scope="row">全拠点同一製品・一斉更改</th><td>保守・運用を共通化しやすい。</td><td>現地保守、全域同時障害、切戻しが懸念。</td><td>REQ-04/07の継続・段階受入の根拠が不足。</td></tr><tr><th scope="row">既存設備を維持</th><td>短期の変更リスクを抑えやすい。</td><td>単一路線、再送なしのギャップが残る。</td><td>REQ-04の可用性・同期条件を満たしにくい。</td></tr><tr><th scope="row">公開仕様＋段階接続</th><td>相互運用を共通化し、地域製品を選べる。</td><td>アダプタ、試験、共存運用が必要。</td><td>REQ-04/06/07へ対応する検証計画が必要。</td></tr></tbody></table></div>
+<p>DEC-03は三番目の方向を選び、要件を満たす選択肢として地域差を認める。ただし、実装の詳細や移行順序は後続の設計・計画・承認へ引き継ぐ。決定理由と未解決事項を一緒に管理することで、後の構成要素や移行案のレビューで再利用できる。</p>
+<p>選択肢を比較する前に、REQ-04の断時受付・再同期やREQ-07の切戻しなど、満たす必要のある条件を明示する。費用・保守の利点で必須条件の未達を帳消しにせず、満たせない案には追加機能や承認済みの例外が必要かを示す。DEC-03が選んだのは公開仕様を軸に地域差を許容する設計方向で、製品選定・投資承認・導入完了ではない。</p>
+<h2 id="quiz">理解度チェック</h2>
+<div class="quiz-question" id="TOGAF-040-Q01"><h3>第1問：Dの適用</h3><p>ネットワーク経路を更新しても、断線時のイベント再送が未定義である。Dの設計として最も適切な対応はどれか。</p><ol class="quiz-options" type="A"><li>回線を購入した時点で、技術アーキテクチャを完了として扱う。</li><li>再送は技術の詳細なので、要求・アプリとの関係を記録しない。</li><li>接続・再送を要求とアプリへ追跡し、障害時の対応を定義する</li><li>アプリケーションの要件を削除し、回線の可用性だけで代替する。</li></ol><details class="quiz-answer" data-correct="C"><summary>正答・解説</summary><p><strong>正答：C</strong>。技術サービスは上位要求とアプリの動作を支えるよう設計する。</p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>回線購入だけではアーキテクチャ上の要件、依存、障害時の動作を扱っていない。</li><li><strong>不正解：</strong>再送はREQ-04/06やAPP-03/05に影響し、要求と切り離せない。</li><li><strong>正解：</strong>必要な技術能力とアプリ・要求との関係を明確にし、試験に渡せる。</li><li><strong>不正解：</strong>回線可用性は受付や同期を含む業務継続全体の代替指標ではない。</li></ol></details></div>
+<div class="quiz-question" id="TOGAF-040-Q02"><h3>第2問：ギャップ比較</h3><p>現状は単一路線でメッセージ基盤がなく、目標は二経路と断時の蓄積・再送である。ギャップ分析で最も適切な記録はどれか。</p><ol class="quiz-options" type="A"><li>回線数の不足だけを記録し、アプリケーションの同期は別件として外す。</li><li>通信・メッセージ・運用の差を要求に結び、同じ範囲で評価する</li><li>現状の設備名称を目標欄へ写し、導入候補の比較を省略する。</li><li>目標値を測る試験は実装後に決めるため、設計には記載しない。</li></ol><details class="quiz-answer" data-correct="B"><summary>正答・解説</summary><p><strong>正答：B</strong>。目標へ必要な複数要素と受入条件を同じ範囲で比較する。</p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>回線だけでは断時蓄積・再送を実現できず、関係するギャップを見落とす。</li><li><strong>正解：</strong>同じ範囲のベースラインと目標を比べ、技術・運用の差を要求へつなぐ。</li><li><strong>不正解：</strong>現状を転記するだけでは変更の必要性も候補案も示せない。</li><li><strong>不正解：</strong>後で詳しくしてもよいが、受入すべき条件を設計に結ばないと検証可能性を失う。</li></ol></details></div>
+<div class="quiz-question" id="TOGAF-040-Q03"><h3>第3問：利害と制約を満たす案</h3><p>相互運用、現地保守、業務継続を重視する関係者がいる。DEC-03のような設計判断に最も近い案はどれか。</p><ol class="quiz-options" type="A"><li>すべての拠点で同じ装置を直ちに使い、現地の交換部品や試験を省略する。</li><li>既存設備を維持し、イベント連携の要求は運用者へ委ねる。</li><li>各地域が自由な方式を選び、拠点間の仕様は定義しない。</li><li>共通の公開連携仕様と適合試験を定め、地域に適した実装を比較する。</li></ol><details class="quiz-answer" data-correct="D"><summary>正答・解説</summary><p><strong>正答：D</strong>。共通の相互運用条件を保ちながら地域の制約を評価する。DEC-03は公開仕様と地域別実装を選ぶ設計判断で、製品や投資の承認ではない。</p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>同一化を優先し、現地保守・段階受入・切戻しの懸念を無視する。</li><li><strong>不正解：</strong>現状のままでは単一路線や再送なしのギャップが残る。</li><li><strong>不正解：</strong>地域裁量は保つが、共通仕様がないため相互運用性の要求を満たせない。</li><li><strong>正解：</strong>共通の相互運用条件を保ちながら地域の制約を評価する。DEC-03は公開仕様と地域別実装を選ぶ設計判断で、製品や投資の承認ではない。</li></ol></details></div>
+<h2 id="recap">まきと支援ナビゲーターの振り返り</h2>
+<div class="dialogue"><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">一斉統一と現状維持の両方に弱点がありました。要求、地域保守、切戻し、連携仕様を比べ、Boardの権限内で共通仕様を選びました。</p></div></div><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">次はデータ、アプリ、技術、業務の設計を一つの定義として確認する。要求がどこに実現されるか、欠落や矛盾がないか追跡しよう。</p></div></div></div>
+<p>DEC-03の根拠と技術ギャップ表を引き継ぎ、第041話で4領域の設計と要求仕様を統合レビューする。</p>
+<h2 id="sources">参考資料</h2><ul class="source-list"><li>The Open Group, TOGAF Standard, 10th Edition, Fundamental Content, “Phase D: Technology Architecture” and “Gap Analysis”. 正規KLP本文は未取得、逐項確認未実施。</li><li>The Open Group, <a href="https://help.opengroup.org/hc/en-us/articles/32726995273362-Understanding-the-TOGAF-Standard">Understanding the TOGAF Standard</a>（公開概要、2026-12-19参照）。</li><li><a href="https://www.opengroup.org/library/x2202">X2202公式配布案内</a>（最新版本文未確認）。</li></ul><p class="togaf-note">本記事は非公式の独自学習教材です。TOGAFはThe Open Groupの商標です。図表・問題・ケースは架空です。</p>
+</div>

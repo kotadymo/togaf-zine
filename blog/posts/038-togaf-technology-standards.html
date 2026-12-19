@@ -1,0 +1,48 @@
+<!--
+Title: 【TOGAF】技術標準と参照アーキテクチャ｜通信装置を全部同じ製品にすべき？【038】
+Filename: 038-togaf-technology-standards.html
+Permalink: 038-togaf-technology-standards
+Description: TOGAF標準、参照モデル、エンタープライズコンティニュアムを使い、地域の自由度を保ちながら技術候補と再利用資産を選ぶ方法を解説します。
+Labels: TOGAF,エンタープライズアーキテクチャ,物語で学ぶTOGAF,技術標準
+Episode: 038
+Status: draft
+LO: 補助（F1;F4;P4;P8）
+Data: TEC-01;TEC-02;TEC-03;TEC-04;APP-03;APP-05;APP-06;PR-03;PR-04;PR-02;REQ-04;REQ-05;REQ-06;OBJ-04
+Eyecatch: pending
+Icon status: fallback
+Review status: independent review complete; local Chromium 320/600/1024 passed; X2202/KLP and Blogger theme unverified
+-->
+<div class="togaf-series-article">
+<h2 id="story">装置を統一すれば、通信も統一される？</h2>
+<p>技術サービスの図を見た実装チームは、運用を簡単にするため、全拠点で同一メーカーの通信装置とメッセージ製品を採用する案を出した。まきも最初は賛成しかけた。標準化して同じ製品を使えば、管理も連携も容易になるように思えたからだ。</p>
+<p>オルビスの運用責任者は、辺境拠点の電力や交換部品の供給事情が中枢星とは違うと説明した。現地で保守できない装置を共通にすると、故障時に長く止まる可能性がある。一方、拠点ごとに全て異なる接続方式を選べば、イベント連携やセキュリティの試験が難しくなる。チームは「仕様の標準化」と「製品の同一化」を混同していた。</p>
+<p>まきは、組織が既に利用している標準、再利用可能な参照モデル、過去に承認した設計資産を調べることにした。一般的な参照情報をそのままコピーするのではなく、連携局の原則、要求、地域制約に合う部分を選び、例外や追加条件も記録する。</p>
+<h2 id="dialogue">まきと支援ナビゲーターの会話</h2>
+<div class="dialogue"><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">同じ製品なら管理が楽だと思います。でも、地域の制約を無視した統一は、故障したときの復旧を難しくするかもしれません。</p></div></div><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">まき、共通の仕様と具体製品を分けて考えよう。相互接続の条件が合意されれば、製品が複数でも同じ情報を交換できる可能性がある。</p></div></div><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">既存の標準ライブラリと設計資産を確認し、使える部分を抽出します。地域で守る接続仕様と、現地が選べる製品の範囲を分けて提案します。</p></div></div><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">再利用資産の出所、適用範囲、前提条件も確認しよう。一般的な参考モデルが、そのまま承認済みの連携局設計になるわけではない。</p></div></div><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">採用しない条件や必要な適応も記録します。標準への適合試験と、運用要員が実際に保守できるかを両方確認したいです。</p></div></div></div>
+<h2 id="explanation">専門解説：技術標準と再利用</h2>
+<h3 id="concept-1">1. 標準と参照モデルの役割</h3>
+<p>技術標準は、用語、形式、インターフェース、プロトコル、運用上の規則など、関係者間で共通にする条件を定める。標準は相互運用性や安全性の基礎になり得るが、全ての実装選択を自動的に決めるわけではない。組織のアーキテクチャ原則や適用範囲に照らし、どの規格・バージョン・プロファイルを使うかを明らかにする。</p>
+<p>参照モデルや参照アーキテクチャは、特定領域の概念、構成要素、関係、推奨パターンを考える土台として再利用できる。一般化された資産は、考慮漏れを減らし、既知のパターンを比較する助けとなる。一方、それが自組織の状況に適合するかは別途検証する。出典、適用対象、前提、変更点を確認し、モデルを使うことで隠れる地域固有要件がないかを見る。</p>
+<p>公開仕様と同一製品の採用も区別する。例えば、配送イベントの意味と形式を拠点間で共通化しながら、通信機器やキューの実装は各地域の制約に合わせて選べる。ただし、製品固有の機能差が仕様に影響するなら適合試験やアダプタ設計が必要になる。</p>
+<h3 id="concept-2">2. Enterprise Continuumを分類の視点として使う</h3>
+<p>エンタープライズコンティニュアム（Enterprise Continuum）は、一般的な資産から組織固有のアーキテクチャやソリューションへ、資産を関連付けて分類し、再利用を考える視点である。一般に適用可能な標準、参照情報、共通パターンから、組織の方針や具体的な実装資産へと、文脈や具体性が変わる様子を捉えられる。</p>
+<p>コンティニュアムは、保管場所や導入手順そのものではない。Architecture Continuumはアーキテクチャ上の構成や解決方針、Solutions Continuumは具体的なソリューション構成を整理する視点として関連付けられる。組織内でこの考え方を使うときは、資産がどの程度一般的か、どの前提で利用できるか、どの設計やソリューションに採用されたかを追えるようにする。</p>
+<p>例えば、外部のメッセージ仕様を参照し、連携局のイベントモデルへ適応し、APP-05やTEC-02の候補設計へ対応付けることができる。どの段階の資産かを識別すれば、一般的なガイドと、承認済みの内部設計を混同しにくい。</p>
+<h3 id="concept-3">3. 選択と再利用の根拠を残す</h3>
+<p>再利用候補は、要求、原則、既存資産、実装・運用の制約に照らして評価する。確認項目には、相互運用性、セキュリティ、可用性、現地保守、移行可能性、ライセンスや費用、技能、サプライチェーンなどがある。評価尺度は案件に合わせて決める。単純な点数だけで制約違反を見落とさないよう、必須条件と比較可能な選好を分けて扱う。</p>
+<p>採用した標準には対象範囲・版・適合基準を付ける。例外が必要なら、何をなぜ例外とし、どのリスクを誰が受け入れ、いつ見直すかを明示する。例外の承認者は組織の委任権限に従う。EA担当が資料を整理したり選択肢を推奨したりしても、設計例外を承認する権限を自動的に得るわけではない。</p>
+<p>再利用は「以前使えたから今回も採用」ではない。利用実績や適合試験、前提の変更を確認し、何をそのまま使い、何を調整したかを記録する。標準と地域の自律性を両立させるには、共通化する範囲を意識して定める。</p>
+<h2 id="practice">実務例・図解</h2>
+<p>この表は、共通仕様と製品候補を分けて比較するための独自整理である。連携局のPR-03は相互運用性を承認済み原則として掲げる。具体製品の選定や調達承認を示すものではない。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="技術標準・参照情報・実装候補の関係"><table><caption>技術標準・参照情報・実装候補の関係</caption><thead><tr><th scope="col">レベル</th><th scope="col">例</th><th scope="col">確認する問い</th><th scope="col">ケースでの扱い</th></tr></thead><tbody><tr><th scope="row">共通仕様</th><td>イベント形式、IDの意味、認証条件</td><td>何を相互運用するか。</td><td>拠点間で合意・試験。</td></tr><tr><th scope="row">参照資産</th><td>メッセージ交換の参照パターン</td><td>前提や版は今回に適合するか。</td><td>適応の有無と理由を記録。</td></tr><tr><th scope="row">実装候補</th><td>TEC-02、地域側アダプタ</td><td>要求・運用・地域制約を満たすか。</td><td>選択肢として比較し、後続承認へ。</td></tr></tbody></table></div>
+<p>この分け方なら、仕様を共通に保ちながら現地で保守できる機器を選ぶ余地が残る。共通ルールを満たせない候補がある場合は、アダプタ、代替案、あるいは期限付き例外の必要性を検討し、相互運用性やリスクを明示する。</p>
+<p>再利用の記録には、資産名だけでなく発行元、版、適用範囲、前提、地域で変更した箇所、適合試験の結果を付ける。一般的な参照パターンを連携局の内部仕様へ適応し、さらに製品候補へ対応付けた後も、それぞれの承認状態を分けて検索できるようにする。過去の採用は今回の調達承認を意味しない。</p>
+<h2 id="quiz">理解度チェック</h2>
+<div class="quiz-question" id="TOGAF-038-Q01"><h3>第1問：標準と参照モデル</h3><p>参照モデルを連携局の通信設計で再利用するとき、最も適切な進め方はどれか。</p><ol class="quiz-options" type="A"><li>一般向けの参照設計を、組織内で承認済みとみなしてそのまま導入する。</li><li>前提と要求への適合・適用範囲を確認し、調整内容を記録する</li><li>参照モデルに含まれる全要素を、今回の設計範囲へ追加する。</li><li>参照情報は古い可能性があるため、再利用候補から常に除外する。</li></ol><details class="quiz-answer" data-correct="B"><summary>正答・解説</summary><p><strong>正答：B</strong>。再利用しても適合性と文脈の確認が必要だ。</p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>一般資産の存在は内部承認を意味せず、実環境の制約との適合確認が欠ける。</li><li><strong>正解：</strong>前提、対象、要求との適合を確認し、採用や調整の根拠を残せる。</li><li><strong>不正解：</strong>参照モデルの全要素が今回の目的や作業範囲に必要とは限らない。</li><li><strong>不正解：</strong>古さの確認は必要だが、妥当な再利用候補まで一律に排除する必要はない。</li></ol></details></div>
+<div class="quiz-question" id="TOGAF-038-Q02"><h3>第2問：ContinuumとRepository</h3><p>一般的なイベント交換仕様を内部の設計候補へ展開するとき、Enterprise Continuumを使う目的として最も適切なものはどれか。</p><ol class="quiz-options" type="A"><li>全ての資産を一つの物理保管庫へ移す。</li><li>設計した各拠点の製品と規格を同じカテゴリーへ固定する</li><li>一般資産を組織固有の設計・解決策へ展開する</li><li>プロジェクト計画の作業日程を自動生成する。</li></ol><details class="quiz-answer" data-correct="C"><summary>正答・解説</summary><p><strong>正答：C</strong>。資産の一般性と組織固有の具体性の関係を把握する。</p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>分類・関連付けの視点であり、単一の保管場所を指定するものではない。</li><li><strong>不正解：</strong>分類は製品を同一化する要件を意味せず、地域ごとの実装候補は別途評価する。</li><li><strong>正解：</strong>一般参照情報を組織固有の方針や実現案と結び付けて再利用を検討できる。</li><li><strong>不正解：</strong>日程生成はプロジェクト計画の機能で、資産の分類・再利用とは別である。</li></ol></details></div>
+<div class="quiz-question" id="TOGAF-038-Q03"><h3>第3問：製品選択の根拠</h3><p>オルビスでは共通イベント仕様に適合するが、現地での保守体制が異なるメッセージ製品候補がある。選択時の判断として最も適切なものはどれか。</p><ol class="quiz-options" type="A"><li>要求適合・保守・障害対応・費用を比べ、適合試験を行う</li><li>共通化を優先し、地域担当が保守できなくても同じ製品を選ぶ。</li><li>運用担当の経験を理由に、相互運用試験を行わず既存製品を選ぶ。</li><li>参照モデルの製品例を、正式な調達承認として利用する。</li></ol><details class="quiz-answer" data-correct="A"><summary>正答・解説</summary><p><strong>正答：A</strong>。標準への適合だけでなく、運用制約や権限を含めて評価する。版・前提・現地保守・適合試験を確認し、必要な例外は委任権限の承認へ回す。</p><ol class="quiz-reasons" type="A"><li><strong>正解：</strong>標準への適合だけでなく、運用制約や権限を含めて評価する。版・前提・現地保守・適合試験を確認し、必要な例外は委任権限の承認へ回す。</li><li><strong>不正解：</strong>製品統一が現地保守や継続性を損なう可能性を無視している。</li><li><strong>不正解：</strong>運用経験は有用な材料だが、共通仕様への適合を試験せずに決める根拠にはならない。</li><li><strong>不正解：</strong>参照例は判断材料であって、連携局の調達決定や権限を与えない。</li></ol></details></div>
+<h2 id="recap">まきと支援ナビゲーターの振り返り</h2>
+<div class="dialogue"><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">標準や参照資産を使うときも、前提と範囲を確認して地域の条件に合わせます。共通の仕様を守ることと製品を統一することは別でした。</p></div></div><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">次は、ここまでの設計にセキュリティとレジリエンスを横断して適用しよう。連携を止めず、情報保護も弱めない条件を探す。</p></div></div></div>
+<p>標準カタログと選択根拠を保持し、第039話でリスク、セキュリティ、復旧の各領域への反映を確認する。</p>
+<h2 id="sources">参考資料</h2><ul class="source-list"><li>The Open Group, TOGAF Standard, 10th Edition, Fundamental Content, “Enterprise Continuum” and “Architecture Repository”. 正規本文は未取得、該当箇所の逐項照合は未実施。</li><li>The Open Group, <a href="https://help.opengroup.org/hc/en-us/articles/32726995273362-Understanding-the-TOGAF-Standard">Understanding the TOGAF Standard</a>（公開概要、2026-12-19参照）。</li><li><a href="https://www.opengroup.org/library/x2202">X2202公式配布案内</a>（最新版本文未確認）。</li></ul><p class="togaf-note">本記事は非公式の独自学習教材です。TOGAFはThe Open Groupの商標です。表・設問・例は独自の架空例です。</p>
+</div>

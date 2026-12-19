@@ -1,0 +1,48 @@
+<!--
+Title: 【TOGAF】データモデルとライフサイクル｜同じ貨物を違う名前で呼ばないで！【032】
+Filename: 032-togaf-data-model.html
+Permalink: 032-togaf-data-model
+Description: 配送依頼・配送ID・イベントの意味と関係をモデル化し、概念モデルと論理モデル、データキー、管理責任とライフサイクルを解説します。
+Labels: TOGAF,エンタープライズアーキテクチャ,物語で学ぶTOGAF,データモデル
+Episode: 032
+Status: draft
+LO: 補助（F2;F7;P4;P8）
+Data: DAT-01;DAT-02;DAT-04;DAT-05;DAT-06;ST-04;ST-07;ST-08;ST-10;REQ-02;REQ-05;ART-07
+Eyecatch: pending
+Icon status: fallback
+Review status: independent review complete; local Chromium 320/600/1024 passed; X2202/KLP and Blogger theme unverified
+-->
+<div class="togaf-series-article">
+<h2 id="story">「貨物」と「配送依頼」は同じもの？</h2>
+<p>資産カタログがまとまり、まきは次の調査会で三拠点の配送画面を並べた。画面には「貨物」「配送」「依頼」という言葉が混在している。アステルでは「配送番号」は運ぶ箱を指し、ルーメンでは医療機関の依頼を指すことがある。オルビスの通信が復旧した後には、同じ配送イベントが何度も届くことも分かった。</p>
+<p>「名前を一つに統一すれば解決ですね」とまきは言った。データ責任者は、名前だけでは不十分だと説明する。依頼は必要な物資と優先度を表し、配送IDは便を識別し、イベントはその便の状態変化を記録する。どれも配送業務には関係するが、別の概念だ。更新できる人、必要な期間、機密区分も違う。</p>
+<p>会議の目的は、稼働中のデータベースの全項目をそのまま設計図へ写すことではない。まず業務用語とデータ概念の境界を合わせ、次にシステムから独立した構造・関係を検討する。詳細な保存方式は実装上必要な範囲で後続設計に渡す。まきは、情報の意味からキー、イベント、監査記録までの関係を順番に図示することにした。</p>
+<h2 id="dialogue">まきと支援ナビゲーターの会話</h2>
+<div class="dialogue"><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">三つの画面で項目名をそろえれば、連携できると思っていました。けれど「配送」が依頼を意味するのか、運ぶ便を意味するのかが違います。</p></div></div><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">まき、語彙の統一は役立つが、用語集だけではデータ間の関係は分からない。概念モデルでは、業務上の主要なものとそのつながりを示せる。</p></div></div><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">一つの配送依頼から複数の便が作られる場合もありますね。各便に一意な配送IDを割り当て、便の状態変化はイベントとして関連付けます。</p></div></div><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">そうだ。次はその構造を段階的に詳しくする。概念を共有する段階と、キーや属性の論理的な定義を置く段階、物理的な格納を決める段階は目的が異なる。</p></div></div><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">さらに、住所や配送先の情報は誰が使い、いつ削除するかも一緒に決めないと、正しいモデルでも安全に運用できませんね。</p></div></div></div>
+<h2 id="explanation">専門解説：データモデルとライフサイクル</h2>
+<h3 id="concept-1">1. 概念モデルと論理モデルを使い分ける</h3>
+<p>概念データモデルは、業務にとって重要な情報概念と関係を、実装技術から距離を置いて表す。どんな概念が存在するか、何を意味するか、互いにどう関係するかを事業担当者と確認するために使える。例えば「配送依頼」「配送便」「配送イベント」「配送先」を分けて定義し、依頼が便を持ち、便に複数のイベントが記録される関係を検討する。</p>
+<p>論理データモデルは、概念をさらに詳細化し、必要な属性、識別子、関係、制約などを技術に依存しない形で記述する。データベースのテーブルへそのまま対応させる必要はない。物理データモデルやスキーマでは、データ型、索引、保存形式など具体的な実装上の選択を扱う。どの段階まで作るかは、意思決定や後続作業に必要な詳細度で決める。</p>
+<p>粒度を段階化すると、早い段階で製品固有の構造に縛られずに業務の意味を合意できる。一方、抽象度を上げすぎて識別や品質の条件が分からなくなれば、設計の検証に使えない。モデルは作り込み量ではなく、関係者の問いに答えられるかで評価する。</p>
+<h3 id="concept-2">2. 意味を保つ識別子と関係</h3>
+<p>キーはデータを識別し、他の情報から参照するための仕組みである。技術上の番号が一意であっても、業務上何を識別しているかが不明なら、異なる意味のものを安全に関連付けられない。配送依頼と配送便が一対一か一対多か、複数拠点で同じキーを発行できるか、再送されたイベントを重複と判定する条件は何かを決める必要がある。</p>
+<p>イベントを受信した時刻と、現場で状態が起きた時刻も区別する。通信断の間に作られたイベントが復旧後に届くことがあるため、受信順だけで最新状態を判断すると事実を誤る可能性がある。発生元、発生時刻、イベント種別、対象の配送ID、重複判定用の識別子など、必要な要素は要求と運用条件から導く。ここで挙げた項目はケース設計の例で、特定標準が同じ属性を一律要求するという意味ではない。</p>
+<p>キーの方針には、中央発行、拠点別識別子を保持して対応表で結ぶ、分散生成して衝突を検知するなど複数の案がある。選択には通信条件、地域の自律性、オフライン対応、移行の負担が影響する。単に「全域一意にする」と書くだけで、いつ誰がどう発行するかまで自動的に決まるわけではない。</p>
+<h3 id="concept-3">3. データのライフサイクルと責任を追う</h3>
+<p>データのライフサイクルは、作成、利用、共有、更新、保管、アーカイブ、廃棄などの状態や活動を表す。全てのデータが同じ期間・条件で扱われるわけではない。配送依頼は受付から引当・完了・保管へ進み、配送イベントは再送される場合があり、配送先の制限情報は業務上必要な目的に限って利用される。監査証跡はアクセスや変更を記録し、定めた保持期間の後に削除する。</p>
+<p>ライフサイクルごとに、作成者、業務上の所有者、更新権限、利用目的、品質確認、保管先、削除責任を区別する。データ所有者は業務上の定義と品質に責任を持つ。システム運用者は保存・バックアップ・復旧の技術運用を担当する。セキュリティ担当者は機密性やアクセス制御を審査する。個人や役職の配置は組織により異なるが、責任を明示するという目的は変わらない。</p>
+<p>変更が一つのデータ項目だけで終わらないことにも注意する。配送IDの形式が変われば、入力アプリ、交換イベント、レポート、監査記録、移行データに影響し得る。モデル上の関係を使って依存を調べ、要求と設計の追跡可能性を保つ。</p>
+<h2 id="practice">実務例・図解</h2>
+<p>以下は共通ケースを説明する簡易概念モデルである。個数や方式は設計案を話し合うための例であり、ART-07の全要求は第041話で設計と合わせて確認される。DAT-04の配送先とDAT-06の監査証跡はrestricted分類を維持する。</p>
+<figure class="togaf-figure"><ol class="togaf-flow"><li><strong>依頼</strong>配送品と優先度を持つ業務上の要求。</li><li><strong>便</strong>一意な配送IDを持ち、対象となる依頼を運ぶ。</li><li><strong>イベント</strong>便の状態と発生時刻を記録し、再送の可能性がある。</li></ol><figcaption>関係を概念レベルで表す。イベントは配送IDで便へ関連付ける。これは業務の意味を検討するための図で、物理テーブルの確定図ではない。</figcaption></figure>
+<div class="table-scroll" tabindex="0" role="region" aria-label="データ概念とライフサイクルの確認例"><table><caption>データ概念とライフサイクルの確認例</caption><thead><tr><th scope="col">概念</th><th scope="col">管理上の問い</th><th scope="col">主な責任</th></tr></thead><tbody><tr><th scope="row">配送依頼</th><td>受付・優先度変更・完了の条件は何か。</td><td>医療配送責任者</td></tr><tr><th scope="row">配送ID</th><td>採番の一意性と参照期間をどう守るか。</td><td>データ責任者</td></tr><tr><th scope="row">配送イベント</th><td>発生時刻、再送、重複処理をどう扱うか。</td><td>輸送運用責任者</td></tr><tr><th scope="row">監査証跡</th><td>誰が閲覧し、いつまで保管するか。</td><td>セキュリティ責任者</td></tr></tbody></table></div>
+<p>配送IDは業務上の便を指し、イベント識別子は再送された個々の更新を見分けるための候補で、同じ役割ではない。受信順と発生時刻がずれる場合は、重複の削除を到着順だけで決めず、対象便・イベント意味・時刻の基準を照合する。具体的な識別子や属性は設計候補として関係者と確認し、物理テーブルの確定と混同しない。</p>
+<h2 id="quiz">理解度チェック</h2>
+<div class="quiz-question" id="TOGAF-032-Q01"><h3>第1問：モデルの抽象度</h3><p>事業担当者と配送データの主要概念・関係を確認し、まだ製品を選ばない段階で最も適したモデルはどれか。</p><ol class="quiz-options" type="A"><li>概念データモデル（業務概念と関係を表す）</li><li>物理データベーススキーマ（製品に応じた構造）</li><li>稼働環境のサーバー構成図（配置・容量）</li><li>アプリ画面の遷移図（操作と表示の流れ）</li></ol><details class="quiz-answer" data-correct="A"><summary>正答・解説</summary><p><strong>正答：A</strong>。技術に依存せず、業務の情報概念と関係を確認できる。</p><ol class="quiz-reasons" type="A"><li><strong>正解：</strong>概念モデルは主要概念と関係を業務用語で整理し、実装の選択前に意味を合意するのに向く。</li><li><strong>不正解：</strong>物理スキーマは実装上の選択を含み、今回の「製品選定前」という目的に詳細すぎる。</li><li><strong>不正解：</strong>サーバー配置は技術構成を示すもので、配送情報の概念関係を表さない。</li><li><strong>不正解：</strong>画面遷移は利用者の操作を示し、業務データの意味・関係を直接表すモデルではない。</li></ol></details></div>
+<div class="quiz-question" id="TOGAF-032-Q02"><h3>第2問：識別子の意味</h3><p>オフライン時のイベント再送で同じ配送状態が複数回届く。重複処理を検討する前提として最も重要な確認はどれか。</p><ol class="quiz-options" type="A"><li>イベントを受け取ったアプリの画面名を全拠点で同じにする。</li><li>受信した順に古いイベントを全て削除する。</li><li>イベントの意味・対象便・重複条件を定める</li><li>各地域でイベント用の別データベースを製品統一して導入する。</li></ol><details class="quiz-answer" data-correct="C"><summary>正答・解説</summary><p><strong>正答：C</strong>。意味・対象・重複条件を定義して初めて安全に処理できる。</p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>画面名は操作上の表現で、イベントの意味や対象の便を一意に示さない。</li><li><strong>不正解：</strong>到着順は発生順と異なることがあるため、古い受信イベントの一括削除は正当な履歴を失う。</li><li><strong>正解：</strong>イベント種別、発生時刻、対象の識別子や重複判定基準が必要な設計条件になる。</li><li><strong>不正解：</strong>製品統一だけではデータ意味や再送時の扱いを定義できず、地域別配置の妥当性も不明だ。</li></ol></details></div>
+<div class="quiz-question" id="TOGAF-032-Q03"><h3>第3問：ライフサイクル責任</h3><p>監査証跡にはアクセス記録が含まれ、規定期間後に削除する必要がある。設計で最も適切な対応はどれか。</p><ol class="quiz-options" type="A"><li>全利用者に読取り権限を与え、保存期限は運用開始後に決める。</li><li>業務データ責任者だけに削除を任せ、セキュリティ担当は関与させない。</li><li>監査記録を無期限保管し、容量が不足したときにまとめて整理する。</li><li>閲覧権限・保存期間・削除承認者・監査証跡の扱いを定める</li></ol><details class="quiz-answer" data-correct="D"><summary>正答・解説</summary><p><strong>正答：D</strong>。意味・対象・重複条件を定義して初めて安全に処理できる。配送IDは便、イベント識別は更新を表すなど、同じ番号で何を識別するかを確認する。</p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>全員への閲覧権限は制限情報の保護と矛盾し、期限を先送りしている。</li><li><strong>不正解：</strong>データ所有者だけではアクセス統制や監査要件を判断できず、セキュリティ責任者の関与が必要だ。</li><li><strong>不正解：</strong>無期限保管は最小限の保持と削除要件に反し、記録を安全に管理する方針でもない。</li><li><strong>正解：</strong>意味・対象・重複条件を定義して初めて安全に処理できる。配送IDは便、イベント識別は更新を表すなど、同じ番号で何を識別するかを確認する。</li></ol></details></div>
+<h2 id="recap">まきと支援ナビゲーターの振り返り</h2>
+<div class="dialogue"><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">概念、論理、物理の順に目的に合う詳細度を選び、キーやイベントの意味を決めるのですね。情報の作成から削除まで、責任者と利用条件も追います。</p></div></div><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">次は複数の拠点がどこまで情報を共有するかだ。共有性だけを上げても、機密性や品質を守れなければ信頼できる連携にはならない。</p></div></div></div>
+<p>概念関係と責任分担を保持し、第033話では分類・品質・セキュリティを使って共有条件を定める。</p>
+<h2 id="sources">参考資料</h2><ul class="source-list"><li>The Open Group, TOGAF Standard, 10th Edition, Fundamental Content, “Data Architecture” (modeling, data entities, lifecycle). 正規KLP本文は未取得のため逐項照合未実施。</li><li>The Open Group, <a href="https://help.opengroup.org/hc/en-us/articles/32726995273362-Understanding-the-TOGAF-Standard">Understanding the TOGAF Standard</a>（公開概要。2026-12-19参照）。</li><li><a href="https://www.opengroup.org/library/x2202">X2202公式配布案内</a>（シラバス最新版の直接確認は未実施）。</li></ul><p class="togaf-note">本記事は非公式の独自学習教材です。TOGAFはThe Open Groupの商標です。設問・図解・物語は架空です。</p>
+</div>

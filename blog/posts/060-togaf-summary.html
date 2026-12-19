@@ -1,0 +1,119 @@
+<!--
+Title: 【TOGAF】シリーズ総括と継続学習｜馬木まき、銀河の設計は終わりません！【060】
+Filename: 060-togaf-summary.html
+Permalink: 060-togaf-summary
+Description: シリーズの初期目標と架空の模擬実績を照合し、承認版・未決変更を区別して次のEAサイクルへつなぐ方法を総括します。
+Labels: TOGAF,エンタープライズアーキテクチャ,物語で学ぶTOGAF,TOGAF Foundation,TOGAF Practitioner
+Episode: 060
+Status: draft
+LO: 復習・補助（F1-F8;P1-P8）
+Data: CR-01;DEC-05;GAP-03;OBJ-01;OBJ-02;OBJ-03;OBJ-04;REQ-01;REQ-05;REQ-08;SITE-03;SITE-04;TA-02
+Eyecatch: pending（別工程）
+Icon status: fallback（TOGAF専用画像未確認）
+Review status: independent review complete; local Chromium 320/600/1024 passed; X2202/KLP and Blogger theme unverified
+-->
+<div class="togaf-series-article">
+<h2 id="story">初期目標と模擬成果を照合する</h2>
+<p>アステラ星域連携局で、初期三拠点の移行受け入れを仮定した最終レビューが開かれた。まきは最初の調査票と現在の目標を並べ、当初の四指標がどうなったかを照らし合わせる。今回示される数値は教材上の模擬実績であり、現実の組織で測定された結果ではない。</p><p>会議ではもう一つの資料、SITE-04から届いた新しい同意制度に関するCR-01が開かれた。既存の三拠点での成果が出たからといって、新加盟星への設計をそのまま適用できるとは限らない。まきは、成果の確認と次の変更の評価を分け、承認済み設計を保持したまま新しいサイクルへの課題を記録した。</p>
+<h2 id="dialogue">まきと支援ナビゲーターの会話</h2>
+<div class="dialogue">
+  <div class="dialogue-line dialogue-line--maki">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">目標を達成したので、設計作業は完了ですね。新加盟星も同じ設定を展開すればよさそうです。</p></div>
+  </div>
+  <div class="dialogue-line dialogue-line--ai">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">まき、今回の値は模擬実績で、範囲は初期の三拠点だ。SITE-04の同意条件や要求の影響を確認した？</p></div>
+  </div>
+  <div class="dialogue-line dialogue-line--maki">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">まだです。まず測定定義と対象期間を確認し、目標との差を示します。その後、CR-01は新サイクルで評価します。</p></div>
+  </div>
+  <div class="dialogue-line dialogue-line--ai">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">そうだね。成果の報告と、次の変更の承認は別の判断だ。</p></div>
+  </div>
+  <div class="dialogue-line dialogue-line--maki">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">既存の承認版を保ち、便益の継続確認と、未決のREQ-08を次の作業へ引き継ぎます。</p></div>
+  </div>
+</div>
+<h2 id="explanation">専門解説：便益確認と次のサイクル</h2>
+
+<h3 id="concept-1">1. 成果と便益を確かめる</h3>
+<p>アーキテクチャの仕事は図面やロードマップを作って終わるのではない。変革を通じて狙った事業価値が実現したかを確認し、運用や環境の変化に合わせて設計を維持・変更する。ADMはアーキテクチャ活動を進めるための方法であり、現場の継続的な変化を次の評価へ戻す。</p><p>便益確認では、初期状態、目標、実施後の測定結果を比較する。比較するには、母集団、単位、測定期間、算式、所有者が揃っていなければならない。例えば配送時間の中央値と平均値を混ぜたり、重複レコード率の分母を変えたりすれば、見かけの改善が生じる。指標が改善しても、それが設計変更の効果だと直ちに断定せず、他の要因やデータの確かさも検討する。</p>
+<h3 id="concept-2">2. 承認状態と変更を分ける</h3>
+<p>実績を確認したら、期待便益が継続するか、運用負荷や新たなリスクが生じていないかを見る。目標に届かなかった場合は、原因分析、移行の修正、追加施策、目標の再検討などを関係者と行う。便益オーナーや運用責任者が測定を続け、次の判断に利用できるよう管理する。測定値を報告するだけでは、便益実現の管理にはならない。</p><p>成果物を扱う際には、承認済み、草案、置換済み、提案中の状態を区別する。今回の仮定ではTA-02の受け入れ条件を満たし、要求REQ-01〜07が受け入れられ、DEC-05の期限付き例外が終了したものとして初期三拠点の模擬実績を示す。これらは最終シナリオの前提であり、現実の実施証拠ではない。REQ-08は未決の提案であり、初期範囲の承認版を遡って書き換えない。</p>
+<h3 id="concept-3">3. 次のサイクルへ引き継ぐ</h3>
+<p>変更要求が来たときは、起点・影響範囲・関係する要求・ギャップ・作業パッケージ・リスクを調べる。変化が既存のビジョンや範囲を越えるなら、変更管理を通じて新しいアーキテクチャ作業を依頼し、必要なADM反復または新サイクルを定める。小さな変更であれば、影響と権限に応じて既存のガバナンス内で扱える場合もある。変更すべてに全フェーズを最初から実施すると決めつけるのではなく、変更の範囲と統治規則に合わせる。</p><p>最後に、学びを再利用可能な形で残す。判断の根拠、測定定義、承認者、期限付き例外、移行時の注意点は、次のチームが利用できる。記録を残す目的は前の設計を永久に固定することではなく、何を前提にどの決定をしたかを理解し、変化に応じて改訂することだ。EAは一つの完成図ではなく、価値と変革をつなぐ継続的な活動として機能する。</p>
+<h2 id="practice">実務例・図解</h2>
+<p>次の表は、初期三拠点について同一の指標定義で並べたケースデータである。「模擬最終値」はTA-02の受け入れを仮定した学習用の値で、測定済みの現実の成果ではない。SITE-04はこの母集団に含めない。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="初期値・目標・模擬最終値（架空）"><table><caption>初期値・目標・模擬最終値（架空）</caption><thead><tr><th scope="col">指標</th><th scope="col">初期</th><th scope="col">目標</th><th scope="col">模擬最終</th><th scope="col">確認点</th></tr></thead><tbody>
+<tr><th scope="row">受付から発送までの中央値</th><td>12時間</td><td>6時間以下</td><td>5.5時間</td><td>緊急受付全件、同期間の中央値</td></tr>
+<tr><th scope="row">重複配送レコード率</th><td>8%</td><td>1%以下</td><td>0.8%</td><td>余剰重複レコード÷全レコード</td></tr>
+<tr><th scope="row">月次運用費</th><td>120 KC</td><td>100 KC以下</td><td>98 KC</td><td>共通範囲の直接運用費</td></tr>
+<tr><th scope="row">遠隔接続可用性</th><td>97%</td><td>99%以上</td><td>99.2%</td><td>SITE-03、計画停止を含む</td></tr>
+</tbody></table></div>
+<p>まきは測定責任者、算式、期間、対象範囲を一緒に報告書へ載せ、CR-01の評価を別の課題として登録した。新加盟星に必要な同意・データ保護・運用条件を調べるまで、導入完了とは記録しない。</p><p>報告では、各目標の達成状況と因果の確かさを分ける。模擬値5.5時間、0.8%、98 KC、99.2%はいずれも目標を満たす設定だが、単独では便益の持続や設計変更の因果を証明しない。運用担当が測定期間ごとに同じ定義で再計測し、悪化や地域差があれば原因と残余リスクを次の判断へ戻す。</p><p>次サイクルへの引継ぎでは、CR-01の起点、REQ-08の提案状態、REQ-05/06やGAP-03/05への影響候補を一覧にする。連携評議会には新しい対象範囲・作業の依頼を、Boardには委任範囲の設計変更を判断できる材料を用意する。決定前は初期三拠点の承認版を維持し、検討結果が承認された場合にだけ、版・状態・関連要求・検証条件を更新する。</p>
+<h2 id="quiz">理解度チェック（独自問題）</h2><p>各問の最も適切な選択肢を一つ選んでから、解説を開こう。</p>
+<div class="quiz-question" id="TOGAF-060-Q01">
+<h3>第1問　便益確認</h3><p>架空の模擬最終値が目標を上回ったと報告する前に、最も重要な確認はどれか。</p>
+<ol class="quiz-options" type="A">
+<li>初期値と同じ指標定義・対象・測定期間で比較でき、値の出所が明確か確認する</li>
+<li>初期・最終値の指標名だけを合わせ、母集団と測定期間は各時点の記録で比較する</li>
+<li>測定期間を最終値が良くなるように変更し、初期値はそのまま比較する</li>
+<li>目標の単位を変えて、実績を目標より良く見せる</li>
+</ol>
+<details class="quiz-answer" data-correct="A"><summary>正答・解説</summary>
+<p><strong>正答：A</strong>。指標の定義、母集団、期間、出所を揃えなければ、初期値との比較が信頼できない。</p><ol class="quiz-reasons" type="A">
+<li><strong>正解：</strong>指標の定義、母集団、期間、出所を揃えなければ、初期値との比較が信頼できない。</li>
+<li><strong>不正解：</strong>指標名が同じでも、対象や期間が異なる記録をそのまま比べると測定条件の差を見落とす。</li>
+<li><strong>不正解：</strong>期間が異なれば同じ条件での比較にならず、便益の有無を誤解させる。</li>
+<li><strong>不正解：</strong>異なる単位への変更は比較を不正確にし、実績を誤って示すことになる。</li>
+</ol></details>
+</div>
+<div class="quiz-question" id="TOGAF-060-Q02">
+<h3>第2問　承認状態と未決事項</h3><p>REQ-08は提案中で、REQ-01〜07の初期三拠点向け設計が承認済みである。記録の扱いとして適切なのはどれか。</p>
+<ol class="quiz-options" type="A">
+<li>REQ-08を承認版へ追記し、次回レビューでまとめて承認を得る前提で共有する</li>
+<li>承認済み設計の版を保持し、REQ-08を影響評価と未決状態に関連付ける</li>
+<li>承認済み版を削除し、提案だけを唯一の記録として残す</li>
+<li>新加盟星の要求なので、既存の同意条件とセキュリティ要件は除外する</li>
+</ol>
+<details class="quiz-answer" data-correct="B"><summary>正答・解説</summary>
+<p><strong>正答：B</strong>。既存の承認範囲を保ちながら、提案・影響・次の審査を追跡できる。</p><ol class="quiz-reasons" type="A">
+<li><strong>不正解：</strong>レビュー前に承認版へ追記すると、提案と承認済み範囲が混ざり、現行状態を誤って表す。</li>
+<li><strong>正解：</strong>既存の承認範囲を保ちながら、提案・影響・次の審査を追跡できる。</li>
+<li><strong>不正解：</strong>旧版を削除すると、何をどの条件で承認したか再現できない。</li>
+<li><strong>不正解：</strong>新加盟星固有の同意条件を調べる必要があり、既存のセキュリティ要件を無条件で外せない。</li>
+</ol></details>
+</div>
+<div class="quiz-question" id="TOGAF-060-Q03">
+<h3>第3問　継続的EA改善</h3><p>初期三拠点の成果レビュー後、新加盟星から別の同意制度を含む要求が届いた。次のサイクルとして最も適切なのはどれか。</p>
+<ol class="quiz-options" type="A">
+<li>既存ロードマップの対象範囲を確認し、新加盟星へ先に適用して差分を後から記録する</li>
+<li>初期三拠点の成果報告を取り消し、全履歴を未承認に戻す</li>
+<li>変更の範囲と影響を評価し、権限者の合意を得て新しい作業・反復を定める</li>
+<li>新要求が届いた時点で、アーキテクトが導入を承認する</li>
+</ol>
+<details class="quiz-answer" data-correct="C"><summary>正答・解説</summary>
+<p><strong>正答：C</strong>。変更影響を調べ、範囲と目標への影響に応じてスポンサーやBoardの判断を受け、適切な活動を計画する。</p><ol class="quiz-reasons" type="A">
+<li><strong>不正解：</strong>新しい同意条件を評価する前に同じ設計を適用するため、範囲・リスク・要求を無視する。</li>
+<li><strong>不正解：</strong>新要求は既存実績を無効化しない。履歴を戻す理由はなく、既存範囲と分けて扱う。</li>
+<li><strong>正解：</strong>変更影響を調べ、範囲と目標への影響に応じてスポンサーやBoardの判断を受け、適切な活動を計画する。</li>
+<li><strong>不正解：</strong>アーキテクトは分析・提案できるが、投資や範囲の承認権者ではない。</li>
+</ol></details>
+</div>
+<h2 id="recap">まきと支援ナビゲーターの振り返り</h2>
+<div class="dialogue">
+  <div class="dialogue-line dialogue-line--maki">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">初期三拠点の模擬値は目標を超えましたが、SITE-04の変更は別に評価します。</p></div>
+  </div>
+  <div class="dialogue-line dialogue-line--ai">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">成果を測って学びを残し、変化に応じて次の活動を組み立てる。それがEAの継続だ。</p></div>
+  </div>
+</div>
+<p><strong>次回への接続：</strong>初期三拠点の学びと未決事項は記録された。新加盟星は次のサイクルで扱う。</p>
+<h2 id="sources">参考資料</h2><ol class="source-list"><li>The Open Group, <cite>TOGAF Standard, 10th Edition</cite>, <a href="https://www.opengroup.org/togaf">公式TOGAF案内</a>（公開概要を参照。標準本文の該当箇所は未確認）。</li></ol><p class="togaf-note">本記事はTOGAF学習用の独自教材です。公式試験問題は使用していません。標準本文・KLPの該当箇所と最新版の逐項照合は別途確認が必要です。</p></div>

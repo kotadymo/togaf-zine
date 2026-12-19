@@ -42,6 +42,7 @@
 .togaf-series-article .togaf-flow { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; grid-template-columns: repeat(3,minmax(0,1fr)); }
 .togaf-series-article .togaf-flow > li { position: relative; padding: 12px; background: #fff; border: 1px solid #9db6cb; border-radius: 8px; min-width: 0; }
 .togaf-series-article .togaf-flow > li:not(:last-child)::after { content: "→"; position: absolute; top: 40%; right: -20px; color: #315d88; font-weight: 700; }
+.togaf-series-article .togaf-flow > li:nth-child(3n):not(:last-child)::after { content: none; }
 .togaf-series-article .togaf-flow strong { display: block; margin-bottom: 5px; }
 .togaf-series-article .togaf-figure figcaption { margin-top: 12px; font-size: .85em; color: #34536e; }
 .togaf-series-article .togaf-note { padding: 12px 14px; margin: 1em 0; border-left: 4px solid #527da5; background: #edf6ff; color: #183554; }
@@ -64,5 +65,6 @@
   .togaf-series-article .dialogue-line--guest .dialogue-bubble::before { right: -10px; }
   .togaf-series-article .togaf-flow { grid-template-columns: minmax(0,1fr); }
   .togaf-series-article .togaf-flow > li:not(:last-child)::after { content: "↓"; top: auto; right: 50%; bottom: -23px; }
+  .togaf-series-article .togaf-flow > li:nth-child(3n):not(:last-child)::after { content: "↓"; top: auto; right: 50%; bottom: -23px; }
   .togaf-series-article .quiz-question { padding: 10px; }
 }
