@@ -1,0 +1,7 @@
+id,name,baseline_level,target_level,owner,objectives
+CAP-01,救援受付・優先付け,2,4,ST-04,OBJ-01
+CAP-02,在庫照会・引当,2,4,ST-05,OBJ-01;OBJ-02
+CAP-03,配送調整・追跡,2,4,ST-05,OBJ-01;OBJ-03
+CAP-04,共通情報管理,1,4,ST-07,OBJ-02
+CAP-05,接続と継続運用,2,4,ST-11,OBJ-04
+CAP-06,セキュリティ・監査,2,4,ST-08,OBJ-02;OBJ-04

@@ -1,0 +1,5 @@
+id,name,services,applications,baseline,target,constraint
+TEC-01,遠隔接続,冗長接続,APP-03;APP-05,単一路線,二経路,SITE-03で可用性99%以上
+TEC-02,メッセージ基盤,永続キュー・再送,APP-03;APP-05,なし,導入,重複排除、断時蓄積
+TEC-03,認証基盤,役割認可・監査,APP-06,地域別,共通連携,機密アクセスを否認可能
+TEC-04,実行基盤,共通業務サービス稼働,APP-04;APP-05;APP-06,分散,共通管理,地域の自律性維持

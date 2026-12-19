@@ -1,0 +1,2 @@
+id,episode,reason,affected_requirements,affected_gaps,affected_packages,decision,owner,state
+CR-01,052,SITE-04新加盟・別同意制度,REQ-08;REQ-05;REQ-06,GAP-03;GAP-05,WP-02;WP-03,DEC-06:新サイクルへ。初期範囲・承認版は書換えない,ST-03,assessment_only

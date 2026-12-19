@@ -1,0 +1,7 @@
+id,name,capabilities,data,baseline,target,interfaces,owner
+APP-01,アステル受付,CAP-01;CAP-03,DAT-01;DAT-02;DAT-04,active,retired,APP-04,ST-05
+APP-02,ルーメン受付,CAP-01;CAP-03,DAT-01;DAT-02;DAT-04,active,retired,APP-04,ST-05
+APP-03,オルビス受付,CAP-01;CAP-05,DAT-01;DAT-02;DAT-04,active,adapted,APP-05,ST-05
+APP-04,共通救援調整,CAP-01;CAP-02;CAP-03,DAT-01;DAT-02;DAT-03;DAT-05,absent,active,APP-05;APP-06,ST-05
+APP-05,共通ID・イベント交換,CAP-04;CAP-03;CAP-05,DAT-02;DAT-05,absent,active,APP-04;APP-03,ST-07
+APP-06,認証認可・監査,CAP-06,DAT-06,fragmented,active,APP-04;APP-05;APP-03,ST-08

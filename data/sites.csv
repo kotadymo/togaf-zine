@@ -1,0 +1,5 @@
+id,name,role,requests_month,baseline_link_availability_pct
+SITE-01,アステル中枢星,調整拠点,400,99.8
+SITE-02,ルーメン医療星,医療拠点,350,99.5
+SITE-03,オルビス辺境星,遠隔拠点,250,97.0
+SITE-04,ノヴァ新加盟星,第052話以降の候補、初期範囲外,0,

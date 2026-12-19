@@ -1,0 +1,4 @@
+id,phase,scope,new_packages,prerequisite,exit_condition,checkpoint,status
+TA-00,Baseline,SITE-01;SITE-02;SITE-03,,,初期測定完了,004,observed_case
+TA-01,Pilot,SITE-01;SITE-02,WP-01;WP-02;WP-03,TA-00,共通ID・認可・イベント試験通過、切戻し演習,045,planned
+TA-02,Target,SITE-01;SITE-02;SITE-03,WP-04;WP-05,TA-01,全要求REQ-01〜07受入・例外終了,048,planned

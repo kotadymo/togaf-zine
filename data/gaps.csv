@@ -1,0 +1,7 @@
+id,domain,baseline,target,objects,requirements,impact
+GAP-01,B,拠点間の二重承認,優先度と責任を統一,CAP-01;CAP-03,REQ-01;REQ-07,遅延
+GAP-02,Data,ローカルIDと重複,共通ID・重複排除,DAT-02;CAP-04,REQ-02,情報品質
+GAP-03,Application,地域別受付・状態分断,共有調整とイベント交換,APP-01;APP-02;APP-03;APP-04;APP-05,REQ-03;REQ-06,費用・遅延
+GAP-04,Technology,単一経路・再送なし,二経路と蓄積再送,TEC-01;TEC-02,REQ-04;REQ-07,継続性
+GAP-05,Cross,認可と監査分散,役割認可と監査,APP-06;TEC-03;DAT-06,REQ-05,情報保護
+GAP-06,B,一斉移行案,受入ゲートと切戻し,CAP-05;CAP-03,REQ-07,サービス継続

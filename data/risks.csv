@@ -1,0 +1,6 @@
+id,event,objects,probability,impact,score,control,residual_p,residual_i,residual_score,owner,state
+RISK-01,ID重複で誤配送,GAP-02,4,4,16,重複照合・ID採番,1,4,4,ST-07,controlled
+RISK-02,通信断で受付停止,GAP-04,4,5,20,冗長回線とオフライン受付,2,3,6,ST-11,controlled
+RISK-03,機密配送先の漏えい,GAP-05,3,5,15,最小権限と監査,1,5,5,ST-08,controlled
+RISK-04,一斉移行失敗,GAP-06,3,5,15,地域別切替・切戻し試験,1,5,5,ST-10,controlled
+RISK-05,運用費削減未達,GAP-03,3,3,9,旧受付廃止と費用レビュー,2,3,6,ST-09,monitored

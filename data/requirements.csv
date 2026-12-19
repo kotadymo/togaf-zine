@@ -1,0 +1,9 @@
+id,version,source,requirement,acceptance,priority,objective,state,first_episode
+REQ-01,1,ST-04,緊急配送時間を削減,中央値<=6 h,Must,OBJ-01,approved,022
+REQ-02,1,ST-07,共通配送IDと重複抑制,重複率<=1%,Must,OBJ-02,approved,022
+REQ-03,1,ST-09,運用費を削減,月次運用費<=100 KC,Must,OBJ-03,approved,022
+REQ-04,1,ST-06,遠隔接続を改善し断時も受付可能,可用性>=99%;オフライン受付を再接続後に同期,Must,OBJ-04,approved,022
+REQ-05,1,ST-08,機密情報へのアクセス統制,役割別認可・監査記録、否認テスト全件成功,Must,OBJ-02;OBJ-04,approved,022
+REQ-06,1,ST-05,標準イベントと配送状態を共有,対象3拠点で状態イベント連携試験成功,Must,OBJ-01;OBJ-02,approved,022
+REQ-07,1,ST-01,サービスを段階移行,切戻し演習成功、各拠点の受入承認,Must,OBJ-01;OBJ-04,approved,022
+REQ-08,1,ST-06,新加盟星の別同意制度に対応,新地域だけ同意判定を追加、既存3拠点非劣化,Proposed,OBJ-02;OBJ-04,proposed,052

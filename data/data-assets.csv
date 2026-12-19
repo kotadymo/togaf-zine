@@ -1,0 +1,7 @@
+id,name,meaning,owner,classification,capabilities,lifecycle
+DAT-01,配送依頼,救援の要求と優先度,ST-04,internal,CAP-01,受付・引当・完了・保管
+DAT-02,配送ID,全域一意の輸送識別子,ST-07,internal,CAP-03;CAP-04,発行・参照・保管
+DAT-03,在庫,地域別物資と引当可能数,ST-05,internal,CAP-02,登録・更新・失効
+DAT-04,配送先,連絡先・医療拠点の機微情報,ST-04,restricted,CAP-01;CAP-03,登録・利用・削除
+DAT-05,配送イベント,状態変化と発生時刻,ST-05,internal,CAP-03,発行・再送・保管
+DAT-06,監査証跡,アクセス・変更の記録,ST-08,restricted,CAP-06,記録・保管・期限後削除

@@ -1,0 +1,6 @@
+id,name,gaps,dependencies,value_points,cost_KC,transition,owner,approval_episode,state
+WP-01,責任・共通ID定義,GAP-01;GAP-02,,5,60,TA-01,ST-07,048,approved
+WP-02,認可・監査共通基盤,GAP-05,WP-01,5,90,TA-01,ST-08,048,approved
+WP-03,イベント交換と共通受付,GAP-02;GAP-03,WP-01;WP-02,5,160,TA-01,ST-10,048,approved
+WP-04,遠隔冗長・オフライン連携,GAP-04,WP-02;WP-03,5,110,TA-02,ST-11,048,approved
+WP-05,地域展開と旧受付廃止,GAP-03;GAP-06,WP-03;WP-04,4,80,TA-02,ST-10,048,approved

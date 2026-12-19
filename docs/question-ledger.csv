@@ -1,0 +1,223 @@
+question_id,episode,format,focus,planned_lo,scoring,status
+TOGAF-001-Q01,001,regular,EA目的と便益,"F1.2, F1.3, P1.1",1/0,planned
+TOGAF-001-Q02,001,regular,TOGAFの位置付け,"F1.2, F1.3, P1.1",1/0,planned
+TOGAF-001-Q03,001,regular,分断原因と変革の優先,"F1.2, F1.3, P1.1",1/0,planned
+TOGAF-002-Q01,002,regular,enterpriseの境界,F1.1,1/0,planned
+TOGAF-002-Q02,002,regular,法的組織と対象範囲,F1.1,1/0,planned
+TOGAF-002-Q03,002,regular,外部依存の扱い,F1.1,1/0,planned
+TOGAF-003-Q01,003,regular,BDATの定義,"F1.5, P1.2",1/0,planned
+TOGAF-003-Q02,003,regular,配送IDの領域分類,"F1.5, P1.2",1/0,planned
+TOGAF-003-Q03,003,regular,四層の依存を選ぶ,"F1.5, P1.2",1/0,planned
+TOGAF-004-Q01,004,regular,現状と目標,P1.7,1/0,planned
+TOGAF-004-Q02,004,regular,候補と移行状態,P1.7,1/0,planned
+TOGAF-004-Q03,004,regular,差分と実績の違い,P1.7,1/0,planned
+TOGAF-005-Q01,005,regular,Fundamental Content,"F1.4, F5.1, P8.1",1/0,planned
+TOGAF-005-Q02,005,regular,Series GuidesとLibrary,"F1.4, F5.1, P8.1",1/0,planned
+TOGAF-005-Q03,005,regular,用途に合うガイド,"F1.4, F5.1, P8.1",1/0,planned
+TOGAF-006-Q01,006,regular,Strategic・Segment・Capability,"F1.6, F5.3, F5.5, P8.7, P8.8, P8.9, F2.1（内訳）, F2.1（内訳）, F2.1（内訳）, F2.1（内訳）",1/0,planned
+TOGAF-006-Q02,006,regular,抽象度,"F1.6, F5.3, F5.5, P8.7, P8.8, P8.9, F2.1（内訳）, F2.1（内訳）, F2.1（内訳）, F2.1（内訳）",1/0,planned
+TOGAF-006-Q03,006,regular,戦略・ポートフォリオ・案件・解決策提供の目的,"F1.6, F5.3, F5.5, P8.7, P8.8, P8.9, F2.1（内訳）, F2.1（内訳）, F2.1（内訳）, F2.1（内訳）",1/0,planned
+TOGAF-007-Q01,007,regular,Continuum,"F1.7, F1.8, P8.5",1/0,planned
+TOGAF-007-Q02,007,regular,Repository七分類,"F1.7, F1.8, P8.5",1/0,planned
+TOGAF-007-Q03,007,regular,再利用と保管先,"F1.7, F1.8, P8.5",1/0,planned
+TOGAF-008-Q01,008,regular,成果物とアーティファクト,"F1.9, F2.1, F7.2, F7.3",1/0,planned
+TOGAF-008-Q02,008,regular,ABB/SBB,"F1.9, F2.1, F7.2, F7.3",1/0,planned
+TOGAF-008-Q03,008,regular,メタモデルと指定用語・成果物の入口,"F1.9, F2.1, F7.2, F7.3",1/0,planned
+TOGAF-009-Q01,009,regular,ADM各フェーズ目的と情報流,"F3.1, F3.11, F3.25, F4.1",1/0,planned
+TOGAF-009-Q02,009,regular,支援技法,"F3.1, F3.11, F3.25, F4.1",1/0,planned
+TOGAF-009-Q03,009,regular,要求管理の横断性,"F3.1, F3.11, F3.25, F4.1",1/0,planned
+TOGAF-010-Q01,010,regular,反復・並行,"F3.2, F3.3, F5.2",1/0,planned
+TOGAF-010-Q02,010,regular,draft/approved,"F3.2, F3.3, F5.2",1/0,planned
+TOGAF-010-Q03,010,regular,再検討と版管理,"F3.2, F3.3, F5.2",1/0,planned
+TOGAF-011-Q01,011,regular,Preliminary目的・目標,"F1.10, F3.7, F3.8, P1.3",1/0,planned
+TOGAF-011-Q02,011,regular,EA能力,"F1.10, F3.7, F3.8, P1.3",1/0,planned
+TOGAF-011-Q03,011,regular,役割と成熟,"F1.10, F3.7, F3.8, P1.3",1/0,planned
+TOGAF-012-Q01,012,regular,原則の目的,"F4.2, F4.3, F4.4, F7.3（内訳）",1/0,planned
+TOGAF-012-Q02,012,regular,四要素,"F4.2, F4.3, F4.4, F7.3（内訳）",1/0,planned
+TOGAF-012-Q03,012,regular,良い原則の品質,"F4.2, F4.3, F4.4, F7.3（内訳）",1/0,planned
+TOGAF-013-Q01,013,regular,ガバナンスの目的・便益,"F3.4, F6.1, F6.2, F6.3, P1.4",1/0,planned
+TOGAF-013-Q02,013,regular,Board,"F3.4, F6.1, F6.2, F6.3, P1.4",1/0,planned
+TOGAF-013-Q03,013,regular,設計者と投資決裁,"F3.4, F6.1, F6.2, F6.3, P1.4",1/0,planned
+TOGAF-014-Q01,014,regular,ADMスコープ,"F3.5, F4.7, F5.4",1/0,planned
+TOGAF-014-Q02,014,regular,partition,"F3.5, F4.7, F5.4",1/0,planned
+TOGAF-014-Q03,014,regular,相互運用性,"F3.5, F4.7, F5.4",1/0,planned
+TOGAF-015-Q01,015,regular,Request for Architecture Work,F7.3（内訳）,1/0,planned
+TOGAF-015-Q02,015,regular,準備とAの違い,F7.3（内訳）,1/0,planned
+TOGAF-015-Q03,015,regular,スポンサー確認,F7.3（内訳）,1/0,planned
+TOGAF-016-Q01,016,regular,関係者特定,"F7.1, P2.1, F2.1（内訳）",1/0,planned
+TOGAF-016-Q02,016,regular,関心事と権限,"F7.1, P2.1, F2.1（内訳）",1/0,planned
+TOGAF-016-Q03,016,regular,関与・伝達選択,"F7.1, P2.1, F2.1（内訳）",1/0,planned
+TOGAF-017-Q01,017,regular,view/viewpoint区別,"F7.1, P2.2",1/0,planned
+TOGAF-017-Q02,017,regular,関心事との対応,"F7.1, P2.2",1/0,planned
+TOGAF-017-Q03,017,regular,適切なビュー選択,"F7.1, P2.2",1/0,planned
+TOGAF-018-Q01,018,regular,シナリオ目的,"F4.5, P8.2",1/0,planned
+TOGAF-018-Q02,018,regular,業務環境と人,"F4.5, P8.2",1/0,planned
+TOGAF-018-Q03,018,regular,測定可能な成功条件,"F4.5, P8.2",1/0,planned
+TOGAF-019-Q01,019,regular,Aの目的・目標,"F3.9, F3.10, P3.1, P3.2, F7.3（内訳）",1/0,planned
+TOGAF-019-Q02,019,regular,入力と反復,"F3.9, F3.10, P3.1, P3.2, F7.3（内訳）",1/0,planned
+TOGAF-019-Q03,019,regular,ドライバーと制約からVision,"F3.9, F3.10, P3.1, P3.2, F7.3（内訳）",1/0,planned
+TOGAF-020-Q01,020,regular,能力評価と準備度,"F1.11, F4.8, F4.9, P1.10, P3.3, P8.19, F7.3（内訳）",1/0,planned
+TOGAF-020-Q02,020,regular,リスクの目的,"F1.11, F4.8, F4.9, P1.10, P3.3, P8.19, F7.3（内訳）",1/0,planned
+TOGAF-020-Q03,020,regular,残余リスクと安全範囲,"F1.11, F4.8, F4.9, P1.10, P3.3, P8.19, F7.3（内訳）",1/0,planned
+TOGAF-021-Q01,021,regular,作業合意書,"P3.4, F7.3（内訳）, F7.3（内訳）",1/0,planned
+TOGAF-021-Q02,021,regular,コミュニケーション計画,"P3.4, F7.3（内訳）, F7.3（内訳）",1/0,planned
+TOGAF-021-Q03,021,regular,A成果と承認,"P3.4, F7.3（内訳）, F7.3（内訳）",1/0,planned
+TOGAF-022-Q01,022,regular,要求管理目的と手順,"F3.6, F3.23, F3.24, P2.3, P2.4, P7.1, P7.2, F2.1（内訳）, F7.3（内訳）",1/0,planned
+TOGAF-022-Q02,022,regular,要求仕様と影響評価,"F3.6, F3.23, F3.24, P2.3, P2.4, P7.1, P7.2, F2.1（内訳）, F7.3（内訳）",1/0,planned
+TOGAF-022-Q03,022,regular,利害のトレードオフ,"F3.6, F3.23, F3.24, P2.3, P2.4, P7.1, P7.2, F2.1（内訳）, F7.3（内訳）",1/0,planned
+TOGAF-023-Q01,023,regular,Bの目的・入力,"F3.12, P4.1, P4.3, P4.4, F2.1（内訳）, F7.3（内訳）",1/0,planned
+TOGAF-023-Q02,023,regular,事業原則・目標・推進要因,"F3.12, P4.1, P4.3, P4.4, F2.1（内訳）, F7.3（内訳）",1/0,planned
+TOGAF-023-Q03,023,regular,設計手順,"F3.12, P4.1, P4.3, P4.4, F2.1（内訳）, F7.3（内訳）",1/0,planned
+TOGAF-024-Q01,024,regular,ビジネスモデル,F2.1（内訳）,1/0,planned
+TOGAF-024-Q02,024,regular,受益者と資源,F2.1（内訳）,1/0,planned
+TOGAF-024-Q03,024,regular,価値とコストの関係,F2.1（内訳）,1/0,planned
+TOGAF-025-Q01,025,regular,capabilityの定義,"P8.11, F2.1（内訳）",1/0,planned
+TOGAF-025-Q02,025,regular,現状と目標能力,"P8.11, F2.1（内訳）",1/0,planned
+TOGAF-025-Q03,025,regular,能力マップの判断,"P8.11, F2.1（内訳）",1/0,planned
+TOGAF-026-Q01,026,regular,value streamと業務工程,P8.11,1/0,planned
+TOGAF-026-Q02,026,regular,段階と受益,P8.11,1/0,planned
+TOGAF-026-Q03,026,regular,段階と能力対応,P8.11,1/0,planned
+TOGAF-027-Q01,027,regular,組織マップ,"P8.11, F2.1（内訳）",1/0,planned
+TOGAF-027-Q02,027,regular,roleと組織,"P8.11, F2.1（内訳）",1/0,planned
+TOGAF-027-Q03,027,regular,能力責任の整合,"P8.11, F2.1（内訳）",1/0,planned
+TOGAF-028-Q01,028,regular,情報概念,P8.11,1/0,planned
+TOGAF-028-Q02,028,regular,保有者と意味,P8.11,1/0,planned
+TOGAF-028-Q03,028,regular,能力との対応,P8.11,1/0,planned
+TOGAF-029-Q01,029,regular,ギャップの目的,"F1.12, F4.6, P4.4, P8.11, P8.12, F2.1（内訳）",1/0,planned
+TOGAF-029-Q02,029,regular,比較手順,"F1.12, F4.6, P4.4, P8.11, P8.12, F2.1（内訳）",1/0,planned
+TOGAF-029-Q03,029,regular,要求・影響の関係,"F1.12, F4.6, P4.4, P8.11, P8.12, F2.1（内訳）",1/0,planned
+TOGAF-030-Q01,030,regular,Bの適用とレビュー,P4.4,1/0,planned
+TOGAF-030-Q02,030,regular,要求トレース,P4.4,1/0,planned
+TOGAF-030-Q03,030,regular,候補ロードマップと草案,P4.4,1/0,planned
+TOGAF-031-Q01,031,regular,Dataの目的・入力,"F3.13, P4.5, F2.1（内訳）",1/0,planned
+TOGAF-031-Q02,031,regular,資産と所有者,"F3.13, P4.5, F2.1（内訳）",1/0,planned
+TOGAF-031-Q03,031,regular,現状目標の比較,"F3.13, P4.5, F2.1（内訳）",1/0,planned
+TOGAF-032-Q01,032,regular,概念・論理モデル,"復習・補助（F2,F7,P4,P8）",1/0,planned
+TOGAF-032-Q02,032,regular,意味とキー,"復習・補助（F2,F7,P4,P8）",1/0,planned
+TOGAF-032-Q03,032,regular,ライフサイクル責任,"復習・補助（F2,F7,P4,P8）",1/0,planned
+TOGAF-033-Q01,033,regular,分類と共有条件,"復習・補助（F4,P4）",1/0,planned
+TOGAF-033-Q02,033,regular,品質指標,"復習・補助（F4,P4）",1/0,planned
+TOGAF-033-Q03,033,regular,認可・監査の判断,"復習・補助（F4,P4）",1/0,planned
+TOGAF-034-Q01,034,regular,Applicationの目的と入力,"F3.13, P4.5, F2.1（内訳）",1/0,planned
+TOGAF-034-Q02,034,regular,アプリと能力,"F3.13, P4.5, F2.1（内訳）",1/0,planned
+TOGAF-034-Q03,034,regular,整理候補,"F3.13, P4.5, F2.1（内訳）",1/0,planned
+TOGAF-035-Q01,035,regular,ABB/SBB,"F7.2, P8.10",1/0,planned
+TOGAF-035-Q02,035,regular,ABBの特徴,"F7.2, P8.10",1/0,planned
+TOGAF-035-Q03,035,regular,公開仕様と依存,"F7.2, P8.10",1/0,planned
+TOGAF-036-Q01,036,regular,C適用,P4.6,1/0,planned
+TOGAF-036-Q02,036,regular,データ×アプリ整合,P4.6,1/0,planned
+TOGAF-036-Q03,036,regular,成果物と候補ギャップ,P4.6,1/0,planned
+TOGAF-037-Q01,037,regular,Technologyの目的と入力,"F3.14, P4.7, F2.1（内訳）",1/0,planned
+TOGAF-037-Q02,037,regular,現状・目標,"F3.14, P4.7, F2.1（内訳）",1/0,planned
+TOGAF-037-Q03,037,regular,技術サービスと制約,"F3.14, P4.7, F2.1（内訳）",1/0,planned
+TOGAF-038-Q01,038,regular,参照モデル・標準,"復習・補助（F1,F4,P4,P8）",1/0,planned
+TOGAF-038-Q02,038,regular,Continuumとの関係,"復習・補助（F1,F4,P4,P8）",1/0,planned
+TOGAF-038-Q03,038,regular,選択根拠,"復習・補助（F1,F4,P4,P8）",1/0,planned
+TOGAF-039-Q01,039,regular,企業セキュリティ,"P1.8, P1.9, P3.3, P4.2, P8.19",1/0,planned
+TOGAF-039-Q02,039,regular,A/B/C/D横断,"P1.8, P1.9, P3.3, P4.2, P8.19",1/0,planned
+TOGAF-039-Q03,039,regular,リスク評価と復旧案,"P1.8, P1.9, P3.3, P4.2, P8.19",1/0,planned
+TOGAF-040-Q01,040,regular,D適用,"P2.4, P4.8",1/0,planned
+TOGAF-040-Q02,040,regular,ギャップ比較,"P2.4, P4.8",1/0,planned
+TOGAF-040-Q03,040,regular,利害と制約を満たす案,"P2.4, P4.8",1/0,planned
+TOGAF-041-Q01,041,regular,B/C/D成果,"F3.11, F3.25, F7.3, P4.9",1/0,planned
+TOGAF-041-Q02,041,regular,ADDとARSの関係,"F3.11, F3.25, F7.3, P4.9",1/0,planned
+TOGAF-041-Q03,041,regular,候補ロードマップと情報流,"F3.11, F3.25, F7.3, P4.9",1/0,planned
+TOGAF-042-Q01,042,regular,Eの目的,"F3.15, F3.16, P5.1, P5.2, P5.15, P8.19",1/0,planned
+TOGAF-042-Q02,042,regular,戦略,"F3.15, F3.16, P5.1, P5.2, P5.15, P8.19",1/0,planned
+TOGAF-042-Q03,042,regular,実現可能性・EFGのリスク,"F3.15, F3.16, P5.1, P5.2, P5.15, P8.19",1/0,planned
+TOGAF-043-Q01,043,regular,Implementation Factor Catalog,"P8.4, P8.14",1/0,planned
+TOGAF-043-Q02,043,regular,統合差分・解決策・依存,"P8.4, P8.14",1/0,planned
+TOGAF-043-Q03,043,regular,Definition Increments表,"P8.4, P8.14",1/0,planned
+TOGAF-044-Q01,044,regular,三実装方式,"P5.3, P5.4, F2.1（内訳）",1/0,planned
+TOGAF-044-Q02,044,regular,ワークパッケージのグループ化,"P5.3, P5.4, F2.1（内訳）",1/0,planned
+TOGAF-044-Q03,044,regular,依存と成果,"P5.3, P5.4, F2.1（内訳）",1/0,planned
+TOGAF-045-Q01,045,regular,Transitionの意味,"P5.5, F2.1（内訳）",1/0,planned
+TOGAF-045-Q02,045,regular,状態作成,"P5.5, F2.1（内訳）",1/0,planned
+TOGAF-045-Q03,045,regular,出口条件,"P5.5, F2.1（内訳）",1/0,planned
+TOGAF-046-Q01,046,regular,Fの目的,"F3.17, F3.18, P5.7, P5.8",1/0,planned
+TOGAF-046-Q02,046,regular,価値付与,"F3.17, F3.18, P5.7, P5.8",1/0,planned
+TOGAF-046-Q03,046,regular,費用と依存を考慮した順序,"F3.17, F3.18, P5.7, P5.8",1/0,planned
+TOGAF-047-Q01,047,regular,Roadmap内容,"P5.9, F7.3（内訳）",1/0,planned
+TOGAF-047-Q02,047,regular,移行状態,"P5.9, F7.3（内訳）",1/0,planned
+TOGAF-047-Q03,047,regular,Fで確認する項目,"P5.9, F7.3（内訳）",1/0,planned
+TOGAF-048-Q01,048,regular,実装移行計画,"P5.1, P5.6, P5.10, F7.3（内訳）",1/0,planned
+TOGAF-048-Q02,048,regular,組織影響調整,"P5.1, P5.6, P5.10, F7.3（内訳）",1/0,planned
+TOGAF-048-Q03,048,regular,F成果・ガバナンス,"P5.1, P5.6, P5.10, F7.3（内訳）",1/0,planned
+TOGAF-049-Q01,049,regular,Gの目的・入力,"F3.19, F3.20, P5.1, P5.11, P5.12, F7.3（内訳）",1/0,planned
+TOGAF-049-Q02,049,regular,実施と監督,"F3.19, F3.20, P5.1, P5.11, P5.12, F7.3（内訳）",1/0,planned
+TOGAF-049-Q03,049,regular,統制とリスク,"F3.19, F3.20, P5.1, P5.11, P5.12, F7.3（内訳）",1/0,planned
+TOGAF-050-Q01,050,regular,契約目的,"F6.4, P5.14, F7.3（内訳）",1/0,planned
+TOGAF-050-Q02,050,regular,当事者と責任,"F6.4, P5.14, F7.3（内訳）",1/0,planned
+TOGAF-050-Q03,050,regular,基準・変更方法,"F6.4, P5.14, F7.3（内訳）",1/0,planned
+TOGAF-051-Q01,051,regular,適合レベル,"F6.5, P1.5, P5.13, P8.3, F7.3（内訳）",1/0,planned
+TOGAF-051-Q02,051,regular,評価手順,"F6.5, P1.5, P5.13, P8.3, F7.3（内訳）",1/0,planned
+TOGAF-051-Q03,051,regular,例外判断・G成果,"F6.5, P1.5, P5.13, P8.3, F7.3（内訳）",1/0,planned
+TOGAF-052-Q01,052,regular,Hの目的と契機,"F3.21, F3.22, P6.1, P6.2, F7.3（内訳）",1/0,planned
+TOGAF-052-Q02,052,regular,関係者関与,"F3.21, F3.22, P6.1, P6.2, F7.3（内訳）",1/0,planned
+TOGAF-052-Q03,052,regular,変更要求分類,"F3.21, F3.22, P6.1, P6.2, F7.3（内訳）",1/0,planned
+TOGAF-053-Q01,053,regular,影響評価,"P6.3, P7.3, F7.3（内訳）",1/0,planned
+TOGAF-053-Q02,053,regular,要求管理の成果,"P6.3, P7.3, F7.3（内訳）",1/0,planned
+TOGAF-053-Q03,053,regular,新ADMサイクル判断,"P6.3, P7.3, F7.3（内訳）",1/0,planned
+TOGAF-054-Q01,054,regular,反復の目的と粒度,"F3.26, F5.6, P1.6, P1.11, P8.13",1/0,planned
+TOGAF-054-Q02,054,regular,組織整合,"F3.26, F5.6, P1.6, P1.11, P8.13",1/0,planned
+TOGAF-054-Q03,054,regular,DPBoK四文脈,"F3.26, F5.6, P1.6, P1.11, P8.13",1/0,planned
+TOGAF-055-Q01,055,regular,ACFとメタモデル,"F1.9, P8.6, P8.15, P8.16, P8.17, P8.18",1/0,planned
+TOGAF-055-Q02,055,regular,作成時期・分類,"F1.9, P8.6, P8.15, P8.16, P8.17, P8.18",1/0,planned
+TOGAF-055-Q03,055,regular,リポジトリ保守,"F1.9, P8.6, P8.15, P8.16, P8.17, P8.18",1/0,planned
+TOGAF-056-Q01,056,regular,価値と制約,"復習・補助（F1-F8,P1-P8）",1/0,planned
+TOGAF-056-Q02,056,regular,依存・リスク,"復習・補助（F1-F8,P1-P8）",1/0,planned
+TOGAF-056-Q03,056,regular,ガバナンス判断,"復習・補助（F1-F8,P1-P8）",1/0,planned
+TOGAF-057-Q01,057,regular,認定レベル,F8.1,1/0,planned
+TOGAF-057-Q02,057,regular,試験形式と倫理,F8.1,1/0,planned
+TOGAF-057-Q03,057,regular,学習経路・参照資料,F8.1,1/0,planned
+TOGAF-058-Q01,058,foundation,基礎概念,"F1,F2",1/0,planned
+TOGAF-058-Q02,058,foundation,基礎概念,"F1,F2",1/0,planned
+TOGAF-058-Q03,058,foundation,基礎概念,"F1,F2",1/0,planned
+TOGAF-058-Q04,058,foundation,基礎概念,"F1,F2",1/0,planned
+TOGAF-058-Q05,058,foundation,基礎概念,"F1,F2",1/0,planned
+TOGAF-058-Q06,058,foundation,基礎概念,"F1,F2",1/0,planned
+TOGAF-058-Q07,058,foundation,基礎概念,"F1,F2",1/0,planned
+TOGAF-058-Q08,058,foundation,基礎概念,"F1,F2",1/0,planned
+TOGAF-058-Q09,058,foundation,ADM概要,F3,1/0,planned
+TOGAF-058-Q10,058,foundation,ADM概要,F3,1/0,planned
+TOGAF-058-Q11,058,foundation,ADM概要,F3,1/0,planned
+TOGAF-058-Q12,058,foundation,ADM概要,F3,1/0,planned
+TOGAF-058-Q13,058,foundation,ADM概要,F3,1/0,planned
+TOGAF-058-Q14,058,foundation,ADM概要,F3,1/0,planned
+TOGAF-058-Q15,058,foundation,ADM概要,F3,1/0,planned
+TOGAF-058-Q16,058,foundation,ADM概要,F3,1/0,planned
+TOGAF-058-Q17,058,foundation,ADM概要,F3,1/0,planned
+TOGAF-058-Q18,058,foundation,ADM概要,F3,1/0,planned
+TOGAF-058-Q19,058,foundation,ADM概要,F3,1/0,planned
+TOGAF-058-Q20,058,foundation,ADM概要,F3,1/0,planned
+TOGAF-058-Q21,058,foundation,ADM概要,F3,1/0,planned
+TOGAF-058-Q22,058,foundation,ADM概要,F3,1/0,planned
+TOGAF-058-Q23,058,foundation,ADM技法,F4,1/0,planned
+TOGAF-058-Q24,058,foundation,ADM技法,F4,1/0,planned
+TOGAF-058-Q25,058,foundation,ADM技法,F4,1/0,planned
+TOGAF-058-Q26,058,foundation,ADM技法,F4,1/0,planned
+TOGAF-058-Q27,058,foundation,ADM技法,F4,1/0,planned
+TOGAF-058-Q28,058,foundation,ADM技法,F4,1/0,planned
+TOGAF-058-Q29,058,foundation,ADM適用,F5,1/0,planned
+TOGAF-058-Q30,058,foundation,ADM適用,F5,1/0,planned
+TOGAF-058-Q31,058,foundation,ADM適用,F5,1/0,planned
+TOGAF-058-Q32,058,foundation,ADM適用,F5,1/0,planned
+TOGAF-058-Q33,058,foundation,ガバナンス,F6,1/0,planned
+TOGAF-058-Q34,058,foundation,ガバナンス,F6,1/0,planned
+TOGAF-058-Q35,058,foundation,ガバナンス,F6,1/0,planned
+TOGAF-058-Q36,058,foundation,アーキテクチャ内容,F7,1/0,planned
+TOGAF-058-Q37,058,foundation,アーキテクチャ内容,F7,1/0,planned
+TOGAF-058-Q38,058,foundation,アーキテクチャ内容,F7,1/0,planned
+TOGAF-058-Q39,058,foundation,アーキテクチャ内容,F7,1/0,planned
+TOGAF-058-Q40,058,foundation,アーキテクチャ内容,F7,1/0,planned
+TOGAF-059-Q01,059,practitioner,EAの文脈,P1,5/3/1/0,planned
+TOGAF-059-Q02,059,practitioner,関係者・トレードオフ,P2,5/3/1/0,planned
+TOGAF-059-Q03,059,practitioner,Vision,P3,5/3/1/0,planned
+TOGAF-059-Q04,059,practitioner,B/C/D,P4,5/3/1/0,planned
+TOGAF-059-Q05,059,practitioner,E/F/G,P5,5/3/1/0,planned
+TOGAF-059-Q06,059,practitioner,H,P6,5/3/1/0,planned
+TOGAF-059-Q07,059,practitioner,要求管理,P7,5/3/1/0,planned
+TOGAF-059-Q08,059,practitioner,支援技法,P8,5/3/1/0,planned
+TOGAF-060-Q01,060,regular,便益確認,"復習・補助（F1-F8,P1-P8）",1/0,planned
+TOGAF-060-Q02,060,regular,承認状態と未決事項,"復習・補助（F1-F8,P1-P8）",1/0,planned
+TOGAF-060-Q03,060,regular,継続的EA改善,"復習・補助（F1-F8,P1-P8）",1/0,planned

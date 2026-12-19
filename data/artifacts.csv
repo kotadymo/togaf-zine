@@ -1,0 +1,17 @@
+id,type,phase,version,owner,approver,draft_episode,approval_episode,related
+ART-01,Architecture Principles,Preliminary,1,ST-03,ST-02,012,012,PR-01;PR-02;PR-03;PR-04;PR-05
+ART-02,Request for Architecture Work,Preliminary,1,ST-01,ST-01,015,015,OBJ-01;OBJ-02;OBJ-03;OBJ-04
+ART-03,Architecture Vision,A,1,ST-03,ST-01,019,021,OBJ-01;OBJ-02;OBJ-03;OBJ-04
+ART-04,Capability Assessment,A,1,ST-03,ST-01,020,021,CAP-01;CAP-02;CAP-03;CAP-04;CAP-05;CAP-06
+ART-05,Statement of Architecture Work,A,1,ST-03,ST-01,021,021,ART-03
+ART-06,Communications Plan,A,1,ST-03,ST-01,021,021,ST-01;ST-04;ST-06
+ART-07,Architecture Requirements Specification,All,1,ST-03,ST-02,022,041,REQ-01;REQ-02;REQ-03;REQ-04;REQ-05;REQ-06;REQ-07
+ART-08,Business Principles Goals Drivers,B,1,ST-03,ST-01,023,030,OBJ-01;OBJ-03
+ART-09,Architecture Definition Document,B/C/D,1,ST-03,ST-02,030,041,ART-07;GAP-01;GAP-02;GAP-03;GAP-04;GAP-05;GAP-06
+ART-10,Architecture Roadmap,B/C/D/E/F,1,ST-03,ST-02,030,048,TA-01;TA-02
+ART-11,Implementation and Migration Plan,F,1,ST-03,ST-01,048,048,WP-01;WP-02;WP-03;WP-04;WP-05
+ART-12,Implementation Governance Model,F/G,1,ST-03,ST-02,048,049,ART-11
+ART-13,Architecture Contract,G,1,ST-10,ST-02,050,050,ART-07;ART-12
+ART-14,Compliance Assessment,G,1,ST-03,ST-02,051,051,DEC-05;ART-13
+ART-15,Change Request,H,1,ST-06,ST-01,052,,CR-01
+ART-16,Requirements Impact Assessment,All,1,ST-03,ST-02,053,053,CR-01;REQ-08
