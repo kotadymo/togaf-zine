@@ -7,14 +7,17 @@ Labels: TOGAF,エンタープライズアーキテクチャ,物語で学ぶTOGAF
 Episode: 056
 Status: draft
 LO: 復習・補助（F1-F8;P1-P8）
-Data: CR-01;DEC-04;OBJ-01;OBJ-03;ST-01;ST-02;TA-01;WP-01;WP-02;WP-03;WP-04;WP-05
+LO evidence: integrated value/cost comparison=#concept-1/#practice; dependencies-and-risk=#concept-2/#TOGAF-056-Q02; authority and decisions=#concept-3/#TOGAF-056-Q03
+Data: CR-01;DEC-04;OBJ-01;OBJ-03;REQ-01;ST-01;ST-02;ST-09;TA-01;WP-01;WP-02;WP-03;WP-04;WP-05
 Eyecatch: pending（別工程）
 Icon status: fallback（TOGAF専用画像未確認）
-Review status: independent review complete; local Chromium 320/600/1024 passed; X2202/KLP and Blogger theme unverified
+Review status: 第2稿本文・設問の独立再校閲済み。品質評価表参照。X2202/KLP正規本文・実Bloggerテーマ未確認。
 -->
 <div class="togaf-series-article">
 <h2 id="story">450 KCの仮定をどう評価するか</h2>
-<p>移行計画の承認を終えた連携局に、厳しい財務見通しが届いた。翌期の移行費用を450 KC以内に抑える前提で案を作ってほしいという依頼だ。これは評議会が承認した500 KCの予算を変更する決定ではなく、影響を比較するための仮想条件である。</p><p>まきは、目に見える費用が大きいWP-03を後回しにすればよいと考えた。しかしWP-03は共通受付とイベント交換を担い、WP-04の遠隔冗長・オフライン連携やWP-05の地域展開にもつながる。依存を無視した削減は、遠隔地の継続性や移行可能性を損なうかもしれない。さらに、連携評議会が決める投資枠と、Architecture Boardが審査する設計整合は別の権限だった。</p>
+<p>移行計画の承認を終えた連携局に、厳しい財務見通しが届いた。翌期の移行費用を450 KC以内に抑える前提で案を作ってほしいという依頼だ。これは評議会が承認した500 KCの予算を変更する決定ではなく、影響を比較するための仮想条件である。</p><p>まきは、目に見える費用が大きいWP-03を後回しにすればよいと考えた。しかしWP-03は共通受付とイベント交換を担い、WP-04の遠隔冗長・オフライン連携やWP-05の地域展開にもつながる。依存を無視した削減は、遠隔地の継続性や移行可能性を損なうかもしれない。さらに、連携評議会が決める投資枠と、Architecture Boardが審査する設計整合は別の権限だった。</p><p>財務担当が求めたのは上限への適合だが、現場運用者はオフライン時も受付を続ける条件を譲れない。資料には、WP-03の延期で実際にいくら減額できるか、WP-01/02の作業再調整や二重運用に追加費用が出るかの根拠がまだない。数字を埋めるために削減額を捏造せず、既知の依存、未算定の費用、守る要求を並べて比較することが先決だった。</p>
+<p>工程上の前提を変える案も、遅延期間、再配置、二重運用、切戻し、目標への影響を含む比較でなければ実行可能とは言えない。現時点で未知の費用は調査事項として残し、承認済みの500 KC計画を更新する材料とは区別する。</p>
+<p>連携評議会は目標を守る比較案を求め、Boardは依存を崩す場合の設計例外と根拠を確認したい。両者に同じ結論だけを送るのではなく、判断材料を分けて示す必要がある。</p>
 <h2 id="dialogue">まきと支援ナビゲーターの会話</h2>
 <div class="dialogue">
   <div class="dialogue-line dialogue-line--maki">
@@ -35,8 +38,19 @@ Review status: independent review complete; local Chromium 320/600/1024 passed; 
   </div>
   <div class="dialogue-line dialogue-line--maki">
     <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span>
-    <div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">では比較メモを作って評議会に範囲・費用の再判断を依頼します。Boardには設計の影響と例外条件を示します。</p></div>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">WP-03を削る場合の削減額も、WP-04/05への影響もまだ分かりません。見積りと運用側の受入条件を集めてから比較します。</p></div>
   </div>
+  <div class="dialogue-line dialogue-line--ai">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">そうだね。既知の依存と未確認の費用を分け、評価結果は範囲・投資を決める評議会へ渡そう。</p></div>
+  </div>
+  <div class="dialogue-line dialogue-line--maki">
+    <span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span>
+    <div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">では比較メモを作って評議会に範囲・費用の再判断を依頼します。Boardには設計の影響と例外条件を示します。未算定の金額は空欄と担当者を記し、承認値を変えずに再判断を依頼します。</p></div>
+  </div>
+
+  <div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">よいね。コストと設計上の影響を分ければ、各機関が自分の権限で判断できる。</p></div></div>
+  <div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">その判断を受けるまでは500 KCの承認計画と、450 KCの仮定を別々に記録します。</p></div></div>
 </div>
 <h2 id="explanation">専門解説：価値・制約・権限を統合する</h2>
 
@@ -46,19 +60,17 @@ Review status: independent review complete; local Chromium 320/600/1024 passed; 
 <p>依存関係は「どの作業を先に行わなければ別作業が成り立たないか」を表す。作業パッケージのコストだけでなく、前提、出力、移行状態、後続作業を追う。前提を外した案は見かけ上の節約になっても、切替え失敗や二重運用の長期化を招く場合がある。リスクは原因・事象・影響、統制策、責任者と残余リスクを分けて記述する。統制策の存在だけでリスクが消えるとは扱わない。</p><p>制約が変わったときは、当初の目標を黙って削るのではなく、代替案を比較する。例えば段階導入の順を変える、対象範囲を狭める、追加資源を求める、延期する、といった選択肢ごとに便益、リスク、依存、契約、運用への影響を示す。各案に「維持する要求」「満たせない要求」「新しい仮定」を明記すれば、意思決定者が何を選ぶか理解しやすい。</p>
 <h3 id="concept-3">3. 権限に沿って決定する</h3>
 <p>TOGAFのADMは判断を支援する枠組みであり、すべての課題を一つの委員会に集める指示ではない。対象と権限に応じて判断を分ける。連携局では、投資・範囲と予算は連携評議会、委任範囲での設計整合や例外審査はArchitecture Boardが担う。担当者は技術・運用上の評価を行い、スポンサーの意思決定を補助する。AIは比較や計算を手伝えても、承認者にはならない。</p><p>演習の仮想予算を扱う際は、実績・承認済み計画・シナリオ仮定を明確に分ける。「もし450 KCなら」といった感度分析は案の弱点を探す手段であって、実際の予算を450 KCに変更した記録ではない。結果を合意済み計画へ反映するのは、権限者が判断し、関連成果物と要求を更新した後である。</p>
+<p>比較メモでは、結論だけを書かず、各案がどの要求を満たし、どの前提を動かし、何が未算定なのかを並べる。費用値の確度、依存する作業、受入条件、残るリスクを一緒に見ると、「最安」と「実行可能」を取り違えにくい。数値の根拠がなければ、空欄や見積り依頼として残し、50 KCを特定パッケージの削減額に割り当てない。</p>
+<p>候補を絞るときは、予算上限と必須要求・依存を別の条件として確認する。点数や削減額が良くても、受入条件を満たせない案は順位だけで救済できない。共存費用・切戻し負担・運用影響が未算定なら、担当者へ見積り範囲と根拠の確度を確かめる。成立しない案は縮小、延期、追加資源の比較へ戻し、未確定の前提を承認後の計画へ持ち込まない。</p>
+<p>評議会へ出す前に実現性を担当者へ確認する。費用範囲、旧新環境の共存期間、切戻し条件、残余リスクが空欄なら調査事項とする。Boardには設計の一貫性・適合性への影響を渡し、投資判断と設計審査は別の権限・記録として保つ。</p>
 <h2 id="practice">実務例・図解</h2>
 <p>承認済みの移行一時費用は合計500 KCで、WP-01〜05に60+90+160+110+80 KCと割り当てられている。第056話では450 KCという仮定を置くため、どこを削るかを即決するのでなく、少なくとも次の三案を同じ基準で比較する。</p>
-<div class="table-scroll" tabindex="0" role="region" aria-label="仮想制約に対する比較メモの例"><table><caption>仮想制約に対する比較メモの例</caption><thead><tr><th scope="col">案</th><th scope="col">確認する依存・要求</th><th scope="col">判断を求める相手</th></tr></thead><tbody>
-<tr><th scope="row">段階を組み替える</th><td>TA-01の切戻し条件、WP-03から04への接続</td><td>投資・範囲はST-01、設計整合はST-02</td></tr>
-<tr><th scope="row">対象を縮小・延期する</th><td>OBJ-01〜04の目標と、外す要求・利用者</td><td>連携評議会が範囲変更を判断</td></tr>
-<tr><th scope="row">追加資源を申請する</th><td>費用見通し、価値、残余リスク、根拠の確度</td><td>連携評議会が投資判断</td></tr>
+<div class="table-scroll" tabindex="0" role="region" aria-label="仮想制約に対する比較メモの例"><table><caption>仮想制約に対する比較メモの例</caption><thead><tr><th scope="col">案</th><th scope="col">既知の依存・要求</th><th scope="col">未確認の材料</th><th scope="col">判断・審査</th></tr></thead><tbody>
+<tr><th scope="row">段階や順序を組み替える</th><td>WP-03はWP-01/02の後、WP-04/05の前提</td><td>再計画費用、共存期間、切戻しへの影響</td><td>範囲・費用はST-01、設計整合はST-02</td></tr>
+<tr><th scope="row">対象を縮小・延期する</th><td>REQ-01〜07とOBJ-01〜04の受入条件</td><td>対象外となる利用者・目標未達の影響</td><td>ST-01が範囲・投資を判断</td></tr>
+<tr><th scope="row">追加資源を申請する</th><td>500 KCの承認計画と各WPの依存</td><td>必要額、価値、残余リスク、根拠の確度</td><td>ST-01が投資を判断、ST-09が予算案を確認</td></tr>
 </tbody></table></div>
-<p>数値が確定していない案は見積りの前提と幅を記す。削減後も同じ成果を得られると断定せず、影響評価と改訂承認を条件にする。</p><p>承認済み500 KCに対し、演習の450 KCは50 KCの差を生む仮定である。ただし、この差額に一致する削減可能な作業はデータに定義されていない。WP-01/02はWP-03の前提で、WP-04はWP-02/03、WP-05はWP-03/04に依存するため、WP-03の延期は後続の接続・展開にも影響する。比較メモでは「維持する要求」「延期する成果」「影響する前提」「追加見積りが要る箇所」を分け、裏付けのない節約額を作らない。</p><div class="table-scroll" tabindex="0" role="region" aria-label="500 KC計画と450 KC仮定の区別"><table><caption>費用情報の状態を分けて扱う</caption><thead><tr><th scope="col">値</th><th scope="col">状態と根拠</th><th scope="col">扱い</th></tr></thead><tbody>
-<tr><th scope="row">500 KC</th><td>第048話で承認された移行一時費用の上限</td><td>関連WPの依存と一緒に現行計画として参照する</td></tr>
-<tr><th scope="row">450 KC</th><td>本問で置いた比較用シナリオ</td><td>50 KCの差は算術上の差で、節約可能額の見積りではない</td></tr>
-<tr><th scope="row">改訂値</th><td>各WPの再見積りと要求・便益への影響が未確定</td><td>評議会の判断後にだけ承認計画を改訂する</td></tr>
-</tbody></table></div>
-<p>評議会に上げる前に、各案の実現性を担当者へ確かめる。費用の見積り範囲、旧新環境の共存期間、切戻し条件、残余リスクが空欄なら、案を確定案ではなく調査事項として示す。Boardへは同じ変更が設計の一貫性・適合性に与える影響を渡し、投資判断と設計審査の記録を混ぜない。</p>
+<p>500 KCは第048話で承認された移行一時費用、450 KCはこの演習だけの仮定であり、50 KCは算術差で節約見積りではない。WP-03はWP-01/02に依存し、WP-04/05の前提にもなる。延期案は要求受入、共存期間、切戻し、後続費用を再評価し、未算定額を確定案として扱わない。判断後にだけ承認計画を改訂する。</p>
 <h2 id="quiz">理解度チェック（独自問題）</h2><p>各問の最も適切な選択肢を一つ選んでから、解説を開こう。</p>
 <div class="quiz-question" id="TOGAF-056-Q01">
 <h3>第1問　価値と制約</h3><p>仮想予算450 KCの条件で、評議会向けの判断材料を作るとき最初に整えるべきものはどれか。</p>
@@ -119,5 +131,5 @@ Review status: independent review complete; local Chromium 320/600/1024 passed; 
     <div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">その通り。比較の根拠と決定者が分かれば、実装計画にも一貫性が生まれる。</p></div>
   </div>
 </div>
-<p><strong>次回への接続：</strong>次は学習目標と認定レベルに合わせた学び方を整理しよう。</p>
+<p><strong>次回への接続：</strong>次は学習目標と認定レベルに合わせた学び方を整理しよう。演習の差額を削減実績にせず、依存・未確認額・受入条件を比較したうえで評議会とBoardの判断へつなぐ。決定後に関連する計画と成果物を更新する。</p>
 <h2 id="sources">参考資料</h2><ol class="source-list"><li>The Open Group, <cite>TOGAF Standard, 10th Edition</cite>, <a href="https://www.opengroup.org/togaf">公式TOGAF案内</a>（公開概要を参照。標準本文の該当箇所は未確認）。</li></ol><p class="togaf-note">本記事はTOGAF学習用の独自教材です。公式試験問題は使用していません。標準本文・KLPの該当箇所と最新版の逐項照合は別途確認が必要です。</p></div>

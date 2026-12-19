@@ -1,4 +1,7 @@
-# TOGAFシリーズ 最終品質保証記録
+# TOGAFシリーズ 第1稿 最終品質保証記録
+
+> この記録は第1稿の履歴です。第2稿の修正・独立再評価の現行結果は[修正報告](second-draft-revision-report.md)、[品質評価](second-draft-quality-assessments.csv)、[シラバス監査](second-draft-syllabus-audit.md)、[設問監査](second-draft-question-audit.md)、[最終レビュー](second-draft-final-review.md)を参照してください。
+
 
 更新：2026-12-20
 状態：**ドラフト一式完了。公開判定は保留。**

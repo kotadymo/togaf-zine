@@ -183,7 +183,8 @@ for r in questions:
     if r["status"]=="planned":
         verify(not r["correct"] and not r["evidence"] and not r["explanation_ref"],"planned question has answers")
 def check_evidence(text, label):
-    for path, anchor in re.findall(r"(blog/posts/[^\s;#]+\.html)#([\w-]+)",text):
+    # HTML IDs may contain dots (the syllabus uses IDs such as F1.1).
+    for path, anchor in re.findall(r"(blog/posts/[^\s;#]+\.html)#([\w.-]+)",text):
         verify(path in ids_by_path and anchor in ids_by_path[path], f"missing anchor {label}: {path}#{anchor}")
 for r in los:
     if r["status"]!="planned":

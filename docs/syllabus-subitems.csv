@@ -3,7 +3,7 @@ F2.1.01,F2.1,Application Architecture,S0 4.3,034,034 §専門解説・図表,dra
 F2.1.02,F2.1,Architecture Landscape,S0 4.15,006,006 §専門解説・図表,drafted,blog/posts/006-togaf-architecture-levels.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
 F2.1.03,F2.1,Architecture Model,S0 4.17,008,008 §専門解説・図表,drafted,blog/posts/008-togaf-architecture-content.html#concept-3（本文で項目説明を確認。公式X2202/KLP未照合）
 F2.1.04,F2.1,Artifact,S0 4.23,008,008 §専門解説・図表,drafted,blog/posts/008-togaf-architecture-content.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
-F2.1.05,F2.1,Business Architecture,S0 4.27,023,023 §専門解説・図表,drafted,blog/posts/023-togaf-business-architecture.html#explanation（本文で項目説明を確認。公式X2202/KLP未照合）
+F2.1.05,F2.1,Business Architecture,S0 4.27,023,023 §専門解説・図表,drafted,blog/posts/023-togaf-business-architecture.html#concept-3（本文で項目説明を確認。公式X2202/KLP未照合）
 F2.1.06,F2.1,Business Model,S0 4.31,024,024 §専門解説・図表,drafted,blog/posts/024-togaf-business-model.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
 F2.1.07,F2.1,Capability,S0 4.33,025,025 §専門解説・図表,drafted,blog/posts/025-togaf-capability-map.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
 F2.1.08,F2.1,Capability Architecture,S0 4.34,006,006 §専門解説・図表,drafted,blog/posts/006-togaf-architecture-levels.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
@@ -17,12 +17,12 @@ F2.1.15,F2.1,Role,S0 4.66,027,027 §専門解説・図表,drafted,blog/posts/027
 F2.1.16,F2.1,Segment Architecture,S0 4.67,006,006 §専門解説・図表,drafted,blog/posts/006-togaf-architecture-levels.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
 F2.1.17,F2.1,Stakeholder,S0 4.75,016,016 §専門解説・図表,drafted,blog/posts/016-togaf-stakeholders.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
 F2.1.18,F2.1,Strategic Architecture,S0 4.77,006,006 §専門解説・図表,drafted,blog/posts/006-togaf-architecture-levels.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
-F2.1.19,F2.1,Technology Architecture,S0 4.80,037,037 §専門解説・図表,drafted,blog/posts/037-togaf-technology-architecture.html#explanation（本文で項目説明を確認。公式X2202/KLP未照合）
+F2.1.19,F2.1,Technology Architecture,S0 4.80,037,037 §専門解説・図表,drafted,blog/posts/037-togaf-technology-architecture.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
 F2.1.20,F2.1,Transition Architecture,S0 4.83,045,045 §専門解説・図表,drafted,blog/posts/045-togaf-transition-architectures.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
-F2.1.21,F2.1,Work Package,S0 4.88,044,044 §専門解説・図表,drafted,blog/posts/044-togaf-work-packages.html#explanation（本文で項目説明を確認。公式X2202/KLP未照合）
+F2.1.21,F2.1,Work Package,S0 4.88,044,044 §専門解説・図表,drafted,blog/posts/044-togaf-work-packages.html#concept-2（本文で項目説明を確認。公式X2202/KLP未照合）
 F7.3.01,F7.3,Architecture Contract,S4 4.2.2,050,050 §専門解説・図表,drafted,blog/posts/050-togaf-architecture-contract.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
 F7.3.02,F7.3,Architecture Definition Document,S4 4.2.3,041,041 §専門解説・図表,drafted,blog/posts/041-togaf-architecture-definition.html#concept-2（本文で項目説明を確認。公式X2202/KLP未照合）
-F7.3.03,F7.3,Architecture Principles,S4 4.2.4,012,012 §専門解説・図表,drafted,blog/posts/012-togaf-architecture-principles.html#explanation（本文で項目説明を確認。公式X2202/KLP未照合）
+F7.3.03,F7.3,Architecture Principles,S4 4.2.4,012,012 §専門解説・図表,drafted,blog/posts/012-togaf-architecture-principles.html#F7.3.03（本文で項目説明を確認。公式X2202/KLP未照合）
 F7.3.04,F7.3,Architecture Requirements Specification,S4 4.2.6,022,022 §専門解説・図表,drafted,blog/posts/022-togaf-requirements-management.html#concept-2（本文で項目説明を確認。公式X2202/KLP未照合）
 F7.3.05,F7.3,Architecture Roadmap,S4 4.2.7,047,047 §専門解説・図表,drafted,blog/posts/047-togaf-architecture-roadmap.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
 F7.3.06,F7.3,Architecture Vision,S4 4.2.8,019,019 §専門解説・図表,drafted,blog/posts/019-togaf-vision-scope.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
@@ -30,11 +30,11 @@ F7.3.07,F7.3,"Business Principles, Goals, Drivers",S4 4.2.9,023,023 §専門解�
 F7.3.08,F7.3,Capability Assessment,S4 4.2.10,020,020 §専門解説・図表,drafted,blog/posts/020-togaf-readiness-risk.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
 F7.3.09,F7.3,Change Request,S4 4.2.11,052,052 §専門解説・図表,drafted,blog/posts/052-togaf-architecture-change.html#concept-3（本文で項目説明を確認。公式X2202/KLP未照合）
 F7.3.10,F7.3,Communications Plan,S4 4.2.12,021,021 §専門解説・図表,drafted,blog/posts/021-togaf-statement-work.html#concept-2（本文で項目説明を確認。公式X2202/KLP未照合）
-F7.3.11,F7.3,Compliance Assessment,S4 4.2.13,051,051 §専門解説・図表,drafted,blog/posts/051-togaf-compliance-assessment.html#explanation（本文で項目説明を確認。公式X2202/KLP未照合）
+F7.3.11,F7.3,Compliance Assessment,S4 4.2.13,051,051 §専門解説・図表,drafted,blog/posts/051-togaf-compliance-assessment.html#concept-2（本文で項目説明を確認。公式X2202/KLP未照合）
 F7.3.12,F7.3,Implementation and Migration Plan,S4 4.2.14,048,048 §専門解説・図表,drafted,blog/posts/048-togaf-implementation-migration-plan.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
-F7.3.13,F7.3,Implementation Governance Model,S4 4.2.15,049,049 §専門解説・図表,drafted,blog/posts/049-togaf-implementation-governance.html#explanation（本文で項目説明を確認。公式X2202/KLP未照合）
+F7.3.13,F7.3,Implementation Governance Model,S4 4.2.15,049,049 §専門解説・図表,drafted,blog/posts/049-togaf-implementation-governance.html#concept-2（本文で項目説明を確認。公式X2202/KLP未照合）
 F7.3.14,F7.3,Request for Architecture Work,S4 4.2.17,015,015 §専門解説・図表,drafted,blog/posts/015-togaf-architecture-work-request.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
-F7.3.15,F7.3,Requirements Impact Assessment,S4 4.2.18,053,053 §専門解説・図表,drafted,blog/posts/053-togaf-requirements-impact.html#explanation（本文で項目説明を確認。公式X2202/KLP未照合）
+F7.3.15,F7.3,Requirements Impact Assessment,S4 4.2.18,053,053 §専門解説・図表,drafted,blog/posts/053-togaf-requirements-impact.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
 F7.3.16,F7.3,Statement of Architecture Work,S4 4.2.20,021,021 §専門解説・図表,drafted,blog/posts/021-togaf-statement-work.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
 P8.5.01,P8.5,Architecture Landscape,S4 7.2,007,007 §専門解説・図表,drafted,blog/posts/007-togaf-continuum-repository.html#concept-2（本文で項目説明を確認。公式X2202/KLP未照合）
 P8.5.02,P8.5,Reference Library,S4 7.3,007,007 §専門解説・図表,drafted,blog/posts/007-togaf-continuum-repository.html#concept-2（本文で項目説明を確認。公式X2202/KLP未照合）
@@ -43,10 +43,10 @@ P8.5.04,P8.5,Governance Repository,S4 7.5,007,007 §専門解説・図表,drafte
 P8.5.05,P8.5,Architecture Requirements Repository,S4 7.6,007,007 §専門解説・図表,drafted,blog/posts/007-togaf-continuum-repository.html#concept-2（本文で項目説明を確認。公式X2202/KLP未照合）
 P8.5.06,P8.5,Solutions Landscape,S4 7.7,007,007 §専門解説・図表,drafted,blog/posts/007-togaf-continuum-repository.html#concept-2（本文で項目説明を確認。公式X2202/KLP未照合）
 P8.5.07,P8.5,Enterprise Repository,S4 7.8,007,007 §専門解説・図表,drafted,blog/posts/007-togaf-continuum-repository.html#concept-2（本文で項目説明を確認。公式X2202/KLP未照合）
-P8.11.01,P8.11,Capability Mapping,S1 4.5.3–4.5.7,025,025 §専門解説・図表,drafted,blog/posts/025-togaf-capability-map.html#explanation（本文で項目説明を確認。公式X2202/KLP未照合）
-P8.11.02,P8.11,Value Stream Mapping,S1 4.5.3–4.5.7,026,026 §専門解説・図表,drafted,blog/posts/026-togaf-value-stream.html#explanation（本文で項目説明を確認。公式X2202/KLP未照合）
-P8.11.03,P8.11,Organization Mapping,S1 4.5.3–4.5.7,027,027 §専門解説・図表,drafted,blog/posts/027-togaf-organization-map.html#explanation（本文で項目説明を確認。公式X2202/KLP未照合）
-P8.11.04,P8.11,Information Mapping,S1 4.5.3–4.5.7,028,028 §専門解説・図表,drafted,blog/posts/028-togaf-information-map.html#explanation（本文で項目説明を確認。公式X2202/KLP未照合）
+P8.11.01,P8.11,Capability Mapping,S1 4.5.3–4.5.7,025,025 §専門解説・図表,drafted,blog/posts/025-togaf-capability-map.html#concept-2（本文で項目説明を確認。公式X2202/KLP未照合）
+P8.11.02,P8.11,Value Stream Mapping,S1 4.5.3–4.5.7,026,026 §専門解説・図表,drafted,blog/posts/026-togaf-value-stream.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
+P8.11.03,P8.11,Organization Mapping,S1 4.5.3–4.5.7,027,027 §専門解説・図表,drafted,blog/posts/027-togaf-organization-map.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
+P8.11.04,P8.11,Information Mapping,S1 4.5.3–4.5.7,028,028 §専門解説・図表,drafted,blog/posts/028-togaf-information-map.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
 P8.11.05,P8.11,Business Architecture Modeling,S1 4.5.3–4.5.7,029,029 §専門解説・図表,drafted,blog/posts/029-togaf-business-gap.html#concept-2（本文で項目説明を確認。公式X2202/KLP未照合）
 P8.14.01,P8.14,Implementation Factor Catalog,S2 6.1,043,043 §専門解説・図表,drafted,blog/posts/043-togaf-consolidated-gaps.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
 P8.14.02,P8.14,"Consolidated Gaps, Solutions, and Dependencies Matrix",S2 6.1,043,043 §専門解説・図表,drafted,blog/posts/043-togaf-consolidated-gaps.html#concept-2（本文で項目説明を確認。公式X2202/KLP未照合）
@@ -58,9 +58,9 @@ P1.11.04,P1.11,Enduring Enterprise,G217 4.2.4,054,054 §専門解説・図表,dr
 F5.3.01,F5.3,Strategic,S3 3.2,006,006 §専門解説・図表,drafted,blog/posts/006-togaf-architecture-levels.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
 F5.3.02,F5.3,Segment,S3 3.2,006,006 §専門解説・図表,drafted,blog/posts/006-togaf-architecture-levels.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
 F5.3.03,F5.3,Capability,S3 3.2,006,006 §専門解説・図表,drafted,blog/posts/006-togaf-architecture-levels.html#concept-1（本文で項目説明を確認。公式X2202/KLP未照合）
-F5.5.01,F5.5,Strategy,G186 3.2.2,006,006 §専門解説・図表,drafted,blog/posts/006-togaf-architecture-levels.html#explanation（本文で項目説明を確認。公式X2202/KLP未照合）
-F5.5.02,F5.5,Portfolio,G186 3.2.2,006,006 §専門解説・図表,drafted,blog/posts/006-togaf-architecture-levels.html#explanation（本文で項目説明を確認。公式X2202/KLP未照合）
-F5.5.03,F5.5,Project,G186 3.2.2,006,006 §専門解説・図表,drafted,blog/posts/006-togaf-architecture-levels.html#explanation（本文で項目説明を確認。公式X2202/KLP未照合）
+F5.5.01,F5.5,Strategy,G186 3.2.2,006,006 §専門解説・図表,drafted,blog/posts/006-togaf-architecture-levels.html#concept-3（本文で項目説明を確認。公式X2202/KLP未照合）
+F5.5.02,F5.5,Portfolio,G186 3.2.2,006,006 §専門解説・図表,drafted,blog/posts/006-togaf-architecture-levels.html#concept-3（本文で項目説明を確認。公式X2202/KLP未照合）
+F5.5.03,F5.5,Project,G186 3.2.2,006,006 §専門解説・図表,drafted,blog/posts/006-togaf-architecture-levels.html#concept-3（本文で項目説明を確認。公式X2202/KLP未照合）
 F5.5.04,F5.5,Solution Delivery,G186 3.2.2,006,006 §専門解説・図表,drafted,blog/posts/006-togaf-architecture-levels.html#concept-3（本文で項目説明を確認。公式X2202/KLP未照合）
 P5.3.01,P5.3,Greenfield,S1 9.3.8,044,044 §専門解説・図表,drafted,blog/posts/044-togaf-work-packages.html#concept-3（本文で項目説明を確認。公式X2202/KLP未照合）
 P5.3.02,P5.3,Revolutionary,S1 9.3.8,044,044 §専門解説・図表,drafted,blog/posts/044-togaf-work-packages.html#concept-3（本文で項目説明を確認。公式X2202/KLP未照合）

@@ -6,7 +6,7 @@
 - シリーズ：馬木まきの物語で学ぶラボ 第7弾（M07）
 - 対象：`kotadymo/togaf-zine` / `main`
 - 全体制作ロードマップ：[CISSPリポジトリ ROADMAP.md](https://github.com/kotadymo/cissp-zine/blob/main/ROADMAP.md)
-- 状態：個別制作計画 v1.0。2026-12-20に逐項対応表（X2202 v4.0公開ミラー基準）、全60話の詳細アウトライン、共通ケース、設問予定台帳、構造検証スクリプトを作成。2026-12-20にAGENTS.md、編集規約、用語辞書、HTML/CSSテンプレート、第001話・3問を試作し自己確認。公式最新版・KLP原典照合、独立校閲、002〜060の原稿と問題、アイコン・アイキャッチ、固定ページは未完了。
+- 状態：第2稿の全60話・222問を改稿し、独立再校閲・最終QAを完了。第2稿独立評価は平均88.52点、84–93点、95点以上0/60（第1稿最終は平均89.37点）。公式X2202/KLP本文はアカウント要件等で未取得、全131 LOと88内訳はdrafted・verified 0。Blogger実テーマ未確認のため公開ゲートは閉鎖。投稿、画像制作、固定ページ作成は対象外。
 
 ## 1. 企画・到達目標
 
@@ -128,7 +128,7 @@ FはLevel 1、PはLevel 2。以下は単元単位の初期対応で、公式逐�
 | 004 | 現状・目標・移行アーキテクチャ | 理想の銀河を一夜で作れますか？ | Baseline、Target、Transition、Candidate、ギャップ | 現状の記録と将来構想が混同 | 状態の区別とギャップ表 | F1,F2,P1 | 004-togaf-architecture-states.html |
 | 005 | TOGAF標準の構造と活用 | 分厚い設計書はすべて読むべきですか？ | Fundamental Content、Series Guides、BoK、Library、適用 | 一律テンプレートを押し付ける案 | 参照ガイド選択表 | F1,F5,P8 | 005-togaf-standard-structure.html |
 | 006 | アーキテクチャの粒度と分類 | 銀河地図と基地の間取りは違います！ | Strategic、Segment、Capability、Landscape、抽象化、計画目的 | 広域計画と基地計画の粒度が不一致 | 地図の粒度と計画範囲表 | F1,F2,F5,P1,P8 | 006-togaf-architecture-levels.html |
-| 007 | Enterprise ContinuumとRepository | 以前の設計を再利用できませんか？ | Continuum、Repository、Landscape、Reference/Standards Library、Governance、Requirements、Solutions、Enterprise Repository | 資料が散在し再利用不可 | 設計資産の分類と保存先 | F1,F2,P8 | 007-togaf-continuum-repository.html |
+| 007 | Enterprise ContinuumとRepository | 以前の設計を再利用できませんか？ | Continuum、Repository、Landscape、参照・標準・統治・要求・解決策などの事例用資産用途グループ | 資料が散在し再利用不可 | 設計資産の分類と保存先 | F1,F2,P8 | 007-togaf-continuum-repository.html |
 | 008 | 成果物・アーティファクト・構成要素 | 設計図と部品と提出資料は同じですか？ | Deliverable、Artifact、Building Block、ABB/SBB、Metamodel、ACF | 成果物の意味がチームごとに異なる | 用語対照表と関係図 | F1,F2,F7,P8 | 008-togaf-architecture-content.html |
 
 ### 第2部 ADM・準備フェーズ（7話）
@@ -316,30 +316,38 @@ scripts/
 - 表現：意味のある会話、3000〜6000字目安（模試除く）、平易な解説と必要十分な専門性、読者が判断できる事例。表記揺れ・重複・参照切れをなくす。
 - 画像：61枚の実物を目視、600/320pxの比較、番号・テーマ・画像URL・代替テキスト・寸法・ファイル形式を独立確認。
 - 公開上の注意：TOGAFはThe Open Groupの商標であり、公式教材・公認研修・合格保証ではない。映画は着想元としてのみ扱い、独自のストーリー・図解・ケース・デザインを制作する。非公式の明記だけで権利処理が済むわけではない。作品名の使用、商標・引用・公開条件は公開前に検討し、必要に応じ独自タイトルへ変更する。
-- 自己評価の目標90点以上（正確性、範囲、分かりやすさ、演習、物語整合、公開品質）。致命的・重大な指摘が1つでも残る場合は点数に関係なく公開不可。未実施の検査をPASSにしない。
+- 第2稿の目標は全60話95点以上。7評価項目について具体的根拠を記録し、未確認項目は加点しない。致命的・重大な指摘が1つでも残る場合は点数に関係なく公開不可。未実施の検査をPASSにしない。
 
-## 10. 次の作業
+## 10. 現在の制作段階と次工程
 
-- X2202の公式最新版を確認し、Learning Outcome単位の `docs/syllabus-mapping.csv` を作る。
-- 全60話の `docs/article-outline.md`、共通ケースデータと `docs/story-bible.md`、編集・用語規約、品質チェックリストを作る。
-- 第001話の試作とレビュー、キャラクター・吹き出しのデザインを確定する。
-- 全60話の執筆・校閲・アイキャッチ作成・固定目次の完成へ進む。
+2026-12-19時点で、第2稿の全60話・222問を改稿し、独立再校閲と最終QAを完了した。第2稿独立評価は平均88.52点、中央値89点、84–93点で、95点以上は0/60話。第1稿最終平均89.37点との差は−0.85点だが、評価者が異なるため改稿効果のみを示す数値ではない。各話の点と根拠は[第2稿品質評価表](docs/review/second-draft-quality-assessments.csv)を参照。
 
-本計画は執筆前の仕様であり、記載された将来タスクは完了していない。計画変更時は日付、理由、変更件数、影響する資料を記録する。
+検証結果：
+
+- `python scripts/validate_articles.py --require-all`：60/60記事、222/222問でPASS。
+- `python scripts/validate_planning.py`：131 LO、88内訳、60話、222問、ケースCSV17件・101行でPASS。
+- `python scripts/audit_quiz_bias.py`：単一正答214問のうち正答だけが単独最長は19問（8.9%）。059の段階採点8問は別集計。
+- `python scripts/check_all_article_previews.py --chromium /usr/bin/chromium`：60/60話、320/600/1024pxでPASS。
+- `git diff --check`：PASS。
+- 第1稿比較、設問監査、シラバス監査、改稿報告、最終レビューを`docs/review/`に作成。
+
+残差分を確認後、ユーザー許可済みの`main`への通常コミット・pushを行う。
+
+X2202/KLP正規本文はアカウント制限等で未取得のまま。認証回避をせず、確認済みの公式公開資料と公開ミラーを区別する。Blogger実テーマは未確認で、公開ゲートを閉じたままとする。キャラクター画像、アイキャッチ、固定ページの新規作成、Bloggerへの投稿は今回の対象外。
 
 
-## 11. 制作資料の作成記録（2026-12-20）
+## 11. 第1稿前の制作資料作成記録（2026-12-20）
 
 - [シラバス対応表の利用方法と版管理](docs/syllabus-mapping.md)・[逐項CSV](docs/syllabus-mapping.csv)・[内訳CSV](docs/syllabus-subitems.csv)：131 LO、88内訳、全件担当割当済み。公式最新版の確認ゲートは未完了。
 - [全60話詳細アウトライン](docs/article-outline.md)・[設問台帳](docs/question-ledger.csv)：通常174問＋模試48問＝222問の制作枠。
 - [共通ケースデータ](data/README.md)・[物語設定](docs/story-bible.md)：17 CSV、101行。
 - `python scripts/validate_planning.py`：構造・参照・件数・費用・リスク・依存関係の検証PASS。本文、原典、設問の質は未検証。
-- 次工程：公式原典の最新版確認、編集規約・用語辞書・第001話試作。
+- 当時の次工程は第12節へ引き継いだ。第1稿作成前の記録であり、現在の作業状態は第10節を参照。
 
-## 12. 執筆準備・第001話試作（2026-12-20）
+## 12. 第1稿の執筆準備・第001話試作記録（2026-12-20）
 
 - [AGENTS.md](AGENTS.md)：Codex執筆・校閲・検証・反映手順。
 - [編集規約](docs/editorial-rules.md)、[用語辞書](docs/glossary.csv)、[Blogger利用手順](blog/README.md)、[共通テンプレート](blog/templates/article-template.html)、[共通CSS](blog/css/blogger-dialogue.css)。
 - [第001話](blog/posts/001-togaf-introduction.html)・[試作レビュー](docs/review/001-pilot-review.md)・[進捗](docs/writing-progress.md)。3問を試作し、設問台帳・LO証跡を更新。
 - アイコンは登録済み画像がないため文字バッジ。画像は別工程。公式最新版・正規KLP確認、独立校閲、実Blogger表示確認は未完了。公開ゲートは開いたまま。
-- 次は原典確認、001の品質承認を経て002〜060の執筆・検証。
+- 第1稿作成時点の計画記録。現在は第2稿の改稿・独立再校閲・最終QAを完了し、公開ゲートは閉じたまま（最新状況は第10節）。

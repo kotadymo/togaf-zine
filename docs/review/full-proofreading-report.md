@@ -1,4 +1,7 @@
-# TOGAFシリーズ 全60話 全文校閲報告
+# TOGAFシリーズ 第1稿 全60話 全文校閲報告
+
+> この記録は第1稿の履歴です。第2稿の修正・独立再評価の現行結果は[修正報告](second-draft-revision-report.md)、[品質評価](second-draft-quality-assessments.csv)、[シラバス監査](second-draft-syllabus-audit.md)、[設問監査](second-draft-question-audit.md)、[最終レビュー](second-draft-final-review.md)を参照してください。
+
 
 確認日：2026-12-20（最終構造・出典メタデータ更新を含む）
 対象：`blog/posts/001`〜`060`、設問222問、共通CSS、シラバス対応表、ケースデータ台帳。

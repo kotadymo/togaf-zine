@@ -7,10 +7,11 @@ Labels: TOGAF,エンタープライズアーキテクチャ,物語で学ぶTOGAF
 Episode: 059
 Status: draft
 LO: 復習・補助（P1-P8）
-Data: CR-01;DEC-02;DEC-03;DEC-04;DEC-05;REQ-08;SITE-04;WP-01;WP-02;WP-03;WP-04
+LO evidence: P1=#case-map/#TOGAF-059-Q01 (OBJ-01;ST-01;ST-02); P2=#case-map/#TOGAF-059-Q02 (REQ-01;REQ-03;DEC-02); P3=#case-map/#TOGAF-059-Q03 (ART-03;DEC-01); P4=#case-map/#TOGAF-059-Q04 (GAP-02;GAP-03;GAP-04); P5=#case-map/#TOGAF-059-Q05 (WP-01;WP-03;WP-04;TA-01); P6=#case-map/#TOGAF-059-Q06 (CR-01;SITE-04); P7=#case-map/#TOGAF-059-Q07 (REQ-08;ART-16); P8=#case-map/#TOGAF-059-Q08 (ART-09;ART-07;GAP-05)
+Data: ART-03;ART-07;ART-09;ART-16;CR-01;DEC-01;DEC-02;DEC-03;DEC-04;DEC-05;GAP-02;GAP-03;GAP-04;GAP-05;OBJ-01;REQ-01;REQ-03;REQ-08;SITE-04;ST-01;ST-02;TA-01;WP-01;WP-02;WP-03;WP-04;WP-05
 Eyecatch: pending（別工程）
 Icon status: fallback（TOGAF専用画像未確認）
-Review status: independent review complete; local Chromium 320/600/1024 passed; X2202/KLP and Blogger theme unverified
+Review status: 第2稿本文・設問の独立再校閲済み。品質評価表参照。X2202/KLP正規本文・実Bloggerテーマ未確認。
 -->
 <div class="togaf-series-article">
 <h2 id="story">判断を待つ八つの案件</h2>
@@ -45,62 +46,74 @@ Review status: independent review complete; local Chromium 320/600/1024 passed; 
 <h2 id="practice">採点の見方</h2>
 <div class="table-scroll" tabindex="0" role="region" aria-label="練習用の段階点"><table><caption>練習用の段階点</caption><thead><tr><th scope="col">点</th><th scope="col">この模試での意味</th></tr></thead><tbody><tr><th scope="row">5</th><td>ケース条件に最も沿い、必要な判断・順序・責任を保つ</td></tr><tr><th scope="row">3</th><td>妥当な要素はあるが、重要条件を一部満たさない</td></tr><tr><th scope="row">1</th><td>課題の一部は捉えるが、大きな不足・不整合がある</td></tr><tr><th scope="row">0</th><td>要求・権限・制約を大きく損なう</td></tr></tbody></table></div>
 <p>8問の満点は40点で、公式OGEA-102試験計画の形式を参考にした独自練習である。点数の目的は、選んだ案だけでなく他案の不足を説明することにある。</p>
+<h3 id="case-map">8ケースの能力領域・段階・制約</h3>
+<p>各ケースは、状況を特定の作業段階に置き、実際に与えられた制約から判断する構成にした。表は設問に使った範囲を示す。役割名やケースデータはこの物語の合意事項であり、実際の組織では権限規程を別途確認する。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Practitioner独自ケースの領域と制約"><table><caption>ケースと能力領域の対応</caption><thead><tr><th scope="col">問</th><th scope="col">領域・章の作業</th><th scope="col">判断に効くケース条件</th><th scope="col">関連データ</th></tr></thead><tbody>
+<tr><th scope="row"><a href="#TOGAF-059-Q01">Q01</a></th><td>P1 文脈・EA能力と依頼の解釈</td><td>救援遅延の目的はあるが、予算と対象拠点は未決。評議会が投資・範囲を決める。</td><td>OBJ-01;ST-01;ST-02</td></tr>
+<tr><th scope="row"><a href="#TOGAF-059-Q02">Q02</a></th><td>P2 関係者・懸念・トレードオフ</td><td>医療の速度、財務上限、辺境地の通信断時継続を同時に比較する必要があり、優先順位と費用調整は未決。</td><td>REQ-01;REQ-03;DEC-02</td></tr>
+<tr><th scope="row"><a href="#TOGAF-059-Q03">Q03</a></th><td>P3 Architecture Visionと作業合意</td><td>構想は複数星系に及ぶが、境界・成功基準・スポンサー合意が未確定。</td><td>ART-03;DEC-01</td></tr>
+<tr><th scope="row"><a href="#TOGAF-059-Q04">Q04</a></th><td>P4 B/C/D領域の詳細化</td><td>配送IDの意味が地域ごとに異なり、交換アプリが重複。要求仕様は合意済み、設計案は未承認。</td><td>GAP-02;GAP-03;GAP-04</td></tr>
+<tr><th scope="row"><a href="#TOGAF-059-Q05">Q05</a></th><td>P5 解決策・移行の形成</td><td>WP-01/02はWP-03の前提、WP-04/05は後続。切替え失敗時の影響が大きい。</td><td>WP-01;WP-03;WP-04;TA-01</td></tr>
+<tr><th scope="row"><a href="#TOGAF-059-Q06">Q06</a></th><td>P6 Phase Hの変更対応</td><td>ART-16の影響評価は作成・承認済みだが、REQ-08の範囲・実装判断は未承認。</td><td>CR-01;SITE-04;ART-16</td></tr>
+<tr><th scope="row"><a href="#TOGAF-059-Q07">Q07</a></th><td>P7 Requirements Management</td><td>SITE-04の提案REQ-08が既存の承認済み仕様・移行作業へ影響する可能性がある。</td><td>REQ-08;ART-16</td></tr>
+<tr><th scope="row"><a href="#TOGAF-059-Q08">Q08</a></th><td>P8 支援技法・アーキテクチャ記述</td><td>審査会は候補差分、移行依存、残余リスクを比較したい。</td><td>ART-09;ART-07;GAP-05</td></tr>
+</tbody></table></div>
 <h2 id="quiz">独自ケース模擬試験8問</h2><p>各ケースで最善と思う一案を選んでから、全四案の段階評価を開く。</p>
 <div class="quiz-question" id="TOGAF-059-Q01">
 <h3>第1問　EAの文脈</h3><p>評議会は救援遅延を減らすよう依頼したが、予算と対象拠点は未決である。初動として最も適切な案はどれか。</p>
-<ol class="quiz-options" type="A"><li>目的・成功指標・現状を確認し、範囲承認後に選択肢を作る</li><li>既存アプリの入替えを確定し、効果測定は導入後に行う</li><li>技術投資を止め、測定もしないまま現状維持を勧告する</li><li>機器購入の見積りを先に取り、最大案を予算として要求する</li></ol>
+<ol class="quiz-options" type="A"><li>目的・成功指標・現状を確認し、範囲承認後に選択肢を作る</li><li>最も遅い拠点のアプリを入れ替える案を作り、効果指標は導入準備で決める</li><li>依頼範囲を越えないよう、原因・基準値を追加調査せず現状維持案だけを勧告する</li><li>主要拠点の見積りを集め、全拠点の費用上限として評議会へ提示する</li></ol>
 <details class="quiz-answer" data-scores="A:5;B:1;C:0;D:3"><summary>配点と各案の評価</summary>
 <p><strong>最善案：A（5点）</strong>。目的、測定、現状を結び、選択肢を比較してから権限者の範囲決定へ進むため、未決事項を前倒ししない。</p><ol class="quiz-reasons" type="A">
 <li><strong>5点：</strong>目的、測定、現状を結び、選択肢を比較してから権限者の範囲決定へ進むため、未決事項を前倒ししない。</li>
-<li><strong>1点：</strong>製品の候補はあり得るが、原因・関係者・成功基準を確認せず選定を確定している。</li>
-<li><strong>0点：</strong>技術先行を避ける意図はあるが、目的や証拠を調べず活動を止めてしまう。</li>
-<li><strong>3点：</strong>見積りは情報の一部として使えるが、最大案を予算とみなすと価値や範囲の判断を飛ばす。</li>
+<li><strong>1点：</strong>拠点の遅れに対応する方向はあり得るが、原因・関係者・成功指標を確認せず、選択肢を特定の解決策へ狭めている。</li>
+<li><strong>0点：</strong>範囲を守る意図はあるが、原因・基準値の調査まで止めるため、評議会が判断する材料を作れない。</li>
+<li><strong>3点：</strong>見積りは費用検討の一材料になるが、主要拠点の数値を全拠点の上限とする根拠がなく、範囲・便益との比較も不足する。</li>
 </ol></details>
 </div>
 <div class="quiz-question" id="TOGAF-059-Q02">
 <h3>第2問　関係者・トレードオフ</h3><p>医療側は早い発送、財務側は上限内の運用費、辺境星は通信断時の受付継続を求める。次の対応はどれか。</p>
-<ol class="quiz-options" type="A"><li>通信継続性を優先し、他の要求を知らせず費用を超過する</li><li>要求・制約を比較し、関係者と評議会へトレードオフを示す</li><li>財務上限を守る縮小案を仮置きし、遠隔受付への影響を評議会へ示す</li><li>医療側の希望だけを正式要求として扱い、他の懸念は記録しない</li></ol>
+<ol class="quiz-options" type="A"><li>通信断時の受付を保つ暫定案を優先し、費用影響は見積り後に評議会へ示す</li><li>要求・制約を比較し、関係者と評議会へトレードオフを示す</li><li>財務上限を守る縮小案を仮置きし、遠隔受付への影響を評議会へ示す</li><li>医療側の納期を設計の基準に置き、費用と遠隔地の懸念はレビュー事項として記録する</li></ol>
 <details class="quiz-answer" data-scores="A:1;B:5;C:3;D:0"><summary>配点と各案の評価</summary>
-<p><strong>最善案：B（5点）</strong>。要求と制約を見える化して影響・代替案を比較し、関係者の意見と正式な範囲判断につなげる。</p><ol class="quiz-reasons" type="A"><li><strong>1点：</strong>重要な要求を保つ点はあるが、予算制約とスポンサー判断を無視している。</li><li><strong>5点：</strong>要求と制約を見える化して影響・代替案を比較し、関係者の意見と正式な範囲判断につなげる。</li><li><strong>3点：</strong>費用制約を考える点は妥当だが、全要求と複数案の比較より先に縮小を仮定しており、スポンサーの判断材料が不足する。</li><li><strong>0点：</strong>利害の一部だけで合意を装い、関係者管理とトレードオフを行っていない。</li></ol></details>
+<p><strong>最善案：B（5点）</strong>。要求と制約を見える化して影響・代替案を比較し、関係者の意見と正式な範囲判断につなげる。</p><ol class="quiz-reasons" type="A"><li><strong>1点：</strong>通信継続の要求を守る暫定案は有用だが、費用の上限や他の要求との比較を後回しにし、スポンサーの判断材料を揃えていない。</li><li><strong>5点：</strong>要求と制約を見える化して影響・代替案を比較し、関係者の意見と正式な範囲判断につなげる。</li><li><strong>3点：</strong>費用制約を考える点は妥当だが、全要求と複数案の比較より先に縮小を仮定しており、スポンサーの判断材料が不足する。</li><li><strong>0点：</strong>レビュー事項として残すだけでは優先順位・影響・制約を比較できず、医療側の希望を正式な設計基準と扱う合意もない。</li></ol></details>
 </div>
 <div class="quiz-question" id="TOGAF-059-Q03">
 <h3>第3問　Architecture Vision</h3><p>複数星系に影響する構想だが、対象範囲・成功基準・スポンサーの承認がまだ明確でない。次の行動はどれか。</p>
-<ol class="quiz-options" type="A"><li>対象を全星域に拡大したVisionを先に発表する</li><li>方式の詳細設計に入り、後から評議会へ承認を求める</li><li>目的だけ口頭で伝え、範囲や責任を決めないまま作業開始を促す</li><li>目的・範囲・成功基準・制約を整え、スポンサーへ承認を求める</li></ol>
+<ol class="quiz-options" type="A"><li>将来拡張を含む候補範囲を作業仮説として示し、合意前に全星域を対象とは記さない</li><li>受入条件の案を使って方式の詳細設計を進め、作業範囲は設計後に評議会へ諮る</li><li>目的と成功基準の案をまとめ、境界の合意前に影響調査だけ先行して依頼する</li><li>目的・範囲・成功基準・制約を整え、スポンサーへ承認を求める</li></ol>
 <details class="quiz-answer" data-scores="A:1;B:0;C:3;D:5"><summary>配点と各案の評価</summary>
-<p><strong>最善案：D（5点）</strong>。Visionと作業範囲を関係者・成功基準・制約に基づきまとめ、スポンサーの判断へ付す。</p><ol class="quiz-reasons" type="A"><li><strong>1点：</strong>将来の拡張案を検討できるが、未承認の範囲を既定事実にしている。</li><li><strong>0点：</strong>詳細案の材料にはなるが、権限者の指示と範囲合意より先に実装寄りの設計へ進む。</li><li><strong>3点：</strong>目的共有は出発点になるが、作業合意や責任が曖昧で実行を統制しにくい。</li><li><strong>5点：</strong>Visionと作業範囲を関係者・成功基準・制約に基づきまとめ、スポンサーの判断へ付す。</li></ol></details>
+<p><strong>最善案：D（5点）</strong>。Visionと作業範囲を関係者・成功基準・制約に基づきまとめ、スポンサーの判断へ付す。</p><ol class="quiz-reasons" type="A"><li><strong>1点：</strong>将来拡張を検討する姿勢はあるが、作業仮説の管理だけでは現在範囲・成功条件・スポンサーの判断を整えられない。</li><li><strong>0点：</strong>受入条件は設計材料になるものの、範囲合意より先に詳細化すると未承認の依存や作業を既定化する。</li><li><strong>3点：</strong>目的と成功基準を明確にする点は有用だが、境界と作業合意をスポンサーに確認する前に調査を始めるため、対象の決定が不足する。</li><li><strong>5点：</strong>Visionと作業範囲を関係者・成功基準・制約に基づきまとめ、スポンサーの判断へ付す。</li></ol></details>
 </div>
 <div class="quiz-question" id="TOGAF-059-Q04">
 <h3>第4問　B/C/D領域横断設計</h3><p>配送IDが星系ごとに異なり、交換アプリも重複している。要求仕様は合意済みだが、具体設計は承認前である。適切な設計進行はどれか。</p>
-<ol class="quiz-options" type="A"><li>技術基盤の更新だけを設計し、他領域の影響は実装後に調べる</li><li>一社の製品を選び、そのデータ定義に各星系を合わせる</li><li>アプリ統合を行ってから業務責任やIDの意味を決める</li><li>要求に基づき、データ・業務・アプリ・技術を横断して候補を比較する</li></ol>
+<ol class="quiz-options" type="A"><li>技術基盤の更新だけを設計し、他領域の影響は実装後に調べる</li><li>要求を踏まえた共通データ定義を候補化し、交換アプリは各星系で維持する</li><li>アプリ統合を行ってから業務責任やIDの意味を決める</li><li>要求に基づき、データ・業務・アプリ・技術を横断して候補を比較する</li></ol>
 <details class="quiz-answer" data-scores="A:0;B:3;C:1;D:5"><summary>配点と各案の評価</summary>
-<p><strong>最善案：D（5点）</strong>。要求からBDATの関係と地域制約を横断して比較し、承認前の候補を適切に扱う。</p><ol class="quiz-reasons" type="A"><li><strong>0点：</strong>通信問題の可能性だけに絞り、既知のデータ・業務・アプリの差を考慮しない。</li><li><strong>3点：</strong>統合・標準化の候補は検討できるが、製品がデータ意味や業務を決める前提になっている。</li><li><strong>1点：</strong>一つの領域を先行させると、責任と意味が未確定なまま設計が固定される。</li><li><strong>5点：</strong>要求からBDATの関係と地域制約を横断して比較し、承認前の候補を適切に扱う。</li></ol></details>
+<p><strong>最善案：D（5点）</strong>。要求からBDATの関係と地域制約を横断して比較し、承認前の候補を適切に扱う。</p><ol class="quiz-reasons" type="A"><li><strong>0点：</strong>通信問題の可能性だけに絞り、既知のデータ・業務・アプリの差を考慮しない。</li><li><strong>3点：</strong>要求を共通定義へ結び付ける案は前進だが、交換アプリの重複を保つ前提では情報の責任・交換設計を含む比較にならない。</li><li><strong>1点：</strong>一つの領域を先行させると、責任と意味が未確定なまま設計が固定される。</li><li><strong>5点：</strong>要求からBDATの関係と地域制約を横断して比較し、承認前の候補を適切に扱う。</li></ol></details>
 </div>
 <div class="quiz-question" id="TOGAF-059-Q05">
 <h3>第5問　E/F/G移行</h3><p>WP-01とWP-02がWP-03の前提で、WP-04/05は後続である。切替え失敗の影響が大きい場合の計画はどれか。</p>
-<ol class="quiz-options" type="A"><li>全パッケージを同日に一斉切替えし、依存確認は完了後に行う</li><li>WP-04だけ先行し、必要な認可基盤は後から整備する</li><li>依存・受入条件・試験・切戻しを計画してガバナンスへ渡す</li><li>WP-01〜03を一つの作業名にまとめ、費用と責任者は書かない</li></ol>
+<ol class="quiz-options" type="A"><li>全パッケージを同日に切替え、依存は事前に確認するが、切戻し条件は運用側へ任せる</li><li>WP-04を先行する移行候補として比較し、認可基盤の準備は実装前の条件にする</li><li>依存・受入条件・試験・切戻しを計画してガバナンスへ渡す</li><li>WP-01〜03を連続した一つの移行単位として整理し、個別費用・責任者は次の計画で確定する</li></ol>
 <details class="quiz-answer" data-scores="A:0;B:1;C:5;D:3"><summary>配点と各案の評価</summary>
 <p><strong>最善案：C（5点）</strong>。依存・受入・試験・切戻しを定義し、実装統制に必要な情報を保つ。</p><ol class="quiz-reasons" type="A">
-<li><strong>0点：</strong>依存と復旧可能性を確認せず一斉切替えするため、影響の大きい失敗への対応が弱い。</li>
-<li><strong>1点：</strong>段階的に見えるが、認可の前提を欠き、WP-02からの依存に反する。</li>
+<li><strong>0点：</strong>依存確認はあるものの、影響が大きい切替えで切戻し条件を移行計画に含めず、復旧判断が運用側へ曖昧に残る。</li>
+<li><strong>1点：</strong>認可基盤を前提に含める工夫はあるが、WP-01/02からWP-03を経る既知の依存に反してWP-04を先行させている。</li>
 <li><strong>5点：</strong>依存・受入・試験・切戻しを定義し、実装統制に必要な情報を保つ。</li>
-<li><strong>3点：</strong>まとめること自体は可能でも、責任・コスト・依存を隠すと統治しにくい。</li>
+<li><strong>3点：</strong>連続作業としてまとめると全体調整はしやすいが、個別費用・担当・受入条件を次段階へ先送りすると、依存を追えても実装可否を判断しにくい。</li>
 </ol></details>
 </div>
 <div class="quiz-question" id="TOGAF-059-Q06">
-<h3>第6問　Phase Hの変更</h3><p>SITE-04は既存三拠点と異なる同意制度を持つ。提案REQ-08が届いたが影響評価は始まったばかりである。次の行動はどれか。</p>
-<ol class="quiz-options" type="A"><li>既存三拠点の承認版を上書きし、同じ導入を開始する</li><li>影響を調べ、必要なら新しい作業をスポンサーへ提案する</li><li>REQ-08を保留登録し、提案元へ影響評価と次の判断時期を伝える</li><li>同意制度の影響を評価した後、アーキテクト自身が実装を承認する</li></ol>
+<h3>第6問　Phase Hの変更</h3><p>第053話で、SITE-04の異なる同意制度と提案REQ-08の影響を評価したART-16が作成・承認された。REQ-08の追加範囲と実装判断は未承認である。次に行うことはどれか。</p>
+<ol class="quiz-options" type="A"><li>REQ-08を既存版へ加え、全拠点の改修案を作って移行日を置く</li><li>ART-16を使って受入条件と必要作業を整理し、範囲・作業の承認を評議会へ提案する</li><li>REQ-08を提案状態に保ち、担当と判断期限をART-16へ記録する</li><li>ART-16を根拠に、アーキテクトが実装範囲と開始時期を決める</li></ol>
 <details class="quiz-answer" data-scores="A:0;B:5;C:3;D:1"><summary>配点と各案の評価</summary>
-<p><strong>最善案：B（5点）</strong>。変更を評価し、既存版を保ちながら権限者が範囲・作業を決めるよう提案する。</p><ol class="quiz-reasons" type="A"><li><strong>0点：</strong>同意制度と範囲が異なるのに既存承認を改変し、影響評価を飛ばしている。</li><li><strong>5点：</strong>変更を評価し、既存版を保ちながら権限者が範囲・作業を決めるよう提案する。</li><li><strong>3点：</strong>保留と説明責任は保つが、影響評価や新しい作業サイクルをスポンサーへ提案しておらず、次の判断を十分に整えない。</li><li><strong>1点：</strong>影響評価は適切な一歩だが、アーキテクト自身に実装認可の権限があると誤認しており、スポンサーや統治機関の判断を飛ばす。</li></ol></details>
+<p><strong>最善案：B（5点）</strong>。変更を評価し、既存版を保ちながら権限者が範囲・作業を決めるよう提案する。</p><ol class="quiz-reasons" type="A"><li><strong>0点：</strong>提案中のREQ-08を既存版と全拠点へ反映し、評価済みの影響と必要な範囲承認を飛ばして実施日まで置いている。</li><li><strong>5点：</strong>ART-16の既存評価を用いて同意条件・非劣化・関連要求への影響を整理し、範囲と必要作業を評議会へ提案する。設計上の審査は委任範囲に沿ってBoardへつなぐ。</li><li><strong>3点：</strong>提案状態を保ち、担当と判断期限を記録するのは有用な管理である。ただしART-16の分析を範囲・作業の判断材料として活用せず、評議会へ具体案を示していない。</li><li><strong>1点：</strong>ART-16を参照する点は適切だが、アーキテクトが実装範囲や開始時期を決める権限はなく、評議会やBoardの判断を飛ばしている。</li></ol></details>
 </div>
 <div class="quiz-question" id="TOGAF-059-Q07">
-<h3>第7問　要求管理</h3><p>新しい要求が既存の承認済み仕様と移行作業に影響する可能性がある。適切な進め方はどれか。</p>
-<ol class="quiz-options" type="A"><li>要求と影響を記録し、承認まで状態を追跡する</li><li>影響の大きさに関係なく即座に設計へ反映する</li><li>既存要求を削除して新要求へ置き換える</li><li>要求の出所を残さず、実装者へ口頭で伝える</li></ol>
+<h3>第7問　要求管理</h3><p>SITE-04から提案中のREQ-08が既存の承認済み仕様と移行作業に影響する可能性がある。適切な進め方はどれか。</p>
+<ol class="quiz-options" type="A"><li>要求の出所・関係・影響を記録し、承認まで状態を追跡する</li><li>設計候補にREQ-08を仮反映して比較し草案と明記するが、要求の出所や承認状態は設計記述に結び付けない</li><li>競合を避けるため既存要求を削除して新要求へ置き換え、旧版の根拠は別途保管する</li><li>要件の要点を実装者へ口頭で伝え、後で変更台帳をまとめる</li></ol>
 <details class="quiz-answer" data-scores="A:5;B:3;C:1;D:0"><summary>配点と各案の評価</summary>
 <p><strong>最善案：A（5点）</strong>。出所・関係・影響・状態を維持し、変更判断を受けるまで現行承認との境界を保つ。</p><ol class="quiz-reasons" type="A">
 <li><strong>5点：</strong>出所・関係・影響・状態を維持し、変更判断を受けるまで現行承認との境界を保つ。</li>
-<li><strong>3点：</strong>迅速に扱う意図はあるが、影響と承認を飛ばせば要求間の競合や範囲変更を見落とす。</li>
-<li><strong>1点：</strong>改訂前の根拠や履歴が失われ、どの判断に基づく設計か追跡できない。</li>
-<li><strong>0点：</strong>口頭だけでは要求と変更の追跡性・承認状態を維持できない。</li>
+<li><strong>3点：</strong>草案として影響を比べる点は役立つが、提案の出所・承認状態と設計記述を関連付けないと、誰が何を判断すべきか追跡しにくい。</li>
+<li><strong>1点：</strong>旧版を別保管する意図はあるが、既存要求を削除して置き換えると関係・優先度・判断履歴が切れやすい。</li>
+<li><strong>0点：</strong>後から台帳を作る間に要求の出所や変更判断が失われ、実装担当も正式状態を確認できない。</li>
 </ol></details>
 </div>
 <div class="quiz-question" id="TOGAF-059-Q08">
