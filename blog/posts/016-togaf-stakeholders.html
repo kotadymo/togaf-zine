@@ -3,14 +3,14 @@ Title: 【TOGAF】ステークホルダーと関心事｜全員の願いが一�
 Filename: 016-togaf-stakeholders.html
 Permalink: 016-togaf-stakeholders
 Description: TOGAFのステークホルダーと関心事を、医療・輸送・財務の利害が交差するアステラ星域の事例から学びます。
-Labels: TOGAF,エンタープライズアーキテクチャ,物語で学ぶTOGAF,ステークホルダー
+Labels: TOGAF,エンタープライズアーキテクチャ,物語で学ぶTOGAF,TOGAF Foundation,TOGAF Practitioner,要求・アーキテクチャビジョン
 Episode: 016
 Status: draft
 LO: 主担当 F7.1;P2.1;補助 F2.1（内訳）
 Data: ST-01;ST-02;ST-03;ST-04;ST-05;ST-06;ST-07;ST-08;ST-09
 Eyecatch: pending
 Icon status: fallback
-Review status: 第3稿独立最終レビュー済み。 詳細はdocs/review/third-draft-final-review.mdとthird-draft-quality-assessments.csv参照。X2202/KLP正規本文・実Bloggerテーマ未確認。
+Review status: 追加改稿・自己点検。独立再校閲、X2202/KLP正規本文、実Bloggerテーマ未確認。
 -->
 <div class="togaf-series-article">
 <h2 id="story">同じ配送を見ても、困りごとは違う</h2>
@@ -47,9 +47,9 @@ Review status: 第3稿独立最終レビュー済み。 詳細はdocs/review/thi
 <p>表では週次の遅延指標を医療・輸送の確認に使い、遠隔地域の受入を移行ゲートに置いた。速度と照合品質の両立は未決なので、候補案と必要な証拠を評議会へ提示する。財務の月次確認を投資承認と取り違えず、設計もその合意に先行させない。</p>
 
 <h2 id="quiz">理解度チェック</h2>
-<div class="quiz-question" id="TOGAF-016-Q01"><h3>第1問</h3><p>アーキテクチャ作業の開始時、ステークホルダーを特定する方法として最も適切なものはどれか。</p><ol class="quiz-options" type="A"><li>最終成果物の承認権限を持つ人だけを一覧にする</li><li>変更に関係する業務・情報・運用・資金などをたどり、影響を受ける人や組織も含めて記録する</li><li>実装チームが確定してから、開発者と運用者だけを登録する</li><li>全関係者の関心が一致するまで、利害の異なる人を一つの代表者にまとめる</li></ol><details class="quiz-answer" data-correct="B"><summary>正答・解説</summary><p><strong>正答：B</strong></p><ol class="quiz-reasons" type="A"><li>承認者だけでは、利用者、地域、データ責任者など影響を受ける人が漏れる。</li><li>関係範囲から広く洗い出すことで、受入や運用に必要な関係者を発見できる。</li><li>実装者が決まる前にも、設計の影響を受ける役割を特定できる。</li><li>利害の違いは記録して扱うものであり、一つに丸めると論点が失われる。</li></ol></details></div>
-<div class="quiz-question" id="TOGAF-016-Q02"><h3>第2問</h3><p>「遠隔地域でも通信断の間に受付を続けたい」という関心事を整理する際の考え方として適切なものはどれか。</p><ol class="quiz-options" type="A"><li>関心を持つ地域代表を、そのまま全体の投資承認者とみなす</li><li>この関心事を具体的な要求に変える前に、現場の要望を満たしそうな技術製品を選び、仕様と費用を先に固定する</li><li>関心事、受入責任、決定権を分け、具体的な満たす条件を関係者と明確にする</li><li>同様の関心を持つ人が少数なら、関係者一覧から除外する</li></ol><details class="quiz-answer" data-correct="C"><summary>正答・解説</summary><p><strong>正答：C</strong></p><ol class="quiz-reasons" type="A"><li>関心を持つことと投資承認権を持つことは異なる。</li><li>要求の意味を確かめず製品を選ぶと、必要条件と解決策を取り違える。</li><li>関心事を理解し、責任と権限を分けてから検証可能な条件にできる。</li><li>人数は関心事の重要性や地域の受入責任を決める基準ではない。</li></ol></details></div>
-<div class="quiz-question" id="TOGAF-016-Q03"><h3>第3問</h3><p>週次で遅延を確認し、投資と公的価値を月次で審査する計画を作る。まきが最初に行うとよいことはどれか。</p><ol class="quiz-options" type="A"><li>既存の会議日程に合わせて宛先と配布頻度を先に決め、各関係者の判断用途は後から調整する</li><li>関係者マップの影響度が高い順に連絡枠を割り当て、関心事や受入責任はレビュー時に確認する</li><li>スポンサーと財務担当で指標と配布頻度を決め、現場・遠隔拠点への共有内容は各責任者に任せる</li><li>各関係者の関心、必要な判断、情報の用途を対応付けて伝達方法を決める</li></ol><details class="quiz-answer" data-correct="D"><summary>正答・解説</summary><p><strong>正答：D</strong></p><ol class="quiz-reasons" type="A"><li>宛先や頻度を先に固定すると、関係者ごとに必要な判断材料や受入上の懸念を取りこぼす。</li><li>影響度は関与を考える材料だが、関心や受入責任を後回しにすると必要な対話を設計できない。</li><li>スポンサーと財務は投資・支出を確認する一方、現場や遠隔地域の業務・受入の観点を代替しない。</li><li>関心と判断時期を確認した上で、必要な対話・情報・フィードバックを計画できる。</li></ol></details></div>
+<div class="quiz-question" id="TOGAF-016-Q01"><h3>第1問</h3><p>アーキテクチャ作業の開始時、ステークホルダーを特定する方法として最も適切なものはどれか。</p><ol class="quiz-options" type="A"><li>最終成果物を承認する人、資金を承認する人を関係者一覧にする。</li><li>業務・情報・運用・資金の変更をたどり、影響を受ける人や組織も記録する。</li><li>実装チームを確定して開発者・運用者を特定し、設計審査に参加してもらう。</li><li>全関係者の関心が一致するまで、利害の異なる人を一つの代表者にまとめる。</li></ol><details class="quiz-answer" data-correct="B"><summary>正答・解説</summary><p><strong>正答：B</strong></p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>承認者だけでは、利用者、地域、データ責任者など影響を受ける人が漏れる。</li><li><strong>正解：</strong>関係範囲から広く洗い出すことで、受入や運用に必要な関係者を発見できる。</li><li><strong>不正解：</strong>実装者が決まる前にも、設計の影響を受ける役割を特定できる。</li><li><strong>不正解：</strong>利害の違いは記録して扱うものであり、一つに丸めると論点が失われる。</li></ol></details></div>
+<div class="quiz-question" id="TOGAF-016-Q02"><h3>第2問</h3><p>「遠隔地域でも通信断の間に受付を続けたい」という関心事を整理する際の考え方として適切なものはどれか。</p><ol class="quiz-options" type="A"><li>関心を持つ地域代表を、そのまま全体の投資承認者とみなす。</li><li>この関心事を具体的な要求に変える前に、現場の要望を満たしそうな技術製品を選び、仕様と費用を先に固定する。</li><li>関心事、受入責任、決定権を分け、具体的な満たす条件を関係者と明確にする。</li><li>同様の関心を持つ人が少数なら、関係者一覧から除外する。</li></ol><details class="quiz-answer" data-correct="C"><summary>正答・解説</summary><p><strong>正答：C</strong></p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>関心を持つことと投資承認権を持つことは異なる。</li><li><strong>不正解：</strong>要求の意味を確かめず製品を選ぶと、必要条件と解決策を取り違える。</li><li><strong>正解：</strong>関心事を理解し、責任と権限を分けてから検証可能な条件にできる。</li><li><strong>不正解：</strong>人数は関心事の重要性や地域の受入責任を決める基準ではない。</li></ol></details></div>
+<div class="quiz-question" id="TOGAF-016-Q03"><h3>第3問</h3><p>週次で遅延を確認し、投資と公的価値を月次で審査する計画を作る。まきが最初に行うとよいことはどれか。</p><ol class="quiz-options" type="A"><li>既存の会議日程に合わせて宛先と配布頻度を先に決め、各関係者の判断用途は後から調整する。</li><li>関係者マップの影響度が高い順に連絡枠を割り当て、関心事や受入責任はレビュー時に確認する。</li><li>スポンサーと財務担当で指標と配布頻度を決め、現場・遠隔拠点への共有内容は各責任者に任せる。</li><li>各関係者の関心、必要な判断、情報の用途を対応付けて伝達方法を決める。</li></ol><details class="quiz-answer" data-correct="D"><summary>正答・解説</summary><p><strong>正答：D</strong></p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>宛先や頻度を先に固定すると、関係者ごとに必要な判断材料や受入上の懸念を取りこぼす。</li><li><strong>不正解：</strong>影響度は関与を考える材料だが、関心や受入責任を後回しにすると必要な対話を設計できない。</li><li><strong>不正解：</strong>スポンサーと財務は投資・支出を確認する一方、現場や遠隔地域の業務・受入の観点を代替しない。</li><li><strong>正解：</strong>関心と判断時期を確認した上で、必要な対話・情報・フィードバックを計画できる。</li></ol></details></div>
 
 <h2 id="recap">まきと支援ナビゲーターの振り返り</h2>
 <div class="dialogue"><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">賛否の票数ではなく、各関係者の関心事・受入責任・決定権を分け、医療の時間、輸送の誤配送防止、地域の継続、財務の上限を同じ表に残します。まだ12時間の内訳と両立案の実現性は未検証です。</p></div></div><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">その未決を保ったまま、次は評議会と保護担当の関心に合わせて、同じ設計をどのビューで示すか考えよう。</p></div></div></div>

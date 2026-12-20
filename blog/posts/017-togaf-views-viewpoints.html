@@ -3,14 +3,14 @@ Title: 【TOGAF】ビューとビューポイント｜同じ銀河を違う視�
 Filename: 017-togaf-views-viewpoints.html
 Permalink: 017-togaf-views-viewpoints
 Description: ステークホルダーの関心事に応えるアーキテクチャビューとビューポイントの違いを学びます。
-Labels: TOGAF,エンタープライズアーキテクチャ,物語で学ぶTOGAF,ビュー
+Labels: TOGAF,エンタープライズアーキテクチャ,物語で学ぶTOGAF,TOGAF Foundation,TOGAF Practitioner,要求・アーキテクチャビジョン
 Episode: 017
 Status: draft
 LO: 主担当 F7.1;P2.2
 Data: ST-01;ST-08;OBJ-01;DAT-04
 Eyecatch: pending
 Icon status: fallback
-Review status: 第3稿独立最終レビュー済み。 詳細はdocs/review/third-draft-final-review.mdとthird-draft-quality-assessments.csv参照。X2202/KLP正規本文・実Bloggerテーマ未確認。
+Review status: 追加改稿・自己点検。独立再校閲、X2202/KLP正規本文、実Bloggerテーマ未確認。
 -->
 <div class="togaf-series-article">
 <h2 id="story">一枚の図では答えきれない</h2>
@@ -44,9 +44,9 @@ Review status: 第3稿独立最終レビュー済み。 詳細はdocs/review/thi
 <p>表では、評議会向けに配送時間の範囲・基準時点と費用を示し、保護担当向けには同じ配送データを扱う役割と制御状態を示す。資料間で共通の識別子と状態を照合し、未確定の統制を承認済みと見せない。</p>
 
 <h2 id="quiz">理解度チェック</h2>
-<div class="quiz-question" id="TOGAF-017-Q01"><h3>第1問</h3><p>アーキテクチャビューとビューポイントの関係として適切な説明はどれか。</p><ol class="quiz-options" type="A"><li>ビューは個別の表現で、ビューポイントは関心や表現の約束を定める</li><li>ビューは関心や記号・表現の規則を定め、ビューポイントは規則に沿って対象を描いた個別の図である</li><li>両者は同じ意味であり、どちらか一方の名前を使えばよい</li><li>ビューポイントは設計承認者の役職名を示す</li></ol><details class="quiz-answer" data-correct="A"><summary>正答・解説</summary><p><strong>正答：A</strong></p><ol class="quiz-reasons" type="A"><li>個別対象を表したビューと、それを作る・読む約束であるビューポイントを区別している。</li><li>説明が逆である。規則がビューポイント、個別の表現がビューである。</li><li>関連はするが役割が異なり、同義語として扱えない。</li><li>決定権はガバナンス上の役割であり、ビューポイントの定義ではない。</li></ol></details></div>
-<div class="quiz-question" id="TOGAF-017-Q02"><h3>第2問</h3><p>評議会とセキュリティ責任者に資料を用意する。関心事への対応として最も適切な考え方はどれか。</p><ol class="quiz-options" type="A"><li>一つの共通ビューに目標・費用・アクセス制御をすべて載せ、同じ詳細度で両者に配る</li><li>読み手別に図を分けるが、各担当が用語や指標を使いやすい定義で個別に設定する</li><li>機密情報の保護を優先し、セキュリティ詳細だけでなくリスク要約も評議会には示さない</li><li>読み手と判断に合わせて表現を選び、指標の定義や設計要素の整合は共有する</li></ol><details class="quiz-answer" data-correct="D"><summary>正答・解説</summary><p><strong>正答：D</strong></p><ol class="quiz-reasons" type="A"><li>共通の設計要素は必要だが、詳細を一律にすると読み手の判断に不要な情報が混ざり、要点をつかみにくい。</li><li>ビューを分けても用語や指標が異なると、同じ設計要素を別のものと解釈するおそれがある。</li><li>機密情報の詳細を制限することはできるが、投資判断に必要なリスクと統制の概要まで伏せると判断材料が不足する。</li><li>各読み手に必要な表現を用意しながら、共通する設計の意味と指標を照合できる。</li></ol></details></div>
-<div class="quiz-question" id="TOGAF-017-Q03"><h3>第3問</h3><p>ある図で記号の意味が読者によって異なって解釈された。まきが改善する方法として最も適切なのはどれか。</p><ol class="quiz-options" type="A"><li>既存の色分け凡例を流用し、今回の関心に関する記号の定義や適用範囲は各読者の慣例に任せる</li><li>一枚の図に全関係者の関心事と記号を詰め込み、個別のビューは作らない</li><li>表現の約束を明記し、関心事、記号、範囲、未確定事項を読者と確認する</li><li>読み手ごとに図と記号を変え、図どうしの対応は必要になった時に口頭で補う</li></ol><details class="quiz-answer" data-correct="C"><summary>正答・解説</summary><p><strong>正答：C</strong></p><ol class="quiz-reasons" type="A"><li>今回の関心に関する記号の定義や適用範囲を読者の慣例に任せるため、解釈の不一致が残る。</li><li>一枚に情報を詰めると関心に必要な部分が埋もれ、判断に必要な詳細度を調整できない。</li><li>表現の約束と境界を読者と確認し、誤読や未確定内容の推測を減らせる。</li><li>個別の表現は可能だが、対応関係を口頭に頼ると版をまたいだ一貫性と追跡性が保ちにくい。</li></ol></details></div>
+<div class="quiz-question" id="TOGAF-017-Q01"><h3>第1問</h3><p>アーキテクチャビューとビューポイントの関係として適切な説明はどれか。</p><ol class="quiz-options" type="A"><li>ビューは個別の表現で、ビューポイントは関心や表現の約束を定める。</li><li>ビューは関心や記号・表現の規則を定め、ビューポイントは規則に沿って対象を描いた個別の図である。</li><li>両者は同じ意味であり、どちらか一方の名前を使えばよい。</li><li>ビューポイントは設計承認者の役職名を示す。</li></ol><details class="quiz-answer" data-correct="A"><summary>正答・解説</summary><p><strong>正答：A</strong></p><ol class="quiz-reasons" type="A"><li><strong>正解：</strong>個別対象を表したビューと、それを作る・読む約束であるビューポイントを区別している。</li><li><strong>不正解：</strong>説明が逆である。規則がビューポイント、個別の表現がビューである。</li><li><strong>不正解：</strong>関連はするが役割が異なり、同義語として扱えない。</li><li><strong>不正解：</strong>決定権はガバナンス上の役割であり、ビューポイントの定義ではない。</li></ol></details></div>
+<div class="quiz-question" id="TOGAF-017-Q02"><h3>第2問</h3><p>評議会とセキュリティ責任者に資料を用意する。関心事への対応として最も適切な考え方はどれか。</p><ol class="quiz-options" type="A"><li>一つの共通ビューに目標・費用・アクセス制御をすべて載せ、同じ詳細度で両者に配る。</li><li>読み手別に図を分けるが、各担当が用語や指標を使いやすい定義で個別に設定する。</li><li>機密情報の保護を優先し、セキュリティ詳細だけでなくリスク要約も評議会には示さない。</li><li>読み手と判断に合わせて表現を選び、指標の定義や設計要素の整合は共有する。</li></ol><details class="quiz-answer" data-correct="D"><summary>正答・解説</summary><p><strong>正答：D</strong></p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>共通の設計要素は必要だが、詳細を一律にすると読み手の判断に不要な情報が混ざり、要点をつかみにくい。</li><li><strong>不正解：</strong>ビューを分けても用語や指標が異なると、同じ設計要素を別のものと解釈するおそれがある。</li><li><strong>不正解：</strong>機密情報の詳細を制限することはできるが、投資判断に必要なリスクと統制の概要まで伏せると判断材料が不足する。</li><li><strong>正解：</strong>各読み手に必要な表現を用意しながら、共通する設計の意味と指標を照合できる。</li></ol></details></div>
+<div class="quiz-question" id="TOGAF-017-Q03"><h3>第3問</h3><p>ある図で記号の意味が読者によって異なって解釈された。まきが改善する方法として最も適切なのはどれか。</p><ol class="quiz-options" type="A"><li>既存の色分け凡例を流用し、今回の関心に関する記号の定義や適用範囲は各読者の慣例に任せる。</li><li>一枚の図に全関係者の関心事と記号を詰め込み、個別のビューは作らない。</li><li>表現の約束を明記し、関心事、記号、範囲、未確定事項を読者と確認する。</li><li>読み手ごとに図と記号を変え、図どうしの対応は必要になった時に口頭で補う。</li></ol><details class="quiz-answer" data-correct="C"><summary>正答・解説</summary><p><strong>正答：C</strong></p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>今回の関心に関する記号の定義や適用範囲を読者の慣例に任せるため、解釈の不一致が残る。</li><li><strong>不正解：</strong>一枚に情報を詰めると関心に必要な部分が埋もれ、判断に必要な詳細度を調整できない。</li><li><strong>正解：</strong>表現の約束と境界を読者と確認し、誤読や未確定内容の推測を減らせる。</li><li><strong>不正解：</strong>個別の表現は可能だが、対応関係を口頭に頼ると版をまたいだ一貫性と追跡性が保ちにくい。</li></ol></details></div>
 
 <h2 id="recap">まきと支援ナビゲーターの振り返り</h2>
 <div class="dialogue"><div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">一枚に全部描くのではなく、関心に答えるビューを用意し、ビューポイントで読み方を合わせるのですね。</p></div></div><div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">そう。次は個別の図を作る前に、業務の困りごとと望む結果を一つのシナリオとして掘り下げる。</p></div></div></div>
