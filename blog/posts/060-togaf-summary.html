@@ -8,10 +8,10 @@ Episode: 060
 Status: draft
 LO: 復習・補助（F1-F8;P1-P8）
 LO evidence: F1/F2 and P1-P2=#series-map/#TOGAF-060-Q02; F3-F7 and P3-P5=#series-map/#concept-3; F6/P6-P7=#concept-2/#TOGAF-060-Q03; F8=blog/posts/057-togaf-certification-study.html#concept-1; blog/posts/057-togaf-certification-study.html#concept-2; blog/posts/057-togaf-certification-study.html#concept-3; P8=blog/posts/025-togaf-capability-map.html#concept-2; blog/posts/026-togaf-value-stream.html#concept-2; blog/posts/027-togaf-organization-map.html#concept-1; blog/posts/028-togaf-information-map.html#concept-1; blog/posts/029-togaf-business-gap.html#concept-2
-Data: CR-01;DEC-05;GAP-03;GAP-05;OBJ-01;OBJ-02;OBJ-03;OBJ-04;REQ-01;REQ-02;REQ-03;REQ-04;REQ-05;REQ-06;REQ-07;REQ-08;SITE-03;SITE-04;TA-02
+Data: ART-16;CR-01;DEC-05;GAP-03;GAP-05;OBJ-01;OBJ-02;OBJ-03;OBJ-04;REQ-01;REQ-02;REQ-03;REQ-04;REQ-05;REQ-06;REQ-07;REQ-08;SITE-03;SITE-04;TA-02
 Eyecatch: pending（別工程）
 Icon status: fallback（TOGAF専用画像未確認）
-Review status: 第2稿本文・設問の独立再校閲済み。品質評価表参照。X2202/KLP正規本文・実Bloggerテーマ未確認。
+Review status: 第3稿独立最終レビュー済み。 詳細はdocs/review/third-draft-final-review.mdとthird-draft-quality-assessments.csv参照。X2202/KLP正規本文・実Bloggerテーマ未確認。
 -->
 <div class="togaf-series-article">
 <h2 id="story">初期目標と模擬成果を照合する</h2>
@@ -61,7 +61,7 @@ Review status: 第2稿本文・設問の独立再校閲済み。品質評価表�
 <p>変更要求が来たときは、起点・影響範囲・関係する要求・ギャップ・作業パッケージ・リスクを調べる。変化が既存のビジョンや範囲を越えるなら、変更管理を通じて新しいアーキテクチャ作業を依頼し、必要なADM反復または新サイクルを定める。小さな変更であれば、影響と権限に応じて既存のガバナンス内で扱える場合もある。変更すべてに全フェーズを最初から実施すると決めつけるのではなく、変更の範囲と統治規則に合わせる。</p><p>最後に、学びを再利用可能な形で残す。判断の根拠、測定定義、承認者、期限付き例外、移行時の注意点は、次のチームが利用できる。記録を残す目的は前の設計を永久に固定することではなく、何を前提にどの決定をしたかを理解し、変化に応じて改訂することだ。EAは一つの完成図ではなく、価値と変革をつなぐ継続的な活動として機能する。</p>
 <p>引継ぎには、決定済み事項と未解決事項を分け、担当者、次の判断者、見直しの契機を添える。提案や仮定を承認版に混ぜず、再利用する設計にも版・適用範囲・再確認すべき前提を付ける。これにより次のサイクルは必要な部分から開始できる。</p>
 <h2 id="practice">実務例・図解</h2>
-<p>次表は初期三拠点の指標を同じ定義で並べた模擬データである。TA-02受入を仮定した学習用の値で、実測結果ではない。SITE-04は含めない。</p>
+<p>次表はTA-02受入を仮定した初期三拠点の学習用模擬値で、実測やSITE-04の結果ではない。</p>
 <div class="table-scroll" tabindex="0" role="region" aria-label="初期値・目標・模擬最終値（架空）"><table><caption>初期値・目標・模擬最終値（架空）</caption><thead><tr><th scope="col">指標</th><th scope="col">初期</th><th scope="col">目標</th><th scope="col">模擬最終</th><th scope="col">確認点</th></tr></thead><tbody>
 <tr><th scope="row">受付から発送までの中央値</th><td>12時間</td><td>6時間以下</td><td>5.5時間</td><td>緊急受付全件、同期間の中央値</td></tr>
 <tr><th scope="row">重複配送レコード率</th><td>8%</td><td>1%以下</td><td>0.8%</td><td>余剰重複レコード÷全レコード</td></tr>
@@ -82,48 +82,48 @@ Review status: 第2稿本文・設問の独立再校閲済み。品質評価表�
 <h3>第1問　便益確認</h3><p>架空の模擬最終値が目標を上回ったと報告する前に、最も重要な確認はどれか。</p>
 <ol class="quiz-options" type="A">
 <li>初期値と同じ指標定義・対象・測定期間で比較でき、値の出所が明確か確認する</li>
-<li>初期・最終値の指標名だけを合わせ、母集団と測定期間は各時点の記録で比較する</li>
-<li>測定期間を最終値が良くなるように変更し、初期値はそのまま比較する</li>
-<li>目標の単位を変えて、実績を目標より良く見せる</li>
+<li>指標定義と期間はそろえるが、最終値では参加が遅れた一拠点を母集団から除く</li>
+<li>同じ対象・期間を使うが、初期値は中央値、最終値は平均値で集計する</li>
+<li>対象と定義は保つが、初期は繁忙月、最終は閑散月の値を並べる</li>
 </ol>
 <details class="quiz-answer" data-correct="A"><summary>正答・解説</summary>
 <p><strong>正答：A</strong>。指標の定義、母集団、期間、出所を揃えなければ、初期値との比較が信頼できない。</p><ol class="quiz-reasons" type="A">
 <li><strong>正解：</strong>指標の定義、母集団、期間、出所を揃えなければ、初期値との比較が信頼できない。</li>
-<li><strong>不正解：</strong>指標名が同じでも、対象や期間が異なる記録をそのまま比べると測定条件の差を見落とす。</li>
-<li><strong>不正解：</strong>期間が異なれば同じ条件での比較にならず、便益の有無を誤解させる。</li>
-<li><strong>不正解：</strong>異なる単位への変更は比較を不正確にし、実績を誤って示すことになる。</li>
+<li><strong>不正解：</strong>期間をそろえても母集団を一拠点減らせば条件が変わり、全拠点での成果とは言えない。</li>
+<li><strong>不正解：</strong>同じ対象・期間でも中央値と平均値は別の集計定義であり、外れ値の影響を含む比較が変わる。</li>
+<li><strong>不正解：</strong>対象や定義が同じでも繁忙度が違う期間を比べると、季節要因と施策効果を区別しにくい。</li>
 </ol></details>
 </div>
 <div class="quiz-question" id="TOGAF-060-Q02">
 <h3>第2問　承認状態と未決事項</h3><p>REQ-08は提案中で、REQ-01〜07の初期三拠点向け設計が承認済みである。記録の扱いとして適切なのはどれか。</p>
 <ol class="quiz-options" type="A">
-<li>REQ-08を承認版へ追記し、次回レビューでまとめて承認を得る前提で共有する</li>
-<li>承認済み設計の版を保持し、REQ-08を影響評価と未決状態に関連付ける</li>
-<li>承認済み版を削除し、提案だけを唯一の記録として残す</li>
-<li>新加盟星の要求なので、既存の同意条件とセキュリティ要件は除外する</li>
+<li>承認版を保ち、REQ-08を受付台帳に記録するが、設計との関係付けは採択後に行う</li>
+<li>承認済み設計の版を保持し、REQ-08を影響評価・未決状態・審査先に関連付ける</li>
+<li>ART-16に影響評価を分けて記録し、提案の受領をもって実装版へ追記する</li>
+<li>既存の同意条件を保持するが、既存のセキュリティ条件の適用確認は稼働後に行う</li>
 </ol>
 <details class="quiz-answer" data-correct="B"><summary>正答・解説</summary>
 <p><strong>正答：B</strong>。既存の承認範囲を保ちながら、提案・影響・次の審査を追跡できる。</p><ol class="quiz-reasons" type="A">
-<li><strong>不正解：</strong>レビュー前に承認版へ追記すると、提案と承認済み範囲が混ざり、現行状態を誤って表す。</li>
+<li><strong>不正解：</strong>受付台帳の記録は有用だが、設計との関係を切ったままでは影響や依存を確認できない。</li>
 <li><strong>正解：</strong>既存の承認範囲を保ちながら、提案・影響・次の審査を追跡できる。</li>
-<li><strong>不正解：</strong>旧版を削除すると、何をどの条件で承認したか再現できない。</li>
-<li><strong>不正解：</strong>新加盟星固有の同意条件を調べる必要があり、既存のセキュリティ要件を無条件で外せない。</li>
+<li><strong>不正解：</strong>影響評価は必要だが、受領は承認ではなく、実装版へ先行反映すると提案状態を誤認させる。</li>
+<li><strong>不正解：</strong>同意条件を維持しても、既存のセキュリティ条件は設計時に適用を確認しなければならない。</li>
 </ol></details>
 </div>
 <div class="quiz-question" id="TOGAF-060-Q03">
 <h3>第3問　継続的EA改善</h3><p>初期三拠点の成果レビュー後、新加盟星から別の同意制度を含む要求が届いた。次のサイクルとして最も適切なのはどれか。</p>
 <ol class="quiz-options" type="A">
-<li>既存ロードマップの対象範囲を確認し、新加盟星へ先に適用して差分を後から記録する</li>
-<li>初期三拠点の成果報告を取り消し、全履歴を未承認に戻す</li>
-<li>変更の範囲と影響を評価し、権限者の合意を得て新しい作業・反復を定める</li>
-<li>新要求が届いた時点で、アーキテクトが導入を承認する</li>
+<li>既存ロードマップを新加盟星に当てはめ、同意制度の差は小規模導入後に評価する</li>
+<li>既存実績と承認版は保ち、新要求を次期候補に記録するが影響評価は計画承認後に行う</li>
+<li>範囲・同意条件・サービス影響を評価し、権限者の合意を得て新しい作業・反復を定める</li>
+<li>同意・技術影響を評価し、委任予算内ならアーキテクトが暫定導入を承認して後日報告する</li>
 </ol>
 <details class="quiz-answer" data-correct="C"><summary>正答・解説</summary>
 <p><strong>正答：C</strong>。変更影響を調べ、範囲と目標への影響に応じてスポンサーやBoardの判断を受け、適切な活動を計画する。</p><ol class="quiz-reasons" type="A">
-<li><strong>不正解：</strong>新しい同意条件を評価する前に同じ設計を適用するため、範囲・リスク・要求を無視する。</li>
-<li><strong>不正解：</strong>新要求は既存実績を無効化しない。履歴を戻す理由はなく、既存範囲と分けて扱う。</li>
-<li><strong>正解：</strong>変更影響を調べ、範囲と目標への影響に応じてスポンサーやBoardの判断を受け、適切な活動を計画する。</li>
-<li><strong>不正解：</strong>アーキテクトは分析・提案できるが、投資や範囲の承認権者ではない。</li>
+<li><strong>不正解：</strong>既存設計を参考にできても、同意条件を導入後に調べる順序では新しい範囲とリスクを先送りする。</li>
+<li><strong>不正解：</strong>既存実績と承認版を保つ点は適切だが、計画承認後まで影響評価を遅らせると判断材料を欠く。</li>
+<li><strong>正解：</strong>新しい同意制度とサービス目標への影響を調べ、スポンサーやBoardの判断を受けたうえで次の範囲・作業・反復を定める。</li>
+<li><strong>不正解：</strong>影響分析は有用でも、予算内という条件だけで導入範囲や同意要件の承認権限は生じない。</li>
 </ol></details>
 </div>
 <h2 id="recap">まきと支援ナビゲーターの振り返り</h2>

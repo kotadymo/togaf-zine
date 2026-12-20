@@ -10,7 +10,7 @@ LO: 主担当 F7.1;P2.2
 Data: ST-01;ST-08;OBJ-01;DAT-04
 Eyecatch: pending
 Icon status: fallback
-Review status: 第2稿本文・設問の独立再校閲済み。品質評価表参照。X2202/KLP正規本文・実Bloggerテーマ未確認。
+Review status: 第3稿独立最終レビュー済み。 詳細はdocs/review/third-draft-final-review.mdとthird-draft-quality-assessments.csv参照。X2202/KLP正規本文・実Bloggerテーマ未確認。
 -->
 <div class="togaf-series-article">
 <h2 id="story">一枚の図では答えきれない</h2>
@@ -23,7 +23,7 @@ Review status: 第2稿本文・設問の独立再校閲済み。品質評価表�
 <div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">設計を分裂させるのではなく、同じ設計を異なる問いに答える形で表現する。実際に作った表現がビューで、そのビューを作るための視点や規則がビューポイントだ。図に含めない情報は、読み手に範囲を伝えよう。</p></div></div>
 <div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">分かりました。評議会には初期三拠点の配送目標、月次費用、段階移行の関係を示し、保護担当には機密データ、利用役割、監査と制御を示します。同じ指標の定義と設計要素を参照し、資料ごとに対象・時点・省略範囲も書きます。</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">そう。どの関心に答えるかを明示し、記号や用語の意味、必要な詳細度、読み方をそろえよう。図に描かれていないことまで保証する資料ではない点も伝える。数値の対象範囲や測定時点が違えば、二つのビューの比較も誤る。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">では、評議会用と保護担当用の資料の対応表を作ります。各ビューに受け手の問い、共通の設計要素、時点、省略事項を併記し、変更時に片方だけ古くならないよう照合します。未確定の制御は承認済みと書かず、確認先も示します。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">評議会用と保護担当用の資料を分けつつ、共通の設計要素と状態は照合します。各資料の範囲や時点も示し、未確定の制御は承認済みとせず確認先を記します。図表の参照元と更新責任者もそろえます。</p></div></div></div>
 
 <h2 id="explanation">専門解説：関心事からビューを設計する</h2>
 <h3 id="concept-1"><span id="LO-F7.1"></span>1. ビューは特定の関心に向けた表現</h3>
@@ -36,8 +36,7 @@ Review status: 第2稿本文・設問の独立再校閲済み。品質評価表�
 <p>ビューを選ぶ前に、関係者とその関心事を特定し、何を理解・判断できればよいかを明確にする。複数の関係者が同じ関心を持つ場合、同じビューを共有できることがある。逆に一人の関係者が予算、リスク、運用など複数の関心を持つなら、別々のビューを組み合わせることもある。</p>
 <p>ビューの品質は見た目だけで決まらない。関心事への適合、正確さ、必要な詳細度、他のビューとの整合、更新のしやすさ、読み手の理解可能性を考える。異なるビューで異なる指標の定義や対象期間を使えば比較を誤るので、指標の定義と範囲を共有する。正式な承認は、ビューの作成者ではなく、定められた役割とガバナンスの手順に従う。</p><p>レビュー時には「想定した読み手が自分の問いに答えられるか」「前提・時点・範囲が読み取れるか」「図にない情報を誤って推測させないか」を確かめる。複数の図に同じ要素が出る場合は、名称、識別子、状態が食い違わないかも照合する。ビューは関心事に焦点を当てる表現であり、ビューに載らない設計要素が存在しないことを証明するものではない。</p>
 
-<p>ビューの設計では、問いを構成要素・関係・状態に分解し、判断に必要な情報を選ぶ。投資判断なら目標値、費用、段階案を、統制確認ならデータ、利用役割、制御状態を中心に置ける。共通要素には同じ識別子を使い、各ビューの対象範囲、時点、前提、省略を明記する。レビューでは想定読者に問いを解いてもらい、情報が不足するか過剰かを確認して、必要ならビューポイントや表現を調整する。</p>
-<p>レビューは作成者だけで完結させず、想定する読み手が資料から問いへの答えを読み取れるか確認する。数値の対象や期間が曖昧なら、誤った比較を防ぐ注記を足す。記号の凡例、データ源、更新日、未確定箇所の責任者も必要に応じて示し、根拠を追える状態にする。情報を省略する時は、意思決定に重要な例外まで消えていないか点検する。</p>
+<p>ビューの設計では、問いを構成要素・関係・状態に分け、判断に必要な情報を選ぶ。投資判断なら目標値・費用・段階案を、統制確認ならデータ・利用役割・制御状態を中心に置ける。共通要素には同じ識別子を使い、対象範囲、時点、前提、省略を明記する。レビューでは想定する読み手に問いへ答えてもらい、情報の不足や過剰、誤推測を招く省略がないか確認する。必要に応じて凡例、データ源、更新日、未確定箇所の責任者を示し、根拠を追えるようにする。同じビューを再利用するときも、読み手の問いと対象範囲が保たれているか確かめ、違えば表現の約束を調整する。配送時間を載せるなら、受付時刻・発送時刻・緊急案件の区分をそろえ、資料間で値を比較できる条件を示す。</p>
 <h2 id="practice">実務例・図解</h2>
 <p>二つのビューは別々のアーキテクチャを表すのではなく、共通の設計情報を関心に応じて見せる。ここでは評議会の投資判断とセキュリティ責任者の確認を例にする。</p>
 <figure class="togaf-figure"><ol class="togaf-flow"><li><strong>読み手と問い</strong>誰が何を判断するかを特定</li><li><strong>ビューポイント</strong>項目・記号・詳細度を取り決める</li><li><strong>ビュー</strong>今回の対象について表現し説明する</li></ol><figcaption>ビューポイントが表現の約束を定め、ビューが個別の設計情報を示す。</figcaption></figure>

@@ -7,11 +7,11 @@ Labels: TOGAF,エンタープライズアーキテクチャ,物語で学ぶTOGAF
 Episode: 058
 Status: draft
 LO: 復習・補助（F1-F8）
-LO evidence: F1/F2 definitions=#term-ea/#term-enterprise/#term-domains/#term-baseline-target/#term-togaf/#term-content-units/#term-requirements; F3 ADM phases and iteration=#term-phases/#term-iteration; F4 viewpoint and risk=#term-viewpoint/#term-risk; F5 applying ADM=#adm-overview/#TOGAF-058-Q29; F6 governance=#term-governance; F7 content definitions=#term-vision-requirements-roadmap
+LO evidence: F1/F2 definitions=#term-ea/#term-enterprise/#term-domains/#term-baseline-target/#term-togaf/#term-content-units/#term-requirements; F3 ADM phases and iteration=#term-phases/#term-iteration; F4 techniques=#term-viewpoint/#term-risk; F5 applying ADM=#adm-overview/#TOGAF-058-Q29/#TOGAF-058-Q30/#TOGAF-058-Q31/#TOGAF-058-Q32; F6 governance=#term-governance/#TOGAF-058-Q33/#TOGAF-058-Q34/#TOGAF-058-Q35; F7 content definitions=#term-vision-requirements-roadmap/#TOGAF-058-Q36/#TOGAF-058-Q37/#TOGAF-058-Q38/#TOGAF-058-Q39/#TOGAF-058-Q40; F8 overview in 057 (not item-level coverage)=blog/posts/057-togaf-certification-study.html#concept-1; blog/posts/057-togaf-certification-study.html#concept-2; blog/posts/057-togaf-certification-study.html#concept-3
 Data: ART-01;ART-09;ART-10
 Eyecatch: pending（別工程）
 Icon status: fallback（TOGAF専用画像未確認）
-Review status: 第2稿本文・設問の独立再校閲済み。品質評価表参照。X2202/KLP正規本文・実Bloggerテーマ未確認。
+Review status: 第3稿独立最終レビュー済み。 詳細はdocs/review/third-draft-final-review.mdとthird-draft-quality-assessments.csv参照。X2202/KLP正規本文・実Bloggerテーマ未確認。
 -->
 <div class="togaf-series-article">
 <h2 id="story">研修室で迎える総合チェック</h2>
@@ -61,7 +61,7 @@ Review status: 第2稿本文・設問の独立再校閲済み。品質評価表�
 <h2 id="practice">独自模擬試験の配分</h2>
 <div class="table-scroll" tabindex="0" role="region" aria-label="40問の独自練習問題の構成"><table><caption>40問の独自練習問題の構成</caption><thead><tr><th scope="col">区分</th><th scope="col">問番号</th><th scope="col">問数</th></tr></thead><tbody>
 <tr><th scope="row">基礎概念</th><td>01–08</td><td>8</td></tr><tr><th scope="row">ADM概要</th><td>09–22</td><td>14</td></tr><tr><th scope="row">ADM技法</th><td>23–28</td><td>6</td></tr><tr><th scope="row">ADM適用</th><td>29–32</td><td>4</td></tr><tr><th scope="row">ガバナンス</th><td>33–35</td><td>3</td></tr><tr><th scope="row">アーキテクチャ内容</th><td>36–40</td><td>5</td></tr>
-</tbody></table></div><p>目安時間は公式OGEA-101の案内を参考にした60分だが、この独自模試の所要時間は学習者が調整できる。公式の合格基準や受験条件は公式案内の対象時点で確認する。</p>
+</tbody></table></div><p>目安時間は公式OGEA-101の公開案内を参考にした60分だが、この独自模試の所要時間は学習者が調整できる。採点は各問の正答を1点、誤答を0点とし、40点満点で数える。24点以上はこの教材内で復習の進み具合を見るための目安であり、公式の合格点や受験準備完了の判定ではない。誤答や根拠を説明できない問を区分別に見直し、公式の合格基準や受験条件は受験時点の公式案内で別途確認する。</p>
 <h2 id="quiz">独自模擬試験40問</h2><p>各問で最も適切な選択肢を一つ選ぶ。答え合わせでは正解と三つの誤答理由をすべて確認する。</p>
 <div class="quiz-question" id="TOGAF-058-Q01">
 <h3>第1問　EAの目的</h3><p>EA活動の目的として最も適切なものはどれか。</p>
@@ -76,9 +76,9 @@ Review status: 第2稿本文・設問の独立再校閲済み。品質評価表�
 </div>
 <div class="quiz-question" id="TOGAF-058-Q02">
 <h3>第2問　エンタープライズの境界</h3><p>複数の独立星系が共同救援サービスを運営している。EAで対象範囲を決める考え方として適切なのはどれか。</p>
-<ol class="quiz-options" type="A"><li>法人組織を対象にし、外部機関との依存は範囲から除く</li><li>関係する組織やサービスを広く含め、対象境界は設計後に定める</li><li>地理的な近さを主な基準にして周辺星系を対象に加える</li><li>目的と判断に沿って作業単位で境界を定める</li></ol>
+<ol class="quiz-options" type="A"><li>法人組織を対象にし、外部機関との依存は範囲から除く</li><li>関係する組織やサービスを広く含め、対象境界は設計後に定める</li><li>地理的な近さを主な基準にして周辺星系を対象に加える</li><li>作業の目的・判断権限・依存関係を踏まえて境界を定める</li></ol>
 <details class="quiz-answer" data-correct="D"><summary>正答・解説</summary>
-<p><strong>正答：D</strong>。対象範囲は法的組織と同義でなく、目的・権限・依存関係に即して決める。</p><ol class="quiz-reasons" type="A"><li>法的な組織境界だけでは、作業に影響する外部関係者や共有サービスを捉えられない場合がある。</li><li>範囲を広げ続けると、目的に必要な単位で分析・判断できない。</li><li>地理的近さは一つの事情だが、業務目的や関係する意思決定を代替しない。</li><li>対象は目的と判断に必要な機能・関係者を踏まえ、作業ごとに定める。</li></ol></details>
+<p><strong>正答：D</strong>。対象範囲は法的組織と同義でなく、目的・権限・依存関係に即して決める。</p><ol class="quiz-reasons" type="A"><li>法的な組織境界だけでは、作業に影響する外部関係者や共有サービスを捉えられない場合がある。</li><li>範囲を広げ続けると、目的に必要な単位で分析・判断できない。</li><li>地理的近さは一つの事情だが、業務目的や関係する意思決定を代替しない。</li><li>作業目的、判断権限、依存関係を合わせて考えると、必要な対象を過不足なく定められる。</li></ol></details>
 </div>
 <div class="quiz-question" id="TOGAF-058-Q03">
 <h3>第3問　領域間の依存</h3><p>配送IDの意味を統一する設計を行う。最も適切な見方はどれか。</p>
@@ -98,25 +98,25 @@ Review status: 第2稿本文・設問の独立再校閲済み。品質評価表�
 </div>
 <div class="quiz-question" id="TOGAF-058-Q04">
 <h3>第4問　BaselineとTarget</h3><p>現在の配送時間が12時間、合意済みの目標が6時間以下である。BaselineとTargetの説明として適切なのはどれか。</p>
-<ol class="quiz-options" type="A"><li>12時間を移行後の実績とし、6時間を現在値とする</li><li>両値は同じ時点の測定値なので一つに統合する</li><li>12時間は現状、6時間以下は将来目標</li><li>6時間以下は既に達成した成果を意味する</li></ol>
+<ol class="quiz-options" type="A"><li>12時間を移行後の実績、6時間以下を現在Baselineの測定値として記録する</li><li>BaselineとTargetを同じ時点の値として一つにまとめ、差分は取らない</li><li>12時間を現状Baseline、6時間以下を合意済みTargetとして比較する</li><li>6時間以下を達成済みの測定結果として記録し、目標値と実績値を同一視する</li></ol>
 <details class="quiz-answer" data-correct="C"><summary>正答・解説</summary>
-<p><strong>正答：C</strong>。現状基準と合意された目標を区別して比較する。</p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>現在の12時間がBaseline、合意した6時間以下がTargetであり、選択肢は時点を逆に読んでいる。</li><li><strong>不正解：</strong>異なる状態・時点の値を混ぜるとギャップが見えなくなる。</li><li><strong>正解：</strong>現状基準と合意された目標を区別して比較する。</li><li><strong>不正解：</strong>目標値は意図であり、達成の証拠となる測定結果とは異なる。</li></ol></details>
+<p><strong>正答：C</strong>。現状基準と合意された目標を区別して比較する。</p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>現在の12時間がBaseline、合意した6時間以下がTargetであり、選択肢は現在と将来の時点を逆に読んでいる。</li><li><strong>不正解：</strong>BaselineとTargetは異なる状態を表すため、一つにまとめると改善幅を評価できない。</li><li><strong>正解：</strong>現状基準と合意された目標を区別して比較する。</li><li><strong>不正解：</strong>合意済みの目標は達成の証拠となる測定結果ではない。</li></ol></details>
 </div>
 <div class="quiz-question" id="TOGAF-058-Q05">
 <h3>第5問　TOGAF Standardの位置づけ</h3><p>TOGAF Standardの使い方として適切な説明はどれか。</p>
-<ol class="quiz-options" type="A"><li>共通手順を全案件へ一律適用し、組織差はテンプレートの注記で扱う</li><li>標準を導入すれば、案件ごとの承認権限や責任分担も自動的に定まる</li><li>標準に準拠すれば、参照モデルから製品・構成まで一意に決まる</li><li>共通のEA方法を、組織の目的や状況に応じて適用する</li></ol>
+<ol class="quiz-options" type="A"><li>共通手順を全案件に適用し、組織差は実施時の例外記録で扱う</li><li>標準適用と同時に案件の承認権限・責任分担も共通化して定める</li><li>参照モデルを採用すれば、製品・技術構成の候補も標準化できる</li><li>共通のEA方法を組織の目的・制約・能力に応じて適用できる</li></ol>
 <details class="quiz-answer" data-correct="D"><summary>正答・解説</summary>
-<p><strong>正答：D</strong>。共通の考え方と技法を提供するが、組織の状況に応じて適用する。</p><ol class="quiz-reasons" type="A"><li>組織差を注記にとどめて一律適用すると、方法や内容を文脈に合わせて調整できない。</li><li>標準の利用だけで案件ごとの承認権限・責任分担は決まらず、組織が定義する必要がある。</li><li>TOGAFが参照モデルや特定製品・構成を一意に定めるわけではない。選択は要求と文脈に基づく。</li><li>共通の方法を提供しつつ、組織の目的・制約・能力に合わせて適用できる。</li></ol></details>
+<p><strong>正答：D</strong>。共通の考え方と技法を提供するが、組織の状況に応じて適用する。</p><ol class="quiz-reasons" type="A"><li>例外記録は必要でも、共通手順を全案件へ機械的に当てはめると文脈に合わせた調整ができない。</li><li>方法の利用だけでは、個別案件の承認権限や責任分担まで自動的に決まらない。</li><li>参照モデルは検討材料になり得るが、個別の製品・構成を一つに指定するものではない。</li><li>共通の方法を提供しつつ、組織の目的・制約・能力に合わせて適用できる。</li></ol></details>
 </div>
 <div class="quiz-question" id="TOGAF-058-Q06">
 <h3>第6問　成果物の分類</h3><p>アーキテクトが設計案を契約上の提出物として納める。図やマトリクスとの関係で適切なのはどれか。</p>
-<ol class="quiz-options" type="A"><li>図やマトリクスは、それぞれ別個の作業パッケージとして扱う</li><li>成果物は契約上合意した一つの図表を指し、補足資料は含めない</li><li>アーティファクトは要件を承認する関係者と、その権限を示す</li><li>合意した作業成果で、複数のアーティファクトを含み得る</li></ol>
+<ol class="quiz-options" type="A"><li>個々の図やマトリクスを、それぞれ独立した作業パッケージとして扱う</li><li>成果物は契約で指定した一つの図表で、補足記述は別の成果として管理する</li><li>アーティファクトは要件を承認する関係者と、その判断権限を示す</li><li>成果物は合意した作業の結果で、複数の記述アーティファクトを含み得る</li></ol>
 <details class="quiz-answer" data-correct="D"><summary>正答・解説</summary>
-<p><strong>正答：D</strong>。作業の成果物とその内部の記述アーティファクトの関係を区別している。</p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>図表は成果物の構成要素になり得るが、それぞれを独立の作業パッケージと決める必要はない。</li><li><strong>不正解：</strong>成果物は複数の図表や記述を含み得るため、図表一つと契約上の成果を同一視できない。</li><li><strong>不正解：</strong>アーティファクトはカタログ・図表などの記述単位であり、承認者の役割名ではない。</li><li><strong>正解：</strong>作業の成果物とその内部の記述アーティファクトの関係を区別している。</li></ol></details>
+<p><strong>正答：D</strong>。作業の成果物とその内部の記述アーティファクトの関係を区別している。</p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>図表は成果物の構成要素になり得るが、それぞれが独立した移行・実装の作業単位とは限らない。</li><li><strong>不正解：</strong>成果物は複数の図表や記述を含み得るため、図表一つと契約上の成果を同一視できない。</li><li><strong>不正解：</strong>アーティファクトはカタログ・マトリクス・図などの記述単位で、承認者の役割ではない。</li><li><strong>正解：</strong>契約上合意した成果物は、複数のアーティファクトを含むことがある。</li></ol></details>
 </div>
 <div class="quiz-question" id="TOGAF-058-Q07">
 <h3>第7問　Building Block</h3><p>再利用候補を設計段階で抽象的に記述し、後に具体的な製品候補へ対応付けたい。適切な考え方はどれか。</p>
-<ol class="quiz-options" type="A"><li>抽象的なABBと具体的なSBBを使い分ける</li><li>製品候補を決めた後でABBを定義し、全てをSBBへ置き換える</li><li>抽象的な機能記述をSBB、具体製品の仕様をABBとして登録する</li><li>納品成果をBuilding Blockと呼び、契約単位で再利用する</li></ol>
+<ol class="quiz-options" type="A"><li>抽象的なABBと具体的なSBBを分け、候補を後から対応付ける</li><li>製品候補を決めてからABBを定義し、具体的なSBB案を選ぶ</li><li>抽象的な機能記述をSBB、具体製品の仕様をABBとして登録する</li><li>納品成果をBuilding Blockと呼び、契約単位で要素を再利用する</li></ol>
 <details class="quiz-answer" data-correct="A"><summary>正答・解説</summary>
 <p><strong>正答：A</strong>。抽象的な能力・機能の記述と具体的実装候補の記述を分けて扱える。</p><ol class="quiz-reasons" type="A"><li>ABBは必要な能力・機能を抽象的に表し、SBBは実装可能な具体案を表す。</li><li>実装候補を先に固定すると、解決策を比較する抽象度を保ちにくい。</li><li>抽象的な解決候補と具体的な構成要素の役割を逆にしている。</li><li>Building Blockは再利用可能な設計・解決策の単位で、契約上の成果物とは別の概念である。</li></ol></details>
 </div>
@@ -162,10 +162,10 @@ Review status: 第2稿本文・設問の独立再校閲済み。品質評価表�
 <div class="quiz-question" id="TOGAF-058-Q12">
 <h3>第12問　Phase C Data</h3><p>情報の意味・構造・関係を設計対象として扱うPhase Cの領域はどれか。</p>
 <ol class="quiz-options" type="A">
-<li>Business Architecture</li>
-<li>Technology Architecture</li>
-<li>Data Architecture</li>
-<li>Application Architecture</li>
+<li>Business Architecture（業務能力・役割・プロセス）</li>
+<li>Technology Architecture（基盤・技術サービス）</li>
+<li>Data Architecture（主要情報の意味・構造・相互関係）</li>
+<li>Application Architecture（機能・サービス・相互作用）</li>
 </ol>
 <details class="quiz-answer" data-correct="C"><summary>正答・解説</summary>
 <p><strong>正答：C</strong>。Data Architectureは組織の主要データとその構成・関係を扱う。</p><ol class="quiz-reasons" type="A">
@@ -306,10 +306,10 @@ Review status: 第2稿本文・設問の独立再校閲済み。品質評価表�
 <p><strong>正答：C</strong>。Phase Gで実装の適合や契約上の統制を扱う。</p><ol class="quiz-reasons" type="A"><li><strong>不正解：</strong>データ設計は異なる領域・時点の活動である。</li><li><strong>不正解：</strong>Phase Bは業務アーキテクチャを扱い、実装と承認設計の適合確認はPhase Gの役割である。</li><li><strong>正解：</strong>Phase Gで実装の適合や契約上の統制を扱う。</li><li><strong>不正解：</strong>Visionは開始時の方向を合意する活動である。</li></ol></details>
 </div>
 <div class="quiz-question" id="TOGAF-058-Q23">
-<h3>第23問　ステークホルダー管理</h3><p>ある設計変更を地域運用者が懸念している。最初の対応として適切なのはどれか。</p>
-<ol class="quiz-options" type="A"><li>懸念と影響を聞き、相手に必要な説明や情報を整理する</li><li>既知の変更理由と技術影響を確認し、運用者へ説明する論点をまとめる</li><li>既存の説明資料を共有し、運用者から出た影響や追加質問を受け付ける</li><li>変更責任者へ影響評価を依頼し、結果を運用者へ回答する</li></ol>
+<h3>第23問　ステークホルダー管理</h3><p>ある設計変更を地域運用者が懸念している。まだ懸念や情報ニーズを聞いておらず、既存資料も共有していない。資料を送る前の最初の対応として適切なのはどれか。</p>
+<ol class="quiz-options" type="A"><li>運用者の懸念と影響を聞き、必要情報・説明順・次の確認を整理する</li><li>変更理由・技術影響・想定質問を整理し、運用者への説明論点をまとめる</li><li>既存資料を共有し、運用者の影響・追加懸念や不明点を聞き取る</li><li>変更責任者と影響を評価し、対応案をまとめてから運用者へ返す</li></ol>
 <details class="quiz-answer" data-correct="A"><summary>正答・解説</summary>
-<p><strong>正答：A</strong>。関係者の懸念を把握し、適切な情報提供の設計へ結び付ける。</p><ol class="quiz-reasons" type="A"><li>懸念を聞いて影響と情報ニーズを整理すれば、相手に合う説明と次の確認を決められる。</li><li>背景確認は役立つが、運用者自身の懸念を聞く前に説明項目を固定すると関心を取りこぼす。</li><li>既存資料は対話の材料になるものの、先に一方向で共有するだけでは個別の懸念や必要情報が分からない。</li><li>責任者への評価依頼も必要になり得るが、運用者の懸念を把握せずに回答工程へ進むと問いが曖昧なままになる。</li></ol></details>
+<p><strong>正答：A</strong>。資料を送る前に関係者の懸念を把握し、情報提供と次の確認を設計する。</p><ol class="quiz-reasons" type="A"><li>懸念を聞いて影響と情報ニーズを整理すれば、相手に合う説明と次の確認を決められる。</li><li>背景確認は役立つが、運用者自身の懸念を聞く前に説明項目を固定すると関心を取りこぼす。</li><li>資料共有や聞き取りは対話の材料になるものの、設問では資料を送る前の対応を問う。先に資料を配ると個別の関心を聞く前に話題を枠付けるおそれがあり、Aの先行聞き取りより後手になる。</li><li>責任者への評価依頼も必要になり得るが、運用者の懸念を把握せずに回答工程へ進むと問いが曖昧なままになる。</li></ol></details>
 </div>
 <div class="quiz-question" id="TOGAF-058-Q24">
 <h3>第24問　Viewpoint</h3><p>医療責任者と技術運用者に異なる懸念がある。適切な説明資料の設計はどれか。</p>
@@ -330,7 +330,7 @@ Review status: 第2稿本文・設問の独立再校閲済み。品質評価表�
 </div>
 <div class="quiz-question" id="TOGAF-058-Q26">
 <h3>第26問　リスク評価</h3><p>通信断により遠隔受付が停止するリスクを記述する。最も適切な進め方はどれか。</p>
-<ol class="quiz-options" type="A"><li>原因・事象・影響を整理し、冗長回線を対応案として記録する</li><li>原因・発生可能性・影響を評価し、対応策と責任者を記録する</li><li>冗長化後の切替試験を行い、実測結果で残余リスクを評価する</li><li>原因・事象・影響と統制を評価し、残余リスクを追跡する</li></ol>
+<ol class="quiz-options" type="A"><li>原因・事象・影響を整理し、冗長回線を対応案として記録するが、残余リスクは後で確認する</li><li>原因・可能性・影響を評価し、対応案と担当者を記録するが、実施後の残余リスクは未評価</li><li>冗長化の切替試験を行い、結果から残余リスクを評価する</li><li>原因・事象・影響と統制を評価し、対応後の残余リスクと責任者を追跡する</li></ol>
 <details class="quiz-answer" data-correct="D"><summary>正答・解説</summary>
 <p><strong>正答：D</strong>。リスクと統制、残余の状態を分けて判断する。</p><ol class="quiz-reasons" type="A"><li>リスクの要素と対策案は整理できているが、対策後に何が残るかの評価が示されていない。</li><li>初期評価と対応案は示すが、対策後に何が残るかの再評価が抜けている。</li><li>切替試験は残余リスクの判断材料になるが、試験だけでは初期リスクや他の統制を含む全体像を評価できない。</li><li>原因・事象・影響・統制を確認し、対策後に残る状態と責任者を追跡する。</li></ol></details>
 </div>
@@ -348,13 +348,13 @@ Review status: 第2稿本文・設問の独立再校閲済み。品質評価表�
 </div>
 <div class="quiz-question" id="TOGAF-058-Q29">
 <h3>第29問　テーラリング</h3><p>小規模な変更に、不要な図表まで全て作成するよう求める案を評価する。適切なのはどれか。</p>
-<ol class="quiz-options" type="A"><li>全案件で同じ活動・成果物を用い、規模差は人員配置で吸収する</li><li>リスクや必要な判断に応じて活動と成果物の適用を調整する</li><li>活動は調整するが、成果物の詳細度は案件規模に関係なくそろえる</li><li>適用範囲を決めた後は、調整理由や要求との関係を記録しない</li></ol>
+<ol class="quiz-options" type="A"><li>全案件で同じ活動・成果物を用い、規模差は人員配置で吸収する</li><li>目的・リスク・必要な判断に照らし、活動と成果物の種類・粒度を調整する</li><li>活動の種類は案件に合わせるが、成果物の構成・詳細度は全案件で固定する</li><li>適用範囲を決めた後は、調整理由や要求との関係を記録しない</li></ol>
 <details class="quiz-answer" data-correct="B"><summary>正答・解説</summary>
 <p><strong>正答：B</strong>。テーラリングは必要な統制と実務的な負担のバランスを取る。</p><ol class="quiz-reasons" type="A"><li>全案件を同じ形にすると、目的・リスク・規模に合わない過不足が生じる。</li><li>判断に必要な情報を保ちながら、活動や成果物を案件の文脈に合わせて選べる。</li><li>活動だけ調整して成果物の粒度を固定すると、必要な情報の過不足が残る。</li><li>調整内容と理由を記録しないと、判断の根拠や追跡性を後から確認できない。</li></ol></details>
 </div>
 <div class="quiz-question" id="TOGAF-058-Q30">
 <h3>第30問　反復の範囲</h3><p>新しい情報により一部の設計前提だけが変わった。適用として適切なのはどれか。</p>
-<ol class="quiz-options" type="A"><li>影響する範囲に応じて活動を反復し、内容を更新する</li><li>当初の計画順を保ち、前提変更は後続フェーズでまとめて反映する</li><li>全フェーズを見直し、変更と無関係な成果物まで一律に再作成する</li><li>関連する設計記述だけ更新し、要求や判断記録との関係は現行のまま保つ</li></ol>
+<ol class="quiz-options" type="A"><li>影響範囲の活動を反復し、関連する要求・設計・判断記録を必要に応じて更新する</li><li>計画順を保ち、前提変更による他領域や要求への影響は後続フェーズでまとめて反映する</li><li>全フェーズの成果物を一律に再作成し、無関係な記述も新前提に合わせて置き換える</li><li>設計記述だけ更新し、要求や判断記録との関係は現行のまま保つ</li></ol>
 <details class="quiz-answer" data-correct="A"><summary>正答・解説</summary>
 <p><strong>正答：A</strong>。反復は必要な範囲で行い、影響関係を明らかにできる。</p><ol class="quiz-reasons" type="A">
 <li><strong>正解：</strong>反復は必要な範囲で行い、影響関係を明らかにできる。</li>
@@ -365,13 +365,13 @@ Review status: 第2稿本文・設問の独立再校閲済み。品質評価表�
 </div>
 <div class="quiz-question" id="TOGAF-058-Q31">
 <h3>第31問　反復と承認</h3><p>改訂案が作られたが、権限者のレビューはまだ終わっていない。正しい状態管理はどれか。</p>
-<ol class="quiz-options" type="A"><li>レビュー中の案に期限を付けて実装し、承認時に差分を比較する</li><li>改訂案を草案管理し、承認後に有効版として登録する</li><li>既存版を先に更新し、次の定例レビューで承認者を記録する</li><li>更新者と日付を登録し、承認経路は担当チームに任せる</li></ol>
+<ol class="quiz-options" type="A"><li>期限を付けて審査中の案を実装し、承認時に現行版との差分を確認する</li><li>改訂案を草案として分け、所定のレビュー・承認後に有効版へ登録する</li><li>現行版を先に置き換え、次の定例レビューで承認者と日付を記録する</li><li>更新者と日付は登録し、所定の承認経路や承認者はチーム判断に任せる</li></ol>
 <details class="quiz-answer" data-correct="B"><summary>正答・解説</summary>
 <p><strong>正答：B</strong>。状態と版を区別し、承認後に有効化する。</p><ol class="quiz-reasons" type="A"><li>期限があっても、レビュー中の案を実装版として使えば承認境界を越える。</li><li>草案と有効版を分け、必要な審査・承認後に適用できる。</li><li>先に基準版を変えると、審査中の提案を承認済みのように扱う。</li><li>更新者・日付は記録の一部だが、承認者と所定の判断経路を省けない。</li></ol></details>
 </div>
 <div class="quiz-question" id="TOGAF-058-Q32">
 <h3>第32問　要求変更の追跡</h3><p>設計作業中に目標要求への変更提案を受けた。まず行うことはどれか。</p>
-<ol class="quiz-options" type="A"><li>提案を要件台帳へ追加し、承認済み版と同じ状態で実装側へ共有する</li><li>受入条件を新案へ置き換え、旧要求は参照資料に移してから影響を確認する</li><li>要求・設計・リスクへの影響を確認し、承認判断の材料にする</li><li>変更の影響は次のプロジェクト開始時に調べ、当面は台帳へ保留で記す</li></ol>
+<ol class="quiz-options" type="A"><li>提案を要件台帳に追加し、影響確認前に承認済み要求と同じ状態で共有する</li><li>受入条件を新案へ置き換え、旧要求の追跡関係は後で整理してから影響評価する</li><li>要求・設計・リスクへの影響を確認し、権限者の採否判断を支える材料を整える</li><li>変更影響は次のプロジェクトまで保留し、いまは台帳へ提案日だけ記録する</li></ol>
 <details class="quiz-answer" data-correct="C"><summary>正答・解説</summary>
 <p><strong>正答：C</strong>。影響を調べ、適切な権限者が判断できるようにする。</p><ol class="quiz-reasons" type="A"><li>提案を承認済み状態にして共有すると、評価前の案が現行要求に混ざる。</li><li>旧版の根拠と影響を追う前に受入条件を置き換えると、変更前後の差が分かりにくい。</li><li>関連する要求・設計・リスクへの影響を調べ、権限者が採否や次の作業を決められる材料にする。</li><li>影響評価を次案件まで遅らせると、進行中の設計や移行への影響を見落とす。</li></ol></details>
 </div>
@@ -389,7 +389,7 @@ Review status: 第2稿本文・設問の独立再校閲済み。品質評価表�
 </div>
 <div class="quiz-question" id="TOGAF-058-Q35">
 <h3>第35問　アーキテクチャ契約</h3><p>実装契約に記載する内容として適切なのはどれか。</p>
-<ol class="quiz-options" type="A"><li>契約相手と作業範囲を決め、適合基準と例外手順は実装計画に任せる</li><li>成果物・担当・納期を合意し、設計基準は実装開始時に確認する</li><li>設計基準と責任は明記し、変更は調達先との別契約で調整する</li><li>設計基準・責任・適合・例外の扱いを当事者間で合意する</li></ol>
+<ol class="quiz-options" type="A"><li>契約相手と作業範囲を決め、適合基準・例外手続きは実装計画へ任せる</li><li>成果物・担当・納期を合意し、設計基準の確認は実装開始後に行う</li><li>設計基準と責任を記すが、逸脱時の変更・承認手続きは別契約で扱う</li><li>設計基準・責任・適合確認・例外の扱いを契約当事者間で合意する</li></ol>
 <details class="quiz-answer" data-correct="D"><summary>正答・解説</summary>
 <p><strong>正答：D</strong>。契約は実装者とアーキテクチャ統治の期待・責任を明確にする。</p><ol class="quiz-reasons" type="A"><li>範囲だけの合意では、設計適合をどう評価し、逸脱を誰が判断するかが残る。</li><li>納期・担当の合意は必要でも、基準を実装開始まで共有しないと差分の扱いが遅れる。</li><li>契約外の変更手続へ切り離すと、設計側の影響評価や承認との関係が曖昧になる。</li><li>Architecture Contractは期待する設計基準、責任、遵守と例外の扱いを実装側と共有する。</li></ol></details>
 </div>
@@ -401,7 +401,7 @@ Review status: 第2稿本文・設問の独立再校閲済み。品質評価表�
 </div>
 <div class="quiz-question" id="TOGAF-058-Q37">
 <h3>第37問　アーキテクチャ要件仕様</h3><p>合意された要求を設計や実装の判断へ追跡する文書の役割として適切なのはどれか。</p>
-<ol class="quiz-options" type="A"><li>要求の記録と関連を保ち、実現・検証まで追跡する</li><li>要求文を製品カタログの機能名へ置き換え、受入条件は別途管理する</li><li>実装コードを要求の正本とし、承認済み要求とのリンクは必要時だけ作る</li><li>将来要求も登録時に実装範囲とし、優先度はリリース後に決める</li></ol>
+<ol class="quiz-options" type="A"><li>要求記録と関係を維持し、設計・実装・受入検証まで一貫して追跡する</li><li>要求文を製品機能名へ置き換え、業務意図や受入条件は別資料で管理する</li><li>実装コードを要求の正本とし、承認済み要求とのリンクは変更時だけ作る</li><li>将来要求も登録時点で実装範囲へ含め、優先順位はリリース後に決める</li></ol>
 <details class="quiz-answer" data-correct="A"><summary>正答・解説</summary>
 <p><strong>正答：A</strong>。要件仕様は要求を記録し、設計や確認と関連づける。</p><ol class="quiz-reasons" type="A"><li>要求の状態と関係を保ち、設計から実装・検証まで追えるようにする。</li><li>製品機能名だけでは業務上の意図や受入条件を保持できない。</li><li>実装コードだけを正本にすると、合意済み要求・変更理由・受入基準との追跡が切れる。</li><li>将来要求は優先度・範囲・承認を確認する必要があり、登録だけで実装命令にはならない。</li></ol></details>
 </div>
@@ -419,7 +419,7 @@ Review status: 第2稿本文・設問の独立再校閲済み。品質評価表�
 </div>
 <div class="quiz-question" id="TOGAF-058-Q40">
 <h3>第40問　要求と設計記述</h3><p>承認済みのアーキテクチャ定義と新しい変更提案の関係を適切に示すものはどれか。</p>
-<ol class="quiz-options" type="A"><li>承認版は残し、提案版を分けるが、要求との関係は承認後に結ぶ</li><li>版と状態を分け、影響と決定を追跡する</li><li>新旧の記述を同じ承認版にまとめ、変更履歴は要約する</li><li>版と更新者を記録し、承認者と影響判断は関連資料に任せる</li></ol>
+<ol class="quiz-options" type="A"><li>承認版は残し、提案版を分けるが、要求との影響関係は判断後に記録する</li><li>版・承認状態を分け、要求・影響・決定記録を相互に関連付けて管理する</li><li>新旧の記述を同じ承認版にまとめ、変更履歴は要約して保存する</li><li>版と更新者は記録し、承認者・影響判断は参照先を示さず別資料に任せる</li></ol>
 <details class="quiz-answer" data-correct="B"><summary>正答・解説</summary>
 <p><strong>正答：B</strong>。版と状態を分け、根拠・影響・承認を紐付けることで追跡性を保てる。</p><ol class="quiz-reasons" type="A"><li>承認版を保つ点はよいが、要求との関係を後回しにすると影響を追えない。</li><li>提案・承認版の状態と変更の根拠を関連付け、判断を追跡できる。</li><li>新旧を同じ版へ混ぜると、どの記述が承認されたか再現しにくい。</li><li>承認者と影響判断の参照先を明確に結ばないと、版管理だけでは追跡できない。</li></ol></details>
 </div>

@@ -10,7 +10,7 @@ LO: 主担当 F3.9;F3.10;P3.1;P3.2;補助 F7.3（内訳）
 Data: ART-03;DEC-01;OBJ-01;OBJ-02;OBJ-03;OBJ-04;SITE-01;SITE-02;SITE-03;ST-01
 Eyecatch: pending
 Icon status: fallback
-Review status: 第2稿本文・設問の独立再校閲済み。品質評価表参照。X2202/KLP正規本文・実Bloggerテーマ未確認。
+Review status: 第3稿独立最終レビュー済み。 詳細はdocs/review/third-draft-final-review.mdとthird-draft-quality-assessments.csv参照。X2202/KLP正規本文・実Bloggerテーマ未確認。
 -->
 <div class="togaf-series-article">
 <h2 id="story">銀河全体を変える案を、三拠点から考える</h2>
@@ -23,7 +23,7 @@ Review status: 第2稿本文・設問の独立再校閲済み。品質評価表�
 <div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">それは選択肢の一つだが、ビジョンは製品名から作らない。変革が必要な理由と価値、制約、誰を対象にするのかを先に示そう。</p></div></div>
 <div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">既存三拠点を初期範囲にすれば、受付から発送までの指標と遠隔拠点の制約を確かめられます。ほかの地域は必要性と条件を把握してから検討します。</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">AI</span><div class="dialogue-bubble"><span class="dialogue-speaker">支援ナビゲーター</span><p class="dialogue-message">評議会はその範囲を決められる。君が作るVisionの草案は、合意のために提示するもので、承認済みと表示するのは責任者の決定後だ。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">三拠点を初期範囲とするのはスポンサーの範囲判断で、製品選定とは別だと整理できました。目指す価値、境界、測定候補を示し、未調査地域や未確定の目標を残した草案にします。制約や根拠を添え、後続作業で変える余地も明示します。カードでは価値、推進要因、目標、制約、境界を短くまとめ、候補値か合意済みかを項目ごとに分けます。範囲変更時の再確認先も明記し、承認前は未決と表示して決定記録に結びます。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><span class="dialogue-avatar dialogue-avatar--fallback" aria-hidden="true">ま</span><div class="dialogue-bubble"><span class="dialogue-speaker">馬木まき</span><p class="dialogue-message">三拠点を初期範囲とする判断と製品選定は別ですね。目指す価値、境界、候補値を根拠と一緒にVision草案へ示し、未調査地域の条件は未確定と記します。範囲を見直す場合は影響と選択肢をスポンサーに返します。システム外の依存先も、範囲にどう関わるかだけは記します。範囲追加が必要なら、選択肢と影響を評議会へ返し、決定前の約束はしません。未調査の地域は対象にしません。</p></div></div></div>
 
 <h2 id="explanation">専門解説：Phase Aで変革の方向を合意する</h2>
 <h3 id="concept-1"><span id="LO-F3.9"></span><span id="LO-P3.1"></span>1. Phase Aは方向と作業の土台をつくる</h3>
@@ -36,8 +36,7 @@ Review status: 第2稿本文・設問の独立再校閲済み。品質評価表�
 <p>Architecture Visionは後続作業の前提を整えるが、詳細設計や投資決定の代わりではない。高レベルの候補や便益、リスクを伝え、関係者の意思決定に必要な未解決事項も示す。後続フェーズで実態や依存関係が分かれば、範囲や優先順位に戻って見直すことがある。ADMは一度決めた初期案を無条件に固定する直線工程ではない。</p>
 <p>作業範囲は組織範囲、対象能力、地理、時間軸、詳細度など複数の軸で考える。大きすぎれば意思決定と実行が難しくなり、小さすぎれば必要な依存関係を見落とす。スポンサーが範囲や投資を承認し、アーキテクトは根拠と影響を提示する。対象外にした内容も明記し、次の判断機会を残しておく。</p>
 
-<p>Visionを作業可能にするには、将来像と初期境界を根拠に結び、次段階で何を確かめるかを示す。目的と指標を対応させつつ、対象・単位・基準時点を固定し、見積もりや仮説を測定済み実績と区別する。範囲は地域、能力、時間軸、詳細度の組合せとして記録し、対象外の理由や再検討条件も残す。依存や制約が判明したら、アーキテクトが影響と代替案をまとめ、スポンサーが決める範囲変更として戻す。更新時はVisionの版・状態・根拠を追い、記載した目標値だけで要求合意や投資承認が成立したとは扱わない。</p>
-<p>ビジョンの確認では、関係者が同じ将来像を理解できる言葉か、目標と境界が矛盾しないかを確かめる。対象外の事項を隠さず、後続作業で影響が明らかになる時期や判断者につなぐ。目的が変わった場合は数値だけを更新せず、価値、リスク、必要な作業、承認範囲を再評価する。文書の版を進める時は、根拠と合意のどこが変化したか追えるようにする。</p>
+<p>Visionを作業可能にするには、将来像と初期境界を根拠に結び、次段階で何を確かめるかを示す。目的と指標を対応させ、対象・単位・基準時点を固定し、見積もりや仮説を測定済み実績と区別する。範囲は地域、能力、時間軸、詳細度で記録し、対象外の理由と再検討条件も残す。レビューでは、関係者が同じ将来像を理解できるか、目標と境界が矛盾しないか、対象外が後続の依存を隠していないかを確かめる。依存や制約が判明したら、アーキテクトが影響と代替案をまとめ、スポンサーが範囲変更の要否を判断する。目的が変われば数値だけを更新せず、価値・リスク・必要な作業・承認範囲を再評価し、版・状態・根拠の変化を追う。三拠点の合意を未調査地域へ延長できるかは別の問いであり、地域差や依存の情報がそろった節目に再検討する。本件ではDEC-01の範囲決定と、配送シナリオで測った初期値を別々の根拠として示し、Vision草案の状態も添える。</p>
 <h2 id="practice">実務例・図解</h2>
 <p>ART-03はまきが作るArchitecture Vision v1の草案である。DEC-01はスポンサーが初期範囲を既存三拠点に決めた記録を表す。範囲の決定があっても、Vision文書自体は承認前の草案として扱い、承認状態を混同しない。</p>
 <figure class="togaf-figure"><ol class="togaf-flow"><li><strong>なぜ変えるか</strong>配送遅延と情報の不一致</li><li><strong>何を目指すか</strong>迅速・正確・継続的な救援</li><li><strong>どこまで扱うか</strong>既存三拠点を初期範囲にする</li></ol><figcaption>Vision草案の骨子。製品・詳細設計・未承認要求を確定事項にしない。</figcaption></figure>

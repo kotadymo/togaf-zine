@@ -11,7 +11,7 @@ LO evidence: F1.9/P8.15/#concept-1; P8.16/P8.17/#concept-2; P8.6/P8.18/#concept-
 Data: ART-07;ART-09;ART-10;ART-16;CR-01;DEC-06;REQ-01;REQ-05;REQ-08;SITE-04;ST-02
 Eyecatch: pending（別工程）
 Icon status: fallback（TOGAF専用画像未確認）
-Review status: 第2稿本文・設問の独立再校閲済み。品質評価表参照。X2202/KLP正規本文・実Bloggerテーマ未確認。
+Review status: 第3稿独立最終レビュー済み。 詳細はdocs/review/third-draft-final-review.mdとthird-draft-quality-assessments.csv参照。X2202/KLP正規本文・実Bloggerテーマ未確認。
 -->
 <div class="togaf-series-article">
 <h2 id="story">設計資料が語る状態が食い違う</h2>
@@ -108,16 +108,16 @@ Review status: 第2稿本文・設問の独立再校閲済み。品質評価表�
 <div class="quiz-question" id="TOGAF-055-Q03">
 <h3>第3問　版と承認状態</h3><p>REQ-08が未承認の提案としてART-16に記録された。実装者へ渡す情報管理として適切なのはどれか。</p>
 <ol class="quiz-options" type="A">
-<li>更新日時が新しいART-16を現行版に差し替え、承認記録は後のレビューで補う</li>
-<li>REQ-08案を現行版へ追記し、レビュー後に承認状態と影響を記録する</li>
-<li>要件台帳からREQ-08を削除して、設計書だけに残す</li>
+<li>承認版を保ち、提案者と受付日を記録するが、影響評価は承認後に行う</li>
+<li>ART-16とREQ-08案を関連付けて影響を記録するが、実装者向け資料には承認待ちを示さない</li>
+<li>REQ-08案の設計草案と影響を別記録にまとめ、現行要求との関連付けは承認後に行う</li>
 <li>承認版を保ち、ART-16とREQ-08案の関連・影響・承認待ちを記録する</li>
 </ol>
 <details class="quiz-answer" data-correct="D"><summary>正答・解説</summary>
 <p><strong>正答：D</strong>。既存版と提案を分けたまま関連・影響・承認状態を示せば、実装者が確定事項を誤認しにくい。</p><ol class="quiz-reasons" type="A">
-<li><strong>不正解：</strong>更新日時は承認の証拠にならず、未承認の提案で承認版を置き換えることになる。</li>
-<li><strong>不正解：</strong>レビュー前に現行版を変更すると、提案と合意済み範囲の境界が失われる。</li>
-<li><strong>不正解：</strong>要求の追跡元を消して設計だけ残すと、提案の起点と状態をたどれない。</li>
+<li><strong>不正解：</strong>提案者と受付日は由来の記録として役立つが、承認前に影響評価をしないと既存設計への影響を判断できない。</li>
+<li><strong>不正解：</strong>関連と影響を記録する点は有用だが、承認待ちを実装者に示さないと確定内容と誤読される。</li>
+<li><strong>不正解：</strong>草案を分けるのは有効でも、承認まで関連付けを遅らせると追跡や影響確認が途切れる。</li>
 <li><strong>正解：</strong>承認版を保ち、提案との関連・影響・承認待ちを示せば、実装者が確定事項を誤認しにくい。</li>
 </ol></details>
 </div>

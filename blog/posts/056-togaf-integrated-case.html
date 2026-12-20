@@ -11,7 +11,7 @@ LO evidence: integrated value/cost comparison=#concept-1/#practice; dependencies
 Data: CR-01;DEC-04;OBJ-01;OBJ-03;REQ-01;ST-01;ST-02;ST-09;TA-01;WP-01;WP-02;WP-03;WP-04;WP-05
 Eyecatch: pending（別工程）
 Icon status: fallback（TOGAF専用画像未確認）
-Review status: 第2稿本文・設問の独立再校閲済み。品質評価表参照。X2202/KLP正規本文・実Bloggerテーマ未確認。
+Review status: 第3稿独立最終レビュー済み。 詳細はdocs/review/third-draft-final-review.mdとthird-draft-quality-assessments.csv参照。X2202/KLP正規本文・実Bloggerテーマ未確認。
 -->
 <div class="togaf-series-article">
 <h2 id="story">450 KCの仮定をどう評価するか</h2>
@@ -75,17 +75,17 @@ Review status: 第2稿本文・設問の独立再校閲済み。品質評価表�
 <div class="quiz-question" id="TOGAF-056-Q01">
 <h3>第1問　価値と制約</h3><p>仮想予算450 KCの条件で、評議会向けの判断材料を作るとき最初に整えるべきものはどれか。</p>
 <ol class="quiz-options" type="A">
-<li>費用が最小の製品案を先に選び、削減額を示してから要求との関係を確認する</li>
-<li>要求と成功指標を保った案・縮小案の便益、費用、前提を比較する</li>
-<li>演習用の450 KCを予算上限として扱い、範囲をその金額内に確定する</li>
-<li>運用費の目標だけを残し、救援時間と接続性の指標を外す</li>
+<li>低コストの縮小案を先に比較し、救援時間や接続性は候補を絞った後で確認する</li>
+<li>要求と成功指標を保つ案・縮小案の便益、移行・運用費用、実施前提を比較する</li>
+<li>450 KC内に収まる代替案を並べ、投資枠も同額へ変更する前提で提示する</li>
+<li>費用と救援時間を比較する一方、接続性の指標は見積りが出るまで判断表から外す</li>
 </ol>
 <details class="quiz-answer" data-correct="B"><summary>正答・解説</summary>
 <p><strong>正答：B</strong>。比較可能な選択肢と、各案の要求・指標・費用・仮定を示せば評議会がトレードオフを判断できる。</p><ol class="quiz-reasons" type="A">
-<li><strong>不正解：</strong>製品と削減額を先に決めても、要求・依存・成果への影響を比較できず、選択根拠にならない。</li>
-<li><strong>正解：</strong>比較可能な選択肢と、各案の要求・指標・費用・仮定を示せば評議会がトレードオフを判断できる。</li>
-<li><strong>不正解：</strong>450 KCは演習上の仮定であり、承認済み予算や範囲を変更しない。投資判断は権限者に求める。</li>
-<li><strong>不正解：</strong>複数の事業目標のうち一部だけを黙って外すと、価値とサービス水準の判断を隠してしまう。</li>
+<li><strong>不正解：</strong>低コスト案の比較は候補整理に役立つが、必須の救援時間・接続性を後回しにすると実行可能性を評価できない。</li>
+<li><strong>正解：</strong>比較可能な選択肢と、各案の要求・指標・移行や運用の費用・仮定を示せば評議会がトレードオフを判断できる。</li>
+<li><strong>不正解：</strong>代替案を示すのは適切だが、演習の450 KCを承認済み投資枠へ移す権限は分析担当者にない。</li>
+<li><strong>不正解：</strong>費用と救援時間は比較できても、接続性を除外すると重要なサービス条件を満たすか判断できない。</li>
 </ol></details>
 </div>
 <div class="quiz-question" id="TOGAF-056-Q02">
@@ -108,16 +108,16 @@ Review status: 第2稿本文・設問の独立再校閲済み。品質評価表�
 <h3>第3問　権限に沿うガバナンス</h3><p>選択肢の分析が終わり、範囲縮小案がサービス目標に影響することが分かった。次の行動はどれか。</p>
 <ol class="quiz-options" type="A">
 <li>評議会へ影響・代替案を示して投資・範囲を再判断してもらい、Boardへ設計影響を伝える</li>
-<li>アーキテクトが影響を分析し範囲縮小と新目標値を確定した後で、評議会へ報告する</li>
+<li>アーキテクトが費用とサービス影響を分析し、縮小案を実施してから評議会へ結果を報告する</li>
 <li>Boardに投資判断も委ね、評議会には変更後の案だけを報告する</li>
-<li>支援AIに案を選ばせ、決定として実装チームへ指示する</li>
+<li>支援AIに各案の費用・指標を順位付けさせ、その推奨を暫定決定として実装へ渡す</li>
 </ol>
 <details class="quiz-answer" data-correct="A"><summary>正答・解説</summary>
 <p><strong>正答：A</strong>。投資・範囲を決める評議会と設計整合を審査するBoardの権限を分け、判断材料を共有している。</p><ol class="quiz-reasons" type="A">
 <li><strong>正解：</strong>投資・範囲を決める評議会と設計整合を審査するBoardへ、それぞれ必要な判断材料を共有している。</li>
-<li><strong>不正解：</strong>アーキテクトは分析・提案を担うが、範囲や目標値を確定してから事後報告する権限はない。</li>
+<li><strong>不正解：</strong>分析と提案は必要だが、影響を受けるサービス目標の縮小を実行してから報告すると権限者の判断が間に合わない。</li>
 <li><strong>不正解：</strong>Boardの設計審査と評議会の投資・範囲判断は別であり、権限を移し替える根拠がない。</li>
-<li><strong>不正解：</strong>AIは比較を補助する道具であり、意思決定権や承認責任を持たない。</li>
+<li><strong>不正解：</strong>AIの順位付けは比較材料にはなるが、暫定扱いでも範囲・目標を決める権限と説明責任を置き換えない。</li>
 </ol></details>
 </div>
 <h2 id="recap">まきと支援ナビゲーターの振り返り</h2>
