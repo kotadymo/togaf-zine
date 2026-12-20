@@ -8,11 +8,13 @@ Episode: 035
 Status: draft
 LO: 主担当 F7.2;P8.10
 Data: APP-03;APP-04;APP-05;APP-06;DAT-02;DAT-04;DAT-05;DAT-06;PR-03;REQ-02;REQ-04;REQ-05;REQ-06;TEC-02;TEC-03;ST-05;ST-06;ST-07;ST-08
-Eyecatch: pending
+Eyecatch: inserted (https://raw.githubusercontent.com/kotadymo/blog-img/main/togaf/images/togaf-035.webp)
 Icon status: fallback
 Review status: 追加改稿・自己点検。独立再校閲、X2202/KLP正規本文、実Bloggerテーマ未確認。
 -->
 <div class="togaf-series-article">
+<div class="separator" style="clear: both;"><a href="https://raw.githubusercontent.com/kotadymo/blog-img/main/togaf/images/togaf-035.webp" style="display: block; padding: 1em 0; text-align: center;"><img alt="【TOGAF】アプリケーション連携と構成要素｜システム同士は会話できますか？【035】" border="0" width="600" data-original-height="941" data-original-width="1672" style="max-width: 100%; height: auto;" src="https://raw.githubusercontent.com/kotadymo/blog-img/main/togaf/images/togaf-035.webp"/></a></div>
+
 <h2 id="story">送ったイベントが、相手には届いていない</h2>
 <p>アプリの役割を整理した翌週、オルビスの運用担当が試作メッセージを送信した。画面では「配送済み」になったが、ルーメンの担当者には更新が届かない。別の試験では同じ状態が二度届き、まきは連携の問題がアプリの機能不足だけではないと知った。送信側と受信側で項目名や値、再送時の扱いが合意されていなければ、接続しても同じ意味で会話できない。</p>
 <p>実装担当は、永続キューを持つメッセージ製品を提案した。「これを入れれば、イベント交換は完成です」と説明したが、まきは確認を続けた。配送イベントの種類、対象となる配送ID、状態遷移、重複排除のルール、障害時の通知、認証方式は、製品名だけからは分からない。必要な能力をまず記述し、候補製品や部品を後から対応付ける必要がある。</p>
